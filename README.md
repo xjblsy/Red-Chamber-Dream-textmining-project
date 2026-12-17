@@ -18,7 +18,7 @@
 
 **统一站点入口**：[`figures/site.html`](figures/site.html) 把分析台、MGKS 交互浏览器与带符号网络三页融合为一个离线单文件网站（773.2 KB）：总览首页（研究问题 + 三条主张与证据等级 + 迷你社群网络 + KPI + 11 个模块入口）+ 正文图谱 / 双视角 Dual / 动力学 / 谱系 / 反事实 / 验证 + 关系强度 / 后四十回 / 脂批分层 / 外部研究 / 带符号网络共 12 个视图，统一导航与 `#hash` 深链；全站已按受话判定 v3.2 重算（后四十回对照升级为 v3.2c 统一口径），`#rel` 页含受话 v3/v3.1/v3.2 对照与守门、200 条评估与随机盲审区块。各页 CSS 分别作用域化到 `#suite-analysis` / `#suite-signed`，脚本以 IIFE + `window.MGKS` / `window.ANALYSIS` 暴露接口，互不污染。由 `scripts/22_build_site.py` 从三页自动拼装，不手工复制。
 
-**在线部署（GitHub Pages）**：仓库根目录的 `index.html` 与伴生页（`analysis_v2.html` / `mgks_explorer.html` / `signed_network.html` / `annotation_events.html` / `recipient_review.html`）由 `scripts/37_deploy_pages.py` 从 `figures/` 生成——指向仓库文件的链接重写为 GitHub blob URL，并写 `.nojekyll` 禁用 Jekyll（静态文件原样提供）。在仓库 Settings → Pages 选择 Source: Deploy from a branch → main / (root)，站点即发布在 <https://xjblsy.github.io/Red-Chamber-Dream-textmining-project/>。
+**在线部署（GitHub Pages）**：仓库根目录的 `index.html` 与伴生页（`analysis_v2.html` / `mgks_explorer.html` / `signed_network.html` / `annotation_events.html` / `recipient_review.html` / `presentation.html`）由 `scripts/37_deploy_pages.py` 从 `figures/` 生成——指向仓库文件的链接重写为 GitHub blob URL，并写 `.nojekyll` 禁用 Jekyll（静态文件原样提供）。在仓库 Settings → Pages 选择 Source: Deploy from a branch → main / (root)，站点即发布在 <https://xjblsy.github.io/Red-Chamber-Dream-textmining-project/>。
 
 核心记号：`NCAG = percentile(C) − percentile(N)`，即人物在批语关注层的百分位减去在正文互动层的百分位；同时报告机会校正版 `NCAG_rate`（用出场单元/在场批语数归一后的 N_rate、C_rate 重算百分位）。
 
@@ -69,6 +69,8 @@
 │   ├── 35_embedding_alignment.py  嵌入语义对齐：正文↔脂批语义通道（bge-small-zh-v1.5）
 │   ├── 36_signed_figure.py        生成带符号网络单文件可视化 figures/signed_network.html
 │   ├── 37_deploy_pages.py         GitHub Pages 部署：figures/ 交付页 → 根目录 index.html 等（仓库链接重写 + .nojekyll）
+│   ├── 38_gap_fill.py             评委缺漏补齐：测量误差代数界 / 种子稳定性 / 拆边敏感性 / LLM 调用量审计 -> results/wide/gap_fill.json
+│   ├── 39_build_presentation.py   期末汇报单文件幻灯片（fig1–8 内嵌 base64）-> figures/presentation.html
 │   ├── recipient_rules.py         受话人 v3/v3.1/v3.2 规则层（hearer/target、轮次继承、置信度）
 │   ├── lib_recipient_eval.py      200 条评估对齐与解析工具
 │   └── lib_recipient_llm.py       受话 LLM 批次/合并共享工具
@@ -104,7 +106,7 @@
 │   ├── e2/                        E2 全部输出（含 case_details.json 案例证据）
 │   ├── e3/                        E3 全部输出
 │   ├── continuation/              后四十回独立层：character_compare.csv、edges_compare.csv、continuation_summary.json（v3.2c 层；判定在 data/continuation/annotation/speaker_v32c.jsonl）
-│   └── wide/                      MGKS 与审计：ncag_wide.csv、mgks_results.json、mgks_bundle.json、audit_wide_metrics.json、robustness_supplement.json
+│   └── wide/                      MGKS 与审计：ncag_wide.csv、mgks_results.json、mgks_bundle.json、audit_wide_metrics.json、robustness_supplement.json、gap_fill.json（评委缺漏补齐：误差界/种子/拆边/调用量）
 │       ├── relation_model/        关系强度 v3.2：edges_relation.csv、relation_summary.json、communities_relation.json
 │       ├── relation_model_v2_frozen/  v2 冻结基线（只读对照，不覆盖）
 │       ├── relation_model_v3_frozen/  v3.0 冻结基线（只读对照，不覆盖）
@@ -116,7 +118,7 @@
 │       ├── signed_network/        带符号网络：signed_summary.json、signed_edges.csv、polarity_summary.json、edge_polarity_merge_report.json
 │       ├── embedding_alignment/   语义对齐：embedding_summary.json、character_semantic_scores.csv、anchor_alignment_detail.csv
 │       └── comment_layers/        脂批分层：comment_layers.json、character_layer_rates.csv、layer_summary.csv
-├── figures/                       fig1–fig8（PNG；图 7/8 另提供 SVG）、site.html（统一站点 773.2 KB）、mgks_explorer.html（548.8 KB）、analysis_v2.html（138.0 KB）、signed_network.html（57.3 KB，带符号网络独立页）、annotation_events.html、recipient_review.html（交互）及 template
+├── figures/                       fig1–fig8（PNG 200/220 dpi；图 7/8 另提供 SVG）、site.html（统一站点 773.2 KB）、mgks_explorer.html（548.8 KB）、analysis_v2.html（138.0 KB）、signed_network.html（57.3 KB，带符号网络独立页）、presentation.html（期末汇报幻灯片，1104 KB）、annotation_events.html、recipient_review.html（交互）及 template
 └── 报告/                          22 份文档：阶段A审计、质量核验、E1–E3、案例核验、DWGM、MGKS、脂批补全、完善建议、图谱解读、算法评估、关系 v2、后四十回、脂批分层、外部研究、LLM 预标注、项目逻辑审计、受话人判定 v3 与结构守门、受话人判定 v3.1（历史层）、**评委视角审视**、研究总结（现行层：目标方法结果与价值 + 附录 A 版本史）
 ```
 
@@ -195,6 +197,8 @@ python scripts/30_recipient_v31_audit.py merge  # 随机盲审合并（56+44+45+
 python scripts/21_build_analysis_page.py # -> figures/analysis_v2.html（v3.2 版）
 python scripts/22_build_site.py         # 融合三页 -> figures/site.html（依赖 12、21、36 的产物）
 python scripts/37_deploy_pages.py      # GitHub Pages 部署：figures/ -> 根目录 index.html 等（+ .nojekyll）
+python scripts/38_gap_fill.py          # 评委缺漏补齐 -> results/wide/gap_fill.json（误差界/种子/拆边/调用量）
+python scripts/39_build_presentation.py # 期末汇报幻灯片 -> figures/presentation.html（依赖 fig1–8 与 gap_fill）
 python scripts/23_llm_annotation.py     # 汇总已落盘的 LLM 判定 -> 校准/重测/可导入 JSON
 ```
 
@@ -286,7 +290,7 @@ v3.2 全量复核的在线批次已固化为 55 个 `out_*.json`（`data/wide/an
 
 ## 拓展：双世界图模型与两张核心图
 
-为回应 [`拓展研究.md`](拓展研究.md) 的两条主线，`09_expansion_figures.py` 在现有 E1–E3 结果上生成两张出版级图（矢量 SVG；原 220 dpi PNG 已由统一站点 site.html 的交互视图取代并清理，重跑脚本可再生），并把图内关键统计写入 `results/expansion_figure_stats.json`。
+为回应 [`拓展研究.md`](拓展研究.md) 的两条主线，`09_expansion_figures.py` 在现有 E1–E3 结果上生成两张出版级图（矢量 SVG + 220 dpi PNG 并列交付；站内交互视图见 site.html，重跑脚本可再生），并把图内关键统计写入 `results/expansion_figure_stats.json`。
 
 **图 7 · 正文人物社交关系图（世界模型视角）**（[SVG](figures/fig7_world_model_social_graph.svg)；交互版见 [site.html](figures/site.html) 图谱视图）
 
@@ -326,6 +330,7 @@ v3.2 全量复核的在线批次已固化为 55 个 `out_*.json`（`data/wide/an
 | [报告/项目逻辑与创新点审计.md](报告/项目逻辑与创新点审计.md) | 一句话问题、三条主张与证据等级、证据链表、不足、不做清单、下一步；首页 00 研究逻辑带的文字版（已加 v3.2 更新横幅） |
 | [报告/研究总结_目标方法结果与价值.md](报告/研究总结_目标方法结果与价值.md) | **现行层总览（最终展现口径）**：一句话回答、三条主张与证据等级、协议化 LLM 标注通道（§2.2）、NCAG 与语义对齐、关系强度 v3.2、带符号网络（§4.5）、MGKS 严格回测/回溯/反事实、续书 v3.2c、脂批分层、负结果清单（§6.6）、不足与边界、复现链；版本迭代史（v2→v3→v3.1→v3.2）只在附录 A 作审计对照 |
 | [报告/评委视角审视_存疑与补充.md](报告/评委视角审视_存疑与补充.md) | 按评委视角梳理的存疑点与补充项（块长敏感性、多重检验校正、标注误差注入、边界表述），已落为 `32_robustness_supplement.py` 与现行层文档 |
+| [报告/期末汇报_缺漏补齐与论文结构.md](报告/期末汇报_缺漏补齐与论文结构.md) | **期末汇报支撑文档**：缺漏清单补齐状态（测量误差代数界、种子稳定性、拆边敏感性、LLM 调用量审计）、novelty 对照表、规则层演进消融表、模型卡片、NCAG 构念效度、续书口径、数据可用性声明、顶会论文故事线骨架；计算凭证 `results/wide/gap_fill.json` |
 | [figures/analysis_v2.html](figures/analysis_v2.html) | 四标签页单文件分析台（138.0 KB）：关系强度 v3.2 / 后四十回 v3.2c / 脂批分层 / 外部研究，含受话 v3/v3.1/v3.2 对照区块（守门表、200 条评估、随机盲审）、排序、搜索、分层切换 |
 | [figures/site.html](figures/site.html) | 统一站点（推荐入口，773.2 KB）：研究逻辑带 + 总览首页 + 图谱/对照/动力学/谱系/反事实/验证 + 关系强度/后四十回/脂批分层/外部研究/带符号网络 12 视图，`#hash` 深链，离线单文件 |
 | [figures/signed_network.html](figures/signed_network.html) | 带符号网络独立页（57.3 KB）：规则符号/LLM 极性/分歧边三视图、正负混合边筛选、Heider 平衡面板、敌对数与分歧表（已并入站点 `#signed` 视图） |
@@ -333,7 +338,8 @@ v3.2 全量复核的在线批次已固化为 55 个 `out_*.json`（`data/wide/an
 | [figures/mgks_explorer.html](figures/mgks_explorer.html) | 单文件交互浏览器（548.8 KB）：图谱（含自我中心与边依据）/对照 Dual/动力学/谱系/反事实/验证六视图，离线可开（v3.2 重算） |
 | [figures/fig7_world_model_social_graph.svg](figures/fig7_world_model_social_graph.svg) | 正文人物社交关系图（矢量源图）：S80 状态 + S20→S80 累积回放 + 世界模型架构条 |
 | [figures/fig8_dual_world_ncag.svg](figures/fig8_dual_world_ncag.svg) | 双世界图（矢量源图）：S_N/S_C 同布局对照 + NCAG 哑铃 + 结论卡 |
-| 图 1–6 原 PNG | 已由统一站点 [site.html](figures/site.html) 的图谱/对照视图取代并清理；重跑 `scripts/07_figures.py` 可再生 |
+| [figures/presentation.html](figures/presentation.html) | **期末汇报幻灯片**（1104 KB，单文件离线）：14 页按顶会论文结构组织（问题→相关工作→数据→方法→验证链与误差界→主结果→效度稳健性→关系强度→带符号→MGKS→续书→主张证据等级→结论），内嵌 fig1–8（base64），←/→/空格翻页、T 目录、F 全屏；由 `scripts/39_build_presentation.py` 生成 |
+| 图 1–6 PNG | 200 dpi 重跑再生（2026-12-17，`scripts/07_figures.py`）；站内交互视图见 [site.html](figures/site.html) |
 
 计划中的"证据案例表"以 [`报告/案例核验.md`](报告/案例核验.md) 的表格与分节形式交付（每条结论可回查 `event_id` / `comment_id`）。
 

@@ -4,7 +4,7 @@
 
 - figures/site.html      -> index.html（指向仓库文件的 '../' 链接重写为 GitHub blob URL）
 - figures/analysis_v2.html -> analysis_v2.html（同上）
-- 其余交付页原样复制（mgks_explorer / signed_network / annotation_events / recipient_review）
+- 其余交付页原样复制（mgks_explorer / signed_network / annotation_events / recipient_review / presentation）
 - 生成 .nojekyll，禁用 Jekyll 构建（所有文件按静态内容原样提供）
 
 用法：在 22_build_site.py 之后运行 `python scripts/37_deploy_pages.py`；
@@ -19,7 +19,8 @@ REPO_BLOB = "https://github.com/xjblsy/Red-Chamber-Dream-textmining-project/blob
 
 REWRITE = {"site.html": "index.html", "analysis_v2.html": "analysis_v2.html"}
 COPY_AS_IS = ["mgks_explorer.html", "signed_network.html",
-              "annotation_events.html", "recipient_review.html"]
+              "annotation_events.html", "recipient_review.html",
+              "presentation.html"]
 
 
 def rewrite_links(text: str) -> str:

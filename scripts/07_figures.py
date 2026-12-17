@@ -91,7 +91,7 @@ def fig1():
     arrow(ax, (0.5, 0.245), (0.5, 0.175))
     arrow(ax, (0.5, 0.245), (0.825, 0.175), rad=-0.05)
 
-    fig.savefig(FIGURES / "fig1_pipeline.png", bbox_inches="tight")
+    fig.savefig(FIGURES / "fig1_pipeline.png", bbox_inches="tight", dpi=200)
     plt.close(fig)
 
 
@@ -153,7 +153,7 @@ def fig2():
         ax.set_yticklabels([names[c] for c in order], fontsize=5.5)
         fig.colorbar(im, ax=ax, fraction=0.046, pad=0.02)
     fig.suptitle("脂批层：二部图规模效应与投影归一化（按 C_i 降序排列）", fontsize=13)
-    fig.savefig(FIGURES / "fig2_bipartite_projection.png", bbox_inches="tight")
+    fig.savefig(FIGURES / "fig2_bipartite_projection.png", bbox_inches="tight", dpi=200)
     plt.close(fig)
 
 
@@ -192,7 +192,7 @@ def fig3():
     ax.set_title("叙述位置 × 批评注意力：对角线上方=批评相对更多（红），下方=批评相对更少（蓝）", fontsize=11)
     ax.set_xlim(-4, 113); ax.set_ylim(-4, 104)
     ax.grid(alpha=0.25, ls=":")
-    fig.savefig(FIGURES / "fig3_ncag_scatter.png", bbox_inches="tight")
+    fig.savefig(FIGURES / "fig3_ncag_scatter.png", bbox_inches="tight", dpi=200)
     plt.close(fig)
 
 
@@ -226,7 +226,7 @@ def fig4():
     ax.annotate(f"观测 min {sm['observed_min_ncag']:.0f}", (sm["observed_min_ncag"], 1),
                 xytext=(8, 26), textcoords="offset points", ha="left", color=BLUE, fontsize=9)
     fig.suptitle("置换检验：层间正相关成立，但个别极端 NCAG 不超出随机可解释范围", fontsize=13, y=1.02)
-    fig.savefig(FIGURES / "fig4_permutation.png", bbox_inches="tight")
+    fig.savefig(FIGURES / "fig4_permutation.png", bbox_inches="tight", dpi=200)
     plt.close(fig)
 
 
@@ -263,7 +263,7 @@ def fig5():
                  fontsize=11)
     ax.grid(alpha=0.22, ls=":", axis="y")
     fig.tight_layout()
-    fig.savefig(FIGURES / "fig5_time_granularity.png", bbox_inches="tight")
+    fig.savefig(FIGURES / "fig5_time_granularity.png", bbox_inches="tight", dpi=200)
     plt.close(fig)
 
 
@@ -290,7 +290,7 @@ def fig6():
     ax.set_title("30 人 NCAG 排序：红=批评关注高于叙述位置，蓝=低于", fontsize=11)
     ax.set_xlim(min(lo) - 8, max(hi) + 8)
     ax.grid(alpha=0.22, ls=":", axis="x")
-    fig.savefig(FIGURES / "fig6_ncag_ci.png", bbox_inches="tight")
+    fig.savefig(FIGURES / "fig6_ncag_ci.png", bbox_inches="tight", dpi=200)
     plt.close(fig)
 
 

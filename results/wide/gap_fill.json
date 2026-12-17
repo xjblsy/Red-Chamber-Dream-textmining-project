@@ -1,0 +1,189 @@
+{
+  "meta": {
+    "script": "38_gap_fill.py",
+    "events_person": 4953
+  },
+  "measurement_error": [
+    {
+      "metric": "eval_strict",
+      "anchor": "r=0.848(46条锚)",
+      "observed_agreement": 0.788,
+      "reference_acc_r": 0.848,
+      "bound_lower": 0.636,
+      "bound_upper": 0.94,
+      "independence_estimate": 0.9138,
+      "independence_feasible": true
+    },
+    {
+      "metric": "eval_strict",
+      "anchor": "r=0.864(118条锚)",
+      "observed_agreement": 0.788,
+      "reference_acc_r": 0.8640000000000001,
+      "bound_lower": 0.652,
+      "bound_upper": 0.924,
+      "independence_estimate": 0.8956,
+      "independence_feasible": true
+    },
+    {
+      "metric": "eval_selective",
+      "anchor": "r=0.848(46条锚)",
+      "observed_agreement": 0.9119,
+      "reference_acc_r": 0.848,
+      "bound_lower": 0.7599,
+      "bound_upper": 1.0,
+      "independence_estimate": null,
+      "independence_feasible": false
+    },
+    {
+      "metric": "eval_selective",
+      "anchor": "r=0.864(118条锚)",
+      "observed_agreement": 0.9119,
+      "reference_acc_r": 0.8640000000000001,
+      "bound_lower": 0.7759,
+      "bound_upper": 1.0,
+      "independence_estimate": null,
+      "independence_feasible": false
+    },
+    {
+      "metric": "blind_audit_clear",
+      "anchor": "r=0.848(46条锚)",
+      "observed_agreement": 0.9812,
+      "reference_acc_r": 0.848,
+      "bound_lower": 0.8292,
+      "bound_upper": 1.0,
+      "independence_estimate": null,
+      "independence_feasible": false
+    },
+    {
+      "metric": "blind_audit_clear",
+      "anchor": "r=0.864(118条锚)",
+      "observed_agreement": 0.9812,
+      "reference_acc_r": 0.8640000000000001,
+      "bound_lower": 0.8452,
+      "bound_upper": 1.0,
+      "independence_estimate": null,
+      "independence_feasible": false
+    }
+  ],
+  "seed_stability": {
+    "n_runs": 30,
+    "pairwise_ari_mean": 0.5461,
+    "pairwise_ari_min": 0.2452,
+    "pairwise_ari_p10": 0.3612,
+    "pairwise_ari_p90": 0.7448,
+    "ari_vs_consensus_mean": 0.6563,
+    "ari_vs_consensus_min": 0.3427,
+    "modularity_mean": 0.2678,
+    "modularity_min": 0.2592,
+    "modularity_max": 0.2751,
+    "consensus_available": true
+  },
+  "split_sensitivity": {
+    "records_main": 4953,
+    "records_nosplit": 4823,
+    "records_dropped": 130,
+    "pairs_main": 401,
+    "pairs_nosplit": 390,
+    "n_common": 390,
+    "spearman_raw_events": 0.9941,
+    "top20_overlap_raw_events": 20,
+    "spearman_type_weighted": 0.9923,
+    "top20_overlap_type_weighted": 20,
+    "spearman_relation_strength": 0.9916,
+    "top20_overlap_relation_strength": 19,
+    "degree_spearman": 0.9989,
+    "louvain_ari": 0.9614,
+    "n_comm_main": 6,
+    "n_comm_nosplit": 6,
+    "pairs_lost_names": [
+      [
+        "薛寶釵",
+        "夏金桂",
+        1.5
+      ],
+      [
+        "寶蟾",
+        "夏金桂",
+        1.5
+      ],
+      [
+        "賈寶玉",
+        "智能兒",
+        1.0
+      ],
+      [
+        "賈蘭",
+        "賈政",
+        2.0
+      ],
+      [
+        "賈蘭",
+        "邢夫人",
+        1.0
+      ],
+      [
+        "賈璉",
+        "王太醫",
+        1.0
+      ],
+      [
+        "賈珍",
+        "尤三姐",
+        2.5
+      ],
+      [
+        "妙玉",
+        "史湘雲",
+        3.55
+      ],
+      [
+        "秋桐",
+        "王夫人",
+        1.0
+      ],
+      [
+        "王夫人",
+        "賈元春",
+        1.0
+      ]
+    ]
+  },
+  "llm_calls": [
+    {
+      "batch_group": "speaker_v32_batches",
+      "judgments": 6694
+    },
+    {
+      "batch_group": "speaker_v32_fix9",
+      "judgments": 9
+    },
+    {
+      "batch_group": "speaker_v32c_batches",
+      "judgments": 3300
+    },
+    {
+      "batch_group": "recipient_v31_batches",
+      "judgments": 6694
+    },
+    {
+      "batch_group": "recipient_prod_batches",
+      "judgments": 2714
+    },
+    {
+      "batch_group": "recipient_v31_audit",
+      "judgments": 200
+    },
+    {
+      "batch_group": "edge_polarity_batches",
+      "judgments": 112
+    },
+    {
+      "batch_group": "llm_raw_batches",
+      "judgments": 864
+    },
+    {
+      "batch_group": "total_all_history",
+      "judgments": 20587
+    }
+  ]
+}
