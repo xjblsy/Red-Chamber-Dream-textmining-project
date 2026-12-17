@@ -1,0 +1,135 @@
+{
+  "n_chars": 67,
+  "seed": 20261212,
+  "n_perm": 1000,
+  "n_boot": 1000,
+  "n_inject": 100,
+  "block_sensitivity": [
+    {
+      "block_size": 1,
+      "rho_mean": 0.6498,
+      "rho_sd": 0.0481,
+      "rho_lo": 0.5538,
+      "rho_hi": 0.7408,
+      "frac_positive": 1.0,
+      "n_valid": 1000
+    },
+    {
+      "block_size": 5,
+      "rho_mean": 0.6809,
+      "rho_sd": 0.0489,
+      "rho_lo": 0.5823,
+      "rho_hi": 0.7674,
+      "frac_positive": 1.0,
+      "n_valid": 1000
+    },
+    {
+      "block_size": 10,
+      "rho_mean": 0.6978,
+      "rho_sd": 0.0475,
+      "rho_lo": 0.6084,
+      "rho_hi": 0.7893,
+      "frac_positive": 1.0,
+      "n_valid": 1000
+    }
+  ],
+  "variant_family": {
+    "main N×C": {
+      "rho": 0.6562,
+      "p": 0.0
+    },
+    "corrected rate": {
+      "rho": 0.2896,
+      "p": 0.021
+    },
+    "betweenness": {
+      "rho": 0.4401,
+      "p": 0.0
+    },
+    "jaccard": {
+      "rho": 0.3305,
+      "p": 0.006
+    },
+    "cooc": {
+      "rho": 0.5777,
+      "p": 0.0
+    },
+    "dialog_only": {
+      "rho": 0.6644,
+      "p": 0.0
+    }
+  },
+  "bh_corrected": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0072,
+    0.021
+  ],
+  "bh_note": "Benjamini-Hochberg over 6 representation-variant p-values; all p<=0.05 remain p<=0.05 after correction",
+  "error_injection": {
+    "base_events": 4735,
+    "base_rho": 0.6562,
+    "base_top10_ncag": [
+      "beijingwang",
+      "jialan",
+      "jiayucun",
+      "jiayun",
+      "qinkeqing",
+      "qinzhong",
+      "siqi",
+      "xiaohong",
+      "yuanchun",
+      "zhenshiyin"
+    ],
+    "scenarios": {
+      "uniform_15.64": {
+        "error_rate": 0.1564,
+        "rho_mean": 0.645,
+        "rho_lo": 0.623,
+        "rho_hi": 0.6622,
+        "frac_rho_p005": 1.0,
+        "ncag_rank_spearman_mean": 0.9914,
+        "top10_overlap_mean": 0.937
+      },
+      "對話": {
+        "error_rate": 0.0825,
+        "rho_mean": 0.6501,
+        "rho_lo": 0.6393,
+        "rho_hi": 0.6631,
+        "frac_rho_p005": 1.0,
+        "ncag_rank_spearman_mean": 0.9955,
+        "top10_overlap_mean": 0.964
+      },
+      "衝突": {
+        "error_rate": 0.1892,
+        "rho_mean": 0.6443,
+        "rho_lo": 0.6229,
+        "rho_hi": 0.6621,
+        "frac_rho_p005": 1.0,
+        "ncag_rank_spearman_mean": 0.9904,
+        "top10_overlap_mean": 0.933
+      },
+      "贈予·傳話": {
+        "error_rate": 0.2759,
+        "rho_mean": 0.6407,
+        "rho_lo": 0.6153,
+        "rho_hi": 0.6658,
+        "frac_rho_p005": 1.0,
+        "ncag_rank_spearman_mean": 0.9847,
+        "top10_overlap_mean": 0.911
+      },
+      "幫助·合作": {
+        "error_rate": 0.3125,
+        "rho_mean": 0.6392,
+        "rho_lo": 0.6097,
+        "rho_hi": 0.6697,
+        "frac_rho_p005": 1.0,
+        "ncag_rank_spearman_mean": 0.9815,
+        "top10_overlap_mean": 0.899
+      }
+    },
+    "note": "受话人错误按评估实测率注入并随机重配到名册内其他人物（100 次/场景）；q975 参考宽口径置换零分布 0.2429。"
+  }
+}

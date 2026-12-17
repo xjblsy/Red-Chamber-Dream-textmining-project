@@ -1,0 +1,11 @@
+{"id": "ev-c53-0030", "valid": "clear", "actor": "賈蓉", "actor_external": [], "recipients": [], "external": [], "verdict": "keep", "note": "賈蓉悄告賈珍"}
+{"id": "ev-c53-0031", "valid": "clear", "actor": "賈珍", "actor_external": [], "recipients": [], "external": [], "verdict": "keep", "note": "賈珍答賈蓉"}
+{"id": "ev-c53-0032", "valid": "clear", "actor": "賈珍", "actor_external": [], "recipients": [], "external": [], "verdict": "keep", "note": "賈珍問賈芹"}
+{"id": "ev-c53-0033", "valid": "clear", "actor": "賈芹", "actor_external": ["賈芹"], "recipients": ["賈珍"], "external": [], "verdict": "fix", "note": "賈芹垂手回賈珍"}
+{"id": "ev-c53-0034", "valid": "clear", "actor": "賈珍", "actor_external": [], "recipients": [], "external": [], "verdict": "keep", "note": "賈珍訓賈芹"}
+{"id": "ev-c53-0035", "valid": "clear", "actor": "賈芹", "actor_external": ["賈芹"], "recipients": ["賈珍"], "external": [], "verdict": "fix", "note": "賈芹答賈珍"}
+{"id": "ev-c53-0036", "valid": "clear", "actor": "賈珍", "actor_external": [], "recipients": [], "external": [], "verdict": "keep", "note": "賈珍冷笑斥賈芹"}
+{"id": "ev-c53-0037", "valid": "clear", "actor": "尤氏", "actor_external": [], "recipients": [], "external": [], "verdict": "keep", "note": "尤氏回賈母"}
+{"id": "ev-c53-0038", "valid": "clear", "actor": "王熙鳳", "actor_external": [], "recipients": ["賈母"], "external": [], "verdict": "fix", "note": "鳳姐攙賈母笑道"}
+{"id": "ev-c53-0039", "valid": "clear", "actor": "賈母", "actor_external": [], "recipients": [], "external": [], "verdict": "keep", "note": "賈母對尤氏"}
+{"id": "ev-c54-0001", "valid": "clear", "actor": "賈母", "actor_external": [], "recipients": [], "external": [], "verdict": "keep", "note": "賈母說賞"}

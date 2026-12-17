@@ -1,0 +1,7 @@
+# 《红楼梦》社交网络架构 — Python 依赖清单
+# 复现环境：Python 3.10+（Windows / UTF-8），以下为全部第三方依赖。
+# 安装：pip install -r requirements.txt
+numpy>=1.24
+scipy>=1.10
+networkx>=2.8
+matplotlib>=3.7

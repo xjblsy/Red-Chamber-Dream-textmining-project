@@ -1,0 +1,237 @@
+{
+  "n_characters": 80,
+  "n_core": 30,
+  "n_extended": 50,
+  "n_text_units": 1828,
+  "n_comment_units": 4054,
+  "n_incidence_edges": 1540,
+  "n_anchor_located": 2872,
+  "n_events": 4953,
+  "n_events_all": 6800,
+  "n_events_group": 832,
+  "n_events_self": 6,
+  "n_events_unresolved": 31,
+  "n_events_external": 978,
+  "n_events_needs_llm": 0,
+  "n_events_needs_llm_raw": 3155,
+  "llm_stats": {
+    "keep": 5320,
+    "fix": 641,
+    "unclear": 0,
+    "missing": 0,
+    "dropped_invalid": 49,
+    "fix_empty": 0,
+    "external": 534,
+    "new_people": 4953,
+    "new_group": 592,
+    "self": 6,
+    "multi_recipient_events": 122,
+    "multi_recipient_edges": 272,
+    "kept_none": 31,
+    "actor_fixed": 538,
+    "actor_group": 240,
+    "actor_external": 444,
+    "layer": "v3.2_speaker_llm"
+  },
+  "recipient_rules": {
+    "llm_keep": 4939,
+    "llm_fix": 643,
+    "llm_external": 534,
+    "llm_v32_external_actor": 444,
+    "llm_v32_group_actor": 240
+  },
+  "recipient_confidence": {
+    "low": 743,
+    "high": 5620,
+    "medium": 437
+  },
+  "events_by_type": {
+    "對話": 4610,
+    "贈予/傳話": 140,
+    "幫助/合作": 49,
+    "衝突": 154
+  },
+  "n_units_with_events": 887,
+  "n_scenes": 124,
+  "scenes_by_type": {
+    "宴飲/聚會": 50,
+    "責罰/管束": 13,
+    "疾病/醫治": 14,
+    "出行/離別": 11,
+    "死亡/喪葬": 6,
+    "省親/典禮": 7,
+    "婚配/提親": 10,
+    "詩社/創作": 11,
+    "偷竊/欺騙": 2
+  },
+  "n_scene_participations": 564,
+  "scene_size_mean": 4.548,
+  "scene_size_max": 14,
+  "narrative_edges_book": 401,
+  "proj_edges": {
+    "direct": 337,
+    "jaccard": 337,
+    "cosine": 337
+  },
+  "isolates_narrative": [
+    "巧姐",
+    "張華"
+  ],
+  "isolates_comment": [
+    "寶蟾",
+    "藕官",
+    "雪雁",
+    "柳五兒",
+    "彩霞",
+    "王善保家的",
+    "林之孝家的",
+    "馬道婆",
+    "板兒",
+    "馮紫英",
+    "興兒",
+    "王太醫"
+  ],
+  "top_pairs": [
+    {
+      "pair": [
+        "baoyu",
+        "daiyu"
+      ],
+      "n": 342
+    },
+    {
+      "pair": [
+        "baoyu",
+        "xiren"
+      ],
+      "n": 257
+    },
+    {
+      "pair": [
+        "jiamu",
+        "xifeng"
+      ],
+      "n": 138
+    },
+    {
+      "pair": [
+        "baoyu",
+        "qingwen"
+      ],
+      "n": 119
+    },
+    {
+      "pair": [
+        "baochai",
+        "baoyu"
+      ],
+      "n": 98
+    },
+    {
+      "pair": [
+        "baochai",
+        "daiyu"
+      ],
+      "n": 90
+    },
+    {
+      "pair": [
+        "pinger",
+        "xifeng"
+      ],
+      "n": 86
+    },
+    {
+      "pair": [
+        "daiyu",
+        "xiangyun"
+      ],
+      "n": 82
+    },
+    {
+      "pair": [
+        "wangfuren",
+        "xifeng"
+      ],
+      "n": 73
+    },
+    {
+      "pair": [
+        "jialian",
+        "xifeng"
+      ],
+      "n": 73
+    },
+    {
+      "pair": [
+        "baoyu",
+        "xiangyun"
+      ],
+      "n": 71
+    },
+    {
+      "pair": [
+        "baoyu",
+        "sheyue"
+      ],
+      "n": 65
+    },
+    {
+      "pair": [
+        "baoyu",
+        "mingyan"
+      ],
+      "n": 62
+    },
+    {
+      "pair": [
+        "xifeng",
+        "youshi"
+      ],
+      "n": 59
+    },
+    {
+      "pair": [
+        "baoyu",
+        "jiazheng"
+      ],
+      "n": 56
+    },
+    {
+      "pair": [
+        "baoyu",
+        "jiamu"
+      ],
+      "n": 55
+    },
+    {
+      "pair": [
+        "jiamu",
+        "wangfuren"
+      ],
+      "n": 52
+    },
+    {
+      "pair": [
+        "jiamu",
+        "xueyima"
+      ],
+      "n": 51
+    },
+    {
+      "pair": [
+        "baochai",
+        "xiren"
+      ],
+      "n": 50
+    },
+    {
+      "pair": [
+        "baoyu",
+        "zijuan"
+      ],
+      "n": 49
+    }
+  ],
+  "seed": 20261212
+}

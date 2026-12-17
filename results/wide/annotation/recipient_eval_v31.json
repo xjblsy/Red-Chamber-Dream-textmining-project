@@ -1,0 +1,7976 @@
+{
+ "summary": {
+  "layer": "v3.1",
+  "n_items": 200,
+  "status_counts": {
+   "correct": 151,
+   "ambiguous": 16,
+   "wrong": 22,
+   "missing_actor": 5,
+   "external_only": 3,
+   "abstain": 1,
+   "missing_sentence": 2
+  },
+  "evaluable_n": 179,
+  "strict_accuracy": 0.8436,
+  "selective_accuracy": 0.883,
+  "v2_recipient_accuracy_same": 0.6425,
+  "by_type": {
+   "對話": {
+    "n": 97,
+    "strict": 0.9175,
+    "selective": 0.9175,
+    "status": {
+     "correct": 89,
+     "wrong": 8
+    }
+   },
+   "幫助/合作": {
+    "n": 16,
+    "strict": 0.6875,
+    "selective": 0.8462,
+    "status": {
+     "correct": 11,
+     "missing_actor": 2,
+     "abstain": 1,
+     "wrong": 2
+    }
+   },
+   "衝突": {
+    "n": 37,
+    "strict": 0.8108,
+    "selective": 0.8571,
+    "status": {
+     "correct": 30,
+     "wrong": 5,
+     "missing_actor": 1,
+     "external_only": 1
+    }
+   },
+   "贈予/傳話": {
+    "n": 29,
+    "strict": 0.7241,
+    "selective": 0.8077,
+    "status": {
+     "correct": 21,
+     "wrong": 5,
+     "missing_actor": 1,
+     "missing_sentence": 2
+    }
+   }
+  },
+  "by_rule": {
+   "turn_prev_speaker": {
+    "n": 90,
+    "strict": 0.9333,
+    "selective": 0.9333
+   },
+   "llm_fix": {
+    "n": 80,
+    "strict": 0.8375,
+    "selective": 0.8375
+   },
+   "explicit_address": {
+    "n": 18,
+    "strict": 0.9444,
+    "selective": 0.9444
+   },
+   "turn_inherit": {
+    "n": 11,
+    "strict": 1.0,
+    "selective": 1.0
+   },
+   "group_pronoun": {
+    "n": 9,
+    "strict": 0.7778,
+    "selective": 0.7778
+   },
+   "target_explicit": {
+    "n": 8,
+    "strict": 0.875,
+    "selective": 0.875
+   },
+   "__none__": {
+    "n": 6,
+    "strict": 0.0,
+    "selective": null
+   },
+   "llm_external": {
+    "n": 5,
+    "strict": 0.6,
+    "selective": 0.75
+   },
+   "vocative": {
+    "n": 3,
+    "strict": 1.0,
+    "selective": 1.0
+   },
+   "group_explicit": {
+    "n": 3,
+    "strict": 1.0,
+    "selective": 1.0
+   },
+   "target_pronoun": {
+    "n": 2,
+    "strict": 1.0,
+    "selective": 1.0
+   },
+   "no_evidence": {
+    "n": 1,
+    "strict": 1.0,
+    "selective": 1.0
+   },
+   "vocative_role": {
+    "n": 1,
+    "strict": 1.0,
+    "selective": 1.0
+   },
+   "unique_partner": {
+    "n": 1,
+    "strict": 1.0,
+    "selective": 1.0
+   },
+   "passive": {
+    "n": 1,
+    "strict": 1.0,
+    "selective": 1.0
+   },
+   "target_group": {
+    "n": 1,
+    "strict": 1.0,
+    "selective": 1.0
+   },
+   "llm_unclear": {
+    "n": 1,
+    "strict": 0.0,
+    "selective": null
+   }
+  },
+  "needs_llm_share": 0.0056,
+  "pure_recipient_errors_n": 54,
+  "pure_recipient_errors_correct_now": 38,
+  "both_errors_n": 19,
+  "both_errors_correct_now": 10
+ },
+ "rows": [
+  {
+   "sample_id": "S001",
+   "event_id": "ev-c03-0013",
+   "chapter": 3,
+   "unit_id": "ch03-p010",
+   "sentence_idx": 3,
+   "event_type": "對話",
+   "subtype": "說道",
+   "stratum": "對話 × 第 1–20 回",
+   "weight": 67.44,
+   "v2_actor": "wangfuren",
+   "v2_recipient": "xifeng",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "wangfuren",
+   "truth_recipients": [
+    "xifeng"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c03-0014",
+    "ev-c03-0015"
+   ],
+   "v3_recipients": [
+    "xifeng"
+   ],
+   "v3_rules": [
+    "turn_inherit",
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "wangfuren",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S002",
+   "event_id": "ev-c05-0002",
+   "chapter": 5,
+   "unit_id": "ch05-p006",
+   "sentence_idx": 2,
+   "event_type": "贈予/傳話",
+   "subtype": "回道",
+   "stratum": "贈予/傳話 × 第 1–20 回",
+   "weight": 5.43,
+   "v2_actor": "jiarong",
+   "v2_recipient": "qinkeqing",
+   "llm_verdict": "wrong",
+   "llm_error_type": "说话人+受话人都错",
+   "llm_recipient_fix": "賈母",
+   "truth_actor": "jiarong",
+   "truth_recipients": [
+    "jiamu"
+   ],
+   "truth_kind": "fix",
+   "v3_event_ids": [
+    "ev-c05-0001"
+   ],
+   "v3_recipients": [
+    "jiamu"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "jiarong",
+   "v3_actor_fallback": false,
+   "v3_match_score": 8,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S003",
+   "event_id": "ev-c07-0019",
+   "chapter": 7,
+   "unit_id": "ch07-p007",
+   "sentence_idx": 2,
+   "event_type": "對話",
+   "subtype": "笑道",
+   "stratum": "對話 × 第 1–20 回",
+   "weight": 67.44,
+   "v2_actor": "xueyima",
+   "v2_recipient": "wangfuren",
+   "llm_verdict": "wrong",
+   "llm_error_type": "受话人错",
+   "llm_recipient_fix": "周瑞家的",
+   "truth_actor": "xueyima",
+   "truth_recipients": [
+    "zhouruijia"
+   ],
+   "truth_kind": "fix",
+   "v3_event_ids": [
+    "ev-c07-0018"
+   ],
+   "v3_recipients": [
+    "zhouruijia"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "xueyima",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S004",
+   "event_id": "ev-c07-0050",
+   "chapter": 7,
+   "unit_id": "ch07-p014",
+   "sentence_idx": 2,
+   "event_type": "對話",
+   "subtype": "笑道",
+   "stratum": "對話 × 第 1–20 回",
+   "weight": 67.44,
+   "v2_actor": "zhouruijia",
+   "v2_recipient": "baoyu",
+   "llm_verdict": "wrong",
+   "llm_error_type": "受话人错",
+   "llm_recipient_fix": "林黛玉",
+   "truth_actor": "zhouruijia",
+   "truth_recipients": [
+    "daiyu"
+   ],
+   "truth_kind": "fix",
+   "v3_event_ids": [
+    "ev-c07-0046"
+   ],
+   "v3_recipients": [
+    "daiyu"
+   ],
+   "v3_rules": [
+    "vocative"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "zhouruijia",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S005",
+   "event_id": "ev-c07-0052",
+   "chapter": 7,
+   "unit_id": "ch07-p014",
+   "sentence_idx": 4,
+   "event_type": "對話",
+   "subtype": "問道",
+   "stratum": "對話 × 第 1–20 回",
+   "weight": 67.44,
+   "v2_actor": "daiyu",
+   "v2_recipient": "zhouruijia",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "daiyu",
+   "truth_recipients": [
+    "zhouruijia"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c07-0048"
+   ],
+   "v3_recipients": [
+    "zhouruijia"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "daiyu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S006",
+   "event_id": "ev-c07-0105",
+   "chapter": 7,
+   "unit_id": "ch07-p024",
+   "sentence_idx": 2,
+   "event_type": "衝突",
+   "subtype": "喝道",
+   "stratum": "衝突 × 第 1–20 回",
+   "weight": 4.71,
+   "v2_actor": "xifeng",
+   "v2_recipient": "baoyu",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "xifeng",
+   "truth_recipients": [
+    "baoyu"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c07-0095"
+   ],
+   "v3_recipients": [
+    "baoyu"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "xifeng",
+   "v3_actor_fallback": false,
+   "v3_match_score": 8,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S007",
+   "event_id": "ev-c08-0012",
+   "chapter": 8,
+   "unit_id": "ch08-p010",
+   "sentence_idx": 1,
+   "event_type": "對話",
+   "subtype": "笑道",
+   "stratum": "對話 × 第 1–20 回",
+   "weight": 67.44,
+   "v2_actor": "baochai",
+   "v2_recipient": "yinger",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "baochai",
+   "truth_recipients": [
+    "yinger"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c08-0014",
+    "ev-c08-0015",
+    "ev-c08-0018",
+    "ev-c08-0019"
+   ],
+   "v3_recipients": [
+    "baoyu",
+    "yinger"
+   ],
+   "v3_rules": [
+    "explicit_address",
+    "no_evidence",
+    "turn_inherit",
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "high",
+    "low",
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "baochai",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S008",
+   "event_id": "ev-c08-0068",
+   "chapter": 8,
+   "unit_id": "ch08-p020",
+   "sentence_idx": 4,
+   "event_type": "對話",
+   "subtype": "笑道",
+   "stratum": "對話 × 第 1–20 回",
+   "weight": 67.44,
+   "v2_actor": "daiyu",
+   "v2_recipient": "xueyima",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "daiyu",
+   "truth_recipients": [
+    "xueyima"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c08-0051"
+   ],
+   "v3_recipients": [
+    "xueyima"
+   ],
+   "v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "daiyu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S009",
+   "event_id": "ev-c10-0001",
+   "chapter": 10,
+   "unit_id": "ch10-p001",
+   "sentence_idx": 1,
+   "event_type": "衝突",
+   "subtype": "吵鬧",
+   "stratum": "衝突 × 第 1–20 回",
+   "weight": 4.71,
+   "v2_actor": "baoyu",
+   "v2_recipient": "qinzhong",
+   "llm_verdict": "wrong",
+   "llm_error_type": "非互动事件",
+   "llm_recipient_fix": "",
+   "truth_actor": "baoyu",
+   "truth_recipients": [],
+   "truth_kind": "ambiguous",
+   "v3_event_ids": [
+    "ev-c10-0001"
+   ],
+   "v3_recipients": [],
+   "v3_rules": [
+    "llm_external"
+   ],
+   "v3_confidence": [
+    "low"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "baoyu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 5,
+   "status": "ambiguous"
+  },
+  {
+   "sample_id": "S010",
+   "event_id": "ev-c10-0018",
+   "chapter": 10,
+   "unit_id": "ch10-p014",
+   "sentence_idx": 2,
+   "event_type": "贈予/傳話",
+   "subtype": "送了",
+   "stratum": "贈予/傳話 × 第 1–20 回",
+   "weight": 5.43,
+   "v2_actor": "jiarong",
+   "v2_recipient": "jiazhen",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "jiarong",
+   "truth_recipients": [
+    "jiazhen"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c10-0024",
+    "ev-c10-0024-L1"
+   ],
+   "v3_recipients": [
+    "jiazhen",
+    "youshi"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "jiarong",
+   "v3_actor_fallback": false,
+   "v3_match_score": 5,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S011",
+   "event_id": "ev-c11-0064",
+   "chapter": 11,
+   "unit_id": "ch11-p014",
+   "sentence_idx": 1,
+   "event_type": "對話",
+   "subtype": "笑道",
+   "stratum": "對話 × 第 1–20 回",
+   "weight": 67.44,
+   "v2_actor": "xifeng",
+   "v2_recipient": "jiarui",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "xifeng",
+   "truth_recipients": [
+    "jiarui"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c11-0045",
+    "ev-c11-0047"
+   ],
+   "v3_recipients": [
+    "jiarui"
+   ],
+   "v3_rules": [
+    "explicit_address",
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "high",
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "xifeng",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S012",
+   "event_id": "ev-c11-0068",
+   "chapter": 11,
+   "unit_id": "ch11-p014",
+   "sentence_idx": 4,
+   "event_type": "贈予/傳話",
+   "subtype": "回道",
+   "stratum": "贈予/傳話 × 第 1–20 回",
+   "weight": 5.43,
+   "v2_actor": "xifeng",
+   "v2_recipient": "baoyu",
+   "llm_verdict": "wrong",
+   "llm_error_type": "事件类型错",
+   "llm_recipient_fix": "",
+   "truth_actor": "xifeng",
+   "truth_recipients": [],
+   "truth_kind": "ambiguous",
+   "v3_event_ids": [
+    "ev-c11-0053"
+   ],
+   "v3_recipients": [
+    "xifeng"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "xifeng",
+   "v3_actor_fallback": false,
+   "v3_match_score": 8,
+   "status": "ambiguous"
+  },
+  {
+   "sample_id": "S013",
+   "event_id": "ev-c12-0030",
+   "chapter": 12,
+   "unit_id": "ch12-p006",
+   "sentence_idx": 6,
+   "event_type": "對話",
+   "subtype": "笑道",
+   "stratum": "對話 × 第 1–20 回",
+   "weight": 67.44,
+   "v2_actor": "jiaqiang",
+   "v2_recipient": "jiarui",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "jiaqiang",
+   "truth_recipients": [
+    "jiarui"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c12-0028",
+    "ev-c12-0028-L1",
+    "ev-c12-0029",
+    "ev-c12-0030"
+   ],
+   "v3_recipients": [
+    "jiaqiang",
+    "jiarong",
+    "jiarui"
+   ],
+   "v3_rules": [
+    "llm_fix",
+    "turn_inherit"
+   ],
+   "v3_confidence": [
+    "high",
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "jiaqiang",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S014",
+   "event_id": "ev-c13-0014",
+   "chapter": 13,
+   "unit_id": "ch13-p009",
+   "sentence_idx": 3,
+   "event_type": "對話",
+   "subtype": "說道",
+   "stratum": "對話 × 第 1–20 回",
+   "weight": 67.44,
+   "v2_actor": "xuepan",
+   "v2_recipient": "jiazhen",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "xuepan",
+   "truth_recipients": [
+    "jiazhen"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c13-0014"
+   ],
+   "v3_recipients": [
+    "jiazhen"
+   ],
+   "v3_rules": [
+    "explicit_address"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "xuepan",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S015",
+   "event_id": "ev-c13-0021",
+   "chapter": 13,
+   "unit_id": "ch13-p015",
+   "sentence_idx": 1,
+   "event_type": "幫助/合作",
+   "subtype": "料理",
+   "stratum": "幫助/合作 × 第 1–20 回",
+   "weight": 3.0,
+   "v2_actor": "youshi",
+   "v2_recipient": "jiazhen",
+   "llm_verdict": "wrong",
+   "llm_error_type": "非互动事件",
+   "llm_recipient_fix": "",
+   "truth_actor": "youshi",
+   "truth_recipients": [],
+   "truth_kind": "ambiguous",
+   "v3_event_ids": [
+    "ev-c13-0023"
+   ],
+   "v3_recipients": [
+    "jiazhen"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "youshi",
+   "v3_actor_fallback": false,
+   "v3_match_score": 5,
+   "status": "ambiguous"
+  },
+  {
+   "sample_id": "S016",
+   "event_id": "ev-c13-0037",
+   "chapter": 13,
+   "unit_id": "ch13-p017",
+   "sentence_idx": 5,
+   "event_type": "對話",
+   "subtype": "道",
+   "stratum": "對話 × 第 1–20 回",
+   "weight": 67.44,
+   "v2_actor": "jiazhen",
+   "v2_recipient": "wangfuren",
+   "llm_verdict": "wrong",
+   "llm_error_type": "说话人错",
+   "llm_recipient_fix": "",
+   "truth_actor": "jiazhen",
+   "truth_recipients": [
+    "wangfuren"
+   ],
+   "truth_kind": "assumed_orig",
+   "v3_event_ids": [
+    "ev-c13-0036"
+   ],
+   "v3_recipients": [
+    "wangfuren"
+   ],
+   "v3_rules": [
+    "explicit_address"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "jiazhen",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S017",
+   "event_id": "ev-c14-0008",
+   "chapter": 14,
+   "unit_id": "ch14-p012",
+   "sentence_idx": 3,
+   "event_type": "對話",
+   "subtype": "道",
+   "stratum": "對話 × 第 1–20 回",
+   "weight": 67.44,
+   "v2_actor": "xifeng",
+   "v2_recipient": "baoyu",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "xifeng",
+   "truth_recipients": [
+    "baoyu"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c14-0018",
+    "ev-c14-0018-L1",
+    "ev-c14-0020"
+   ],
+   "v3_recipients": [
+    "baoyu",
+    "qinzhong"
+   ],
+   "v3_rules": [
+    "llm_fix",
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "high",
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "xifeng",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S018",
+   "event_id": "ev-c16-0009",
+   "chapter": 16,
+   "unit_id": "ch16-p007",
+   "sentence_idx": 4,
+   "event_type": "贈予/傳話",
+   "subtype": "回道",
+   "stratum": "贈予/傳話 × 第 1–20 回",
+   "weight": 5.43,
+   "v2_actor": "pinger",
+   "v2_recipient": "jialian",
+   "llm_verdict": "wrong",
+   "llm_error_type": "受话人错",
+   "llm_recipient_fix": "王熙鳳",
+   "truth_actor": "pinger",
+   "truth_recipients": [
+    "xifeng"
+   ],
+   "truth_kind": "fix",
+   "v3_event_ids": [
+    "ev-c16-0009"
+   ],
+   "v3_recipients": [
+    "xifeng"
+   ],
+   "v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "pinger",
+   "v3_actor_fallback": false,
+   "v3_match_score": 8,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S019",
+   "event_id": "ev-c16-0010",
+   "chapter": 16,
+   "unit_id": "ch16-p007",
+   "sentence_idx": 4,
+   "event_type": "贈予/傳話",
+   "subtype": "回道",
+   "stratum": "贈予/傳話 × 第 1–20 回",
+   "weight": 5.43,
+   "v2_actor": "pinger",
+   "v2_recipient": "xifeng",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "pinger",
+   "truth_recipients": [
+    "xifeng"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c16-0009"
+   ],
+   "v3_recipients": [
+    "xifeng"
+   ],
+   "v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "pinger",
+   "v3_actor_fallback": false,
+   "v3_match_score": 8,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S020",
+   "event_id": "ev-c16-0047",
+   "chapter": 16,
+   "unit_id": "ch16-p016",
+   "sentence_idx": 1,
+   "event_type": "對話",
+   "subtype": "說",
+   "stratum": "對話 × 第 1–20 回",
+   "weight": 67.44,
+   "v2_actor": "jiaqiang",
+   "v2_recipient": "xifeng",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "jiaqiang",
+   "truth_recipients": [
+    "xifeng"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c16-0049"
+   ],
+   "v3_recipients": [
+    "xifeng"
+   ],
+   "v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "jiaqiang",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S021",
+   "event_id": "ev-c17-0001",
+   "chapter": 17,
+   "unit_id": "ch17-p001",
+   "sentence_idx": 1,
+   "event_type": "幫助/合作",
+   "subtype": "勸解",
+   "stratum": "幫助/合作 × 第 1–20 回",
+   "weight": 3.0,
+   "v2_actor": "ligui",
+   "v2_recipient": "baoyu",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "ligui",
+   "truth_recipients": [
+    "baoyu"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c17-0001"
+   ],
+   "v3_recipients": [
+    "baoyu"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "ligui",
+   "v3_actor_fallback": false,
+   "v3_match_score": 5,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S022",
+   "event_id": "ev-c17-0004",
+   "chapter": 17,
+   "unit_id": "ch17-p001",
+   "sentence_idx": 5,
+   "event_type": "對話",
+   "subtype": "笑道",
+   "stratum": "對話 × 第 1–20 回",
+   "weight": 67.44,
+   "v2_actor": "jiazhen",
+   "v2_recipient": "jiazheng",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "jiazhen",
+   "truth_recipients": [
+    "jiazheng"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c17-0004",
+    "ev-c17-0006",
+    "ev-c17-0008"
+   ],
+   "v3_recipients": [
+    "jiazheng"
+   ],
+   "v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "jiazhen",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S023",
+   "event_id": "ev-c17-0016",
+   "chapter": 17,
+   "unit_id": "ch17-p005",
+   "sentence_idx": 7,
+   "event_type": "贈予/傳話",
+   "subtype": "回道",
+   "stratum": "贈予/傳話 × 第 1–20 回",
+   "weight": 5.43,
+   "v2_actor": "baoyu",
+   "v2_recipient": "jiazheng",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "baoyu",
+   "truth_recipients": [
+    "jiazheng"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c17-0025"
+   ],
+   "v3_recipients": [
+    "jiazheng"
+   ],
+   "v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "baoyu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 8,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S024",
+   "event_id": "ev-c17-0066",
+   "chapter": 17,
+   "unit_id": "ch17-p022",
+   "sentence_idx": 2,
+   "event_type": "衝突",
+   "subtype": "喝道",
+   "stratum": "衝突 × 第 1–20 回",
+   "weight": 4.71,
+   "v2_actor": "baoyu",
+   "v2_recipient": "jiazheng",
+   "llm_verdict": "wrong",
+   "llm_error_type": "说话人+受话人都错",
+   "llm_recipient_fix": "賈寶玉",
+   "truth_actor": "baoyu",
+   "truth_recipients": [
+    "baoyu"
+   ],
+   "truth_kind": "fix",
+   "v3_event_ids": [
+    "ev-c17-0083"
+   ],
+   "v3_recipients": [
+    "baoyu"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "baoyu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 8,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S025",
+   "event_id": "ev-c17-0083",
+   "chapter": 17,
+   "unit_id": "ch17-p027",
+   "sentence_idx": 19,
+   "event_type": "衝突",
+   "subtype": "喝道",
+   "stratum": "衝突 × 第 1–20 回",
+   "weight": 4.71,
+   "v2_actor": "jiazheng",
+   "v2_recipient": "baoyu",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "jiazheng",
+   "truth_recipients": [
+    "baoyu"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c17-0116"
+   ],
+   "v3_recipients": [
+    "baoyu"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "jiazheng",
+   "v3_actor_fallback": false,
+   "v3_match_score": 8,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S026",
+   "event_id": "ev-c18-0016",
+   "chapter": 18,
+   "unit_id": "ch18-p004",
+   "sentence_idx": 6,
+   "event_type": "贈予/傳話",
+   "subtype": "回道",
+   "stratum": "贈予/傳話 × 第 1–20 回",
+   "weight": 5.43,
+   "v2_actor": "linzhixiao",
+   "v2_recipient": "miaoyu",
+   "llm_verdict": "wrong",
+   "llm_error_type": "受话人错",
+   "llm_recipient_fix": "王夫人",
+   "truth_actor": "linzhixiao",
+   "truth_recipients": [
+    "wangfuren"
+   ],
+   "truth_kind": "fix",
+   "v3_event_ids": [
+    "ev-c18-0016"
+   ],
+   "v3_recipients": [
+    "wangfuren"
+   ],
+   "v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "linzhixiao",
+   "v3_actor_fallback": false,
+   "v3_match_score": 8,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S027",
+   "event_id": "ev-c19-0083",
+   "chapter": 19,
+   "unit_id": "ch19-p017",
+   "sentence_idx": 1,
+   "event_type": "對話",
+   "subtype": "笑道",
+   "stratum": "對話 × 第 1–20 回",
+   "weight": 67.44,
+   "v2_actor": "baoyu",
+   "v2_recipient": "xiren",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "baoyu",
+   "truth_recipients": [
+    "xiren"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c19-0082",
+    "ev-c19-0084"
+   ],
+   "v3_recipients": [
+    "xiren"
+   ],
+   "v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "baoyu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S028",
+   "event_id": "ev-c19-0084",
+   "chapter": 19,
+   "unit_id": "ch19-p017",
+   "sentence_idx": 1,
+   "event_type": "衝突",
+   "subtype": "冷笑道",
+   "stratum": "衝突 × 第 1–20 回",
+   "weight": 4.71,
+   "v2_actor": "xiren",
+   "v2_recipient": "baoyu",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "xiren",
+   "truth_recipients": [
+    "baoyu"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c19-0085"
+   ],
+   "v3_recipients": [
+    "baoyu"
+   ],
+   "v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "xiren",
+   "v3_actor_fallback": false,
+   "v3_match_score": 8,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S029",
+   "event_id": "ev-c19-0132",
+   "chapter": 19,
+   "unit_id": "ch19-p027",
+   "sentence_idx": 1,
+   "event_type": "對話",
+   "subtype": "笑道",
+   "stratum": "對話 × 第 1–20 回",
+   "weight": 67.44,
+   "v2_actor": "baochai",
+   "v2_recipient": "baoyu",
+   "llm_verdict": "wrong",
+   "llm_error_type": "受话人错",
+   "llm_recipient_fix": "林黛玉",
+   "truth_actor": "baochai",
+   "truth_recipients": [
+    "daiyu"
+   ],
+   "truth_kind": "fix",
+   "v3_event_ids": [
+    "ev-c19-0129",
+    "ev-c19-0130",
+    "ev-c19-0131",
+    "ev-c19-0131-L1"
+   ],
+   "v3_recipients": [
+    "__GROUP__",
+    "baochai",
+    "baoyu",
+    "daiyu"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "baochai",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S030",
+   "event_id": "ev-c20-0010",
+   "chapter": 20,
+   "unit_id": "ch20-p002",
+   "sentence_idx": 2,
+   "event_type": "對話",
+   "subtype": "說",
+   "stratum": "對話 × 第 1–20 回",
+   "weight": 67.44,
+   "v2_actor": "daiyu",
+   "v2_recipient": "baochai",
+   "llm_verdict": "wrong",
+   "llm_error_type": "受话人错",
+   "llm_recipient_fix": "李嬤嬤",
+   "truth_actor": "daiyu",
+   "truth_recipients": [
+    "limama"
+   ],
+   "truth_kind": "fix",
+   "v3_event_ids": [
+    "ev-c20-0006"
+   ],
+   "v3_recipients": [
+    "limama"
+   ],
+   "v3_rules": [
+    "vocative_role"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "daiyu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S031",
+   "event_id": "ev-c20-0025",
+   "chapter": 20,
+   "unit_id": "ch20-p003",
+   "sentence_idx": 3,
+   "event_type": "幫助/合作",
+   "subtype": "替他",
+   "stratum": "幫助/合作 × 第 1–20 回",
+   "weight": 3.0,
+   "v2_actor": "baoyu",
+   "v2_recipient": "xiren",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "baoyu",
+   "truth_recipients": [
+    "xiren"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c20-0016"
+   ],
+   "v3_recipients": [
+    "xiren"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "baoyu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 5,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S032",
+   "event_id": "ev-c20-0033",
+   "chapter": 20,
+   "unit_id": "ch20-p004",
+   "sentence_idx": 2,
+   "event_type": "幫助/合作",
+   "subtype": "替他",
+   "stratum": "幫助/合作 × 第 1–20 回",
+   "weight": 3.0,
+   "v2_actor": "baoyu",
+   "v2_recipient": "sheyue",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "baoyu",
+   "truth_recipients": [
+    "sheyue"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c20-0024"
+   ],
+   "v3_recipients": [
+    "sheyue"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "baoyu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 5,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S033",
+   "event_id": "ev-c20-0050",
+   "chapter": 20,
+   "unit_id": "ch20-p006",
+   "sentence_idx": 1,
+   "event_type": "衝突",
+   "subtype": "啐道",
+   "stratum": "衝突 × 第 1–20 回",
+   "weight": 4.71,
+   "v2_actor": "zhaoyiniang",
+   "v2_recipient": "xifeng",
+   "llm_verdict": "wrong",
+   "llm_error_type": "受话人错",
+   "llm_recipient_fix": "賈環",
+   "truth_actor": "zhaoyiniang",
+   "truth_recipients": [
+    "jiahuan"
+   ],
+   "truth_kind": "fix",
+   "v3_event_ids": [
+    "ev-c20-0039"
+   ],
+   "v3_recipients": [
+    "jiahuan"
+   ],
+   "v3_rules": [
+    "explicit_address"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "zhaoyiniang",
+   "v3_actor_fallback": false,
+   "v3_match_score": 8,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S034",
+   "event_id": "ev-c20-0051",
+   "chapter": 20,
+   "unit_id": "ch20-p006",
+   "sentence_idx": 1,
+   "event_type": "衝突",
+   "subtype": "啐道",
+   "stratum": "衝突 × 第 1–20 回",
+   "weight": 4.71,
+   "v2_actor": "zhaoyiniang",
+   "v2_recipient": "jiahuan",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "zhaoyiniang",
+   "truth_recipients": [
+    "jiahuan"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c20-0039"
+   ],
+   "v3_recipients": [
+    "jiahuan"
+   ],
+   "v3_rules": [
+    "explicit_address"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "zhaoyiniang",
+   "v3_actor_fallback": false,
+   "v3_match_score": 8,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S035",
+   "event_id": "ev-c21-0026",
+   "chapter": 21,
+   "unit_id": "ch21-p003",
+   "sentence_idx": 10,
+   "event_type": "對話",
+   "subtype": "道",
+   "stratum": "對話 × 第 21–40 回",
+   "weight": 66.61,
+   "v2_actor": "baoyu",
+   "v2_recipient": "xiangyun",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "baoyu",
+   "truth_recipients": [
+    "xiangyun"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c21-0019"
+   ],
+   "v3_recipients": [
+    "xiangyun"
+   ],
+   "v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "baoyu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S036",
+   "event_id": "ev-c21-0044",
+   "chapter": 21,
+   "unit_id": "ch21-p005",
+   "sentence_idx": 7,
+   "event_type": "衝突",
+   "subtype": "冷笑道",
+   "stratum": "衝突 × 第 21–40 回",
+   "weight": 4.5,
+   "v2_actor": "xiren",
+   "v2_recipient": "baoyu",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "xiren",
+   "truth_recipients": [
+    "baoyu"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c21-0035"
+   ],
+   "v3_recipients": [
+    "baoyu"
+   ],
+   "v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "xiren",
+   "v3_actor_fallback": false,
+   "v3_match_score": 8,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S037",
+   "event_id": "ev-c21-0050",
+   "chapter": 21,
+   "unit_id": "ch21-p011",
+   "sentence_idx": 4,
+   "event_type": "幫助/合作",
+   "subtype": "勸他",
+   "stratum": "幫助/合作 × 第 21–40 回",
+   "weight": 2.5,
+   "v2_actor": "xiren",
+   "v2_recipient": "baoyu",
+   "llm_verdict": "wrong",
+   "llm_error_type": "非互动事件",
+   "llm_recipient_fix": "",
+   "truth_actor": "xiren",
+   "truth_recipients": [],
+   "truth_kind": "ambiguous",
+   "v3_event_ids": [
+    "ev-c21-0050"
+   ],
+   "v3_recipients": [
+    "baoyu"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "xiren",
+   "v3_actor_fallback": false,
+   "v3_match_score": 5,
+   "status": "ambiguous"
+  },
+  {
+   "sample_id": "S038",
+   "event_id": "ev-c21-0060",
+   "chapter": 21,
+   "unit_id": "ch21-p011",
+   "sentence_idx": 8,
+   "event_type": "對話",
+   "subtype": "道",
+   "stratum": "對話 × 第 21–40 回",
+   "weight": 66.61,
+   "v2_actor": "baoyu",
+   "v2_recipient": "xiren",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "baoyu",
+   "truth_recipients": [
+    "xiren"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c21-0052",
+    "ev-c21-0054",
+    "ev-c21-0056",
+    "ev-c21-0058",
+    "ev-c21-0060"
+   ],
+   "v3_recipients": [
+    "xiren"
+   ],
+   "v3_rules": [
+    "turn_inherit",
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "baoyu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S039",
+   "event_id": "ev-c22-0068",
+   "chapter": 22,
+   "unit_id": "ch22-p035",
+   "sentence_idx": 1,
+   "event_type": "對話",
+   "subtype": "道",
+   "stratum": "對話 × 第 21–40 回",
+   "weight": 66.61,
+   "v2_actor": "jiazheng",
+   "v2_recipient": "jiamu",
+   "llm_verdict": "wrong",
+   "llm_error_type": "非互动事件",
+   "llm_recipient_fix": "",
+   "truth_actor": "jiazheng",
+   "truth_recipients": [],
+   "truth_kind": "ambiguous",
+   "v3_event_ids": [
+    "ev-c22-0069"
+   ],
+   "v3_recipients": [
+    "jiazheng"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "jiazheng",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "ambiguous"
+  },
+  {
+   "sample_id": "S040",
+   "event_id": "ev-c23-0016",
+   "chapter": 23,
+   "unit_id": "ch23-p007",
+   "sentence_idx": 3,
+   "event_type": "衝突",
+   "subtype": "奚落",
+   "stratum": "衝突 × 第 21–40 回",
+   "weight": 4.5,
+   "v2_actor": "jinchuan",
+   "v2_recipient": "baoyu",
+   "llm_verdict": "wrong",
+   "llm_error_type": "事件类型错",
+   "llm_recipient_fix": "",
+   "truth_actor": "jinchuan",
+   "truth_recipients": [],
+   "truth_kind": "ambiguous",
+   "v3_event_ids": [
+    "ev-c23-0014"
+   ],
+   "v3_recipients": [
+    "caiyun"
+   ],
+   "v3_rules": [
+    "target_pronoun"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "jinchuan",
+   "v3_actor_fallback": false,
+   "v3_match_score": 5,
+   "status": "ambiguous"
+  },
+  {
+   "sample_id": "S041",
+   "event_id": "ev-c24-0054",
+   "chapter": 24,
+   "unit_id": "ch24-p017",
+   "sentence_idx": 2,
+   "event_type": "對話",
+   "subtype": "說道",
+   "stratum": "對話 × 第 21–40 回",
+   "weight": 66.61,
+   "v2_actor": "baoyu",
+   "v2_recipient": "jiayun",
+   "llm_verdict": "wrong",
+   "llm_error_type": "说话人+受话人都错",
+   "llm_recipient_fix": "小紅",
+   "truth_actor": "baoyu",
+   "truth_recipients": [
+    "xiaohong"
+   ],
+   "truth_kind": "fix",
+   "v3_event_ids": [
+    "ev-c24-0056"
+   ],
+   "v3_recipients": [
+    "xiaohong"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "baoyu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S042",
+   "event_id": "ev-c25-0014",
+   "chapter": 25,
+   "unit_id": "ch25-p005",
+   "sentence_idx": 7,
+   "event_type": "衝突",
+   "subtype": "罵道",
+   "stratum": "衝突 × 第 21–40 回",
+   "weight": 4.5,
+   "v2_actor": "zhaoyiniang",
+   "v2_recipient": "jiahuan",
+   "llm_verdict": "wrong",
+   "llm_error_type": "说话人+受话人都错",
+   "llm_recipient_fix": "趙姨娘",
+   "truth_actor": "zhaoyiniang",
+   "truth_recipients": [
+    "zhaoyiniang"
+   ],
+   "truth_kind": "fix",
+   "v3_event_ids": [
+    "ev-c25-0011"
+   ],
+   "v3_recipients": [
+    "zhaoyiniang"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "zhaoyiniang",
+   "v3_actor_fallback": false,
+   "v3_match_score": 8,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S043",
+   "event_id": "ev-c25-0021",
+   "chapter": 25,
+   "unit_id": "ch25-p006",
+   "sentence_idx": 5,
+   "event_type": "贈予/傳話",
+   "subtype": "送了",
+   "stratum": "贈予/傳話 × 第 21–40 回",
+   "weight": 5.11,
+   "v2_actor": "wangfuren",
+   "v2_recipient": "baoyu",
+   "llm_verdict": "wrong",
+   "llm_error_type": "事件类型错",
+   "llm_recipient_fix": "",
+   "truth_actor": "wangfuren",
+   "truth_recipients": [],
+   "truth_kind": "ambiguous",
+   "v3_event_ids": [
+    "ev-c25-0015"
+   ],
+   "v3_recipients": [
+    "baoyu"
+   ],
+   "v3_rules": [
+    "target_explicit"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "wangfuren",
+   "v3_actor_fallback": false,
+   "v3_match_score": 5,
+   "status": "ambiguous"
+  },
+  {
+   "sample_id": "S044",
+   "event_id": "ev-c25-0094",
+   "chapter": 25,
+   "unit_id": "ch25-p013",
+   "sentence_idx": 8,
+   "event_type": "對話",
+   "subtype": "又道",
+   "stratum": "對話 × 第 21–40 回",
+   "weight": 66.61,
+   "v2_actor": "baoyu",
+   "v2_recipient": "xifeng",
+   "llm_verdict": "wrong",
+   "llm_error_type": "受话人错",
+   "llm_recipient_fix": "林黛玉",
+   "truth_actor": "baoyu",
+   "truth_recipients": [
+    "daiyu"
+   ],
+   "truth_kind": "fix",
+   "v3_event_ids": [
+    "ev-c25-0071",
+    "ev-c25-0072"
+   ],
+   "v3_recipients": [
+    "__GROUP__",
+    "daiyu"
+   ],
+   "v3_rules": [
+    "group_pronoun",
+    "vocative"
+   ],
+   "v3_confidence": [
+    "high",
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "baoyu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S045",
+   "event_id": "ev-c25-0112",
+   "chapter": 25,
+   "unit_id": "ch25-p026",
+   "sentence_idx": 11,
+   "event_type": "對話",
+   "subtype": "笑道",
+   "stratum": "對話 × 第 21–40 回",
+   "weight": 66.61,
+   "v2_actor": "baochai",
+   "v2_recipient": "daiyu",
+   "llm_verdict": "wrong",
+   "llm_error_type": "受话人错",
+   "llm_recipient_fix": "賈惜春",
+   "truth_actor": "baochai",
+   "truth_recipients": [
+    "xichun"
+   ],
+   "truth_kind": "fix",
+   "v3_event_ids": [
+    "ev-c25-0089"
+   ],
+   "v3_recipients": [
+    "xichun"
+   ],
+   "v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "baochai",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S046",
+   "event_id": "ev-c26-0029",
+   "chapter": 26,
+   "unit_id": "ch26-p007",
+   "sentence_idx": 5,
+   "event_type": "對話",
+   "subtype": "笑道",
+   "stratum": "對話 × 第 21–40 回",
+   "weight": 66.61,
+   "v2_actor": "jiayun",
+   "v2_recipient": "baoyu",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "jiayun",
+   "truth_recipients": [
+    "baoyu"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c26-0038"
+   ],
+   "v3_recipients": [
+    "baoyu"
+   ],
+   "v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "jiayun",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S047",
+   "event_id": "ev-c26-0032",
+   "chapter": 26,
+   "unit_id": "ch26-p009",
+   "sentence_idx": 2,
+   "event_type": "對話",
+   "subtype": "笑道",
+   "stratum": "對話 × 第 21–40 回",
+   "weight": 66.61,
+   "v2_actor": "jiayun",
+   "v2_recipient": "xiaohong",
+   "llm_verdict": "wrong",
+   "llm_error_type": "受话人错",
+   "llm_recipient_fix": "墜兒",
+   "truth_actor": "jiayun",
+   "truth_recipients": [],
+   "truth_kind": "external",
+   "v3_event_ids": [
+    "ev-c26-0040",
+    "ev-c26-0041",
+    "ev-c26-0042",
+    "ev-c26-0043"
+   ],
+   "v3_recipients": [
+    "jiayun"
+   ],
+   "v3_rules": [
+    "llm_external",
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high",
+    "low"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "jiayun",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S048",
+   "event_id": "ev-c26-0067",
+   "chapter": 26,
+   "unit_id": "ch26-p015",
+   "sentence_idx": 6,
+   "event_type": "衝突",
+   "subtype": "打了",
+   "stratum": "衝突 × 第 21–40 回",
+   "weight": 4.5,
+   "v2_actor": "baoyu",
+   "v2_recipient": "xiren",
+   "llm_verdict": "wrong",
+   "llm_error_type": "非互动事件",
+   "llm_recipient_fix": "",
+   "truth_actor": "baoyu",
+   "truth_recipients": [],
+   "truth_kind": "ambiguous",
+   "v3_event_ids": [
+    "ev-c26-0073"
+   ],
+   "v3_recipients": [
+    "daiyu"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "baoyu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 5,
+   "status": "ambiguous"
+  },
+  {
+   "sample_id": "S049",
+   "event_id": "ev-c26-0090",
+   "chapter": 26,
+   "unit_id": "ch26-p017",
+   "sentence_idx": 7,
+   "event_type": "對話",
+   "subtype": "笑道",
+   "stratum": "對話 × 第 21–40 回",
+   "weight": 66.61,
+   "v2_actor": "xuepan",
+   "v2_recipient": "baoyu",
+   "llm_verdict": "wrong",
+   "llm_error_type": "受话人错",
+   "llm_recipient_fix": "馮紫英",
+   "truth_actor": "xuepan",
+   "truth_recipients": [
+    "fengziying"
+   ],
+   "truth_kind": "fix",
+   "v3_event_ids": [
+    "ev-c26-0096"
+   ],
+   "v3_recipients": [
+    "fengziying"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "xuepan",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S050",
+   "event_id": "ev-c26-0112",
+   "chapter": 26,
+   "unit_id": "ch26-p020",
+   "sentence_idx": 1,
+   "event_type": "幫助/合作",
+   "subtype": "替他",
+   "stratum": "幫助/合作 × 第 21–40 回",
+   "weight": 2.5,
+   "v2_actor": "baoyu",
+   "v2_recipient": "jiazheng",
+   "llm_verdict": "wrong",
+   "llm_error_type": "非互动事件",
+   "llm_recipient_fix": "",
+   "truth_actor": "baoyu",
+   "truth_recipients": [],
+   "truth_kind": "ambiguous",
+   "v3_event_ids": [
+    "ev-c26-0113"
+   ],
+   "v3_recipients": [
+    "baoyu"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "baoyu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 5,
+   "status": "ambiguous"
+  },
+  {
+   "sample_id": "S051",
+   "event_id": "ev-c27-0001",
+   "chapter": 27,
+   "unit_id": "ch27-p001",
+   "sentence_idx": 1,
+   "event_type": "贈予/傳話",
+   "subtype": "送了",
+   "stratum": "贈予/傳話 × 第 21–40 回",
+   "weight": 5.11,
+   "v2_actor": "xiren",
+   "v2_recipient": "baoyu",
+   "llm_verdict": "wrong",
+   "llm_error_type": "受话人错",
+   "llm_recipient_fix": "薛寶釵",
+   "truth_actor": "xiren",
+   "truth_recipients": [
+    "baochai"
+   ],
+   "truth_kind": "fix",
+   "v3_event_ids": [
+    "ev-c27-0001"
+   ],
+   "v3_recipients": [
+    "baochai"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "xiren",
+   "v3_actor_fallback": false,
+   "v3_match_score": 5,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S052",
+   "event_id": "ev-c27-0024",
+   "chapter": 27,
+   "unit_id": "ch27-p009",
+   "sentence_idx": 3,
+   "event_type": "衝突",
+   "subtype": "冷笑道",
+   "stratum": "衝突 × 第 21–40 回",
+   "weight": 4.5,
+   "v2_actor": "qingwen",
+   "v2_recipient": "xiaohong",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "qingwen",
+   "truth_recipients": [
+    "xiaohong"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c27-0039"
+   ],
+   "v3_recipients": [
+    "xiaohong"
+   ],
+   "v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "qingwen",
+   "v3_actor_fallback": false,
+   "v3_match_score": 8,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S053",
+   "event_id": "ev-c27-0025",
+   "chapter": 27,
+   "unit_id": "ch27-p010",
+   "sentence_idx": 3,
+   "event_type": "對話",
+   "subtype": "又道",
+   "stratum": "對話 × 第 21–40 回",
+   "weight": 66.61,
+   "v2_actor": "xiaohong",
+   "v2_recipient": "xifeng",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "xiaohong",
+   "truth_recipients": [
+    "xifeng"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c27-0041",
+    "ev-c27-0043"
+   ],
+   "v3_recipients": [
+    "xifeng"
+   ],
+   "v3_rules": [
+    "llm_fix",
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "high",
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "xiaohong",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S054",
+   "event_id": "ev-c27-0058",
+   "chapter": 27,
+   "unit_id": "ch27-p015",
+   "sentence_idx": 3,
+   "event_type": "對話",
+   "subtype": "說道",
+   "stratum": "對話 × 第 21–40 回",
+   "weight": 66.61,
+   "v2_actor": "tanchun",
+   "v2_recipient": "baoyu",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "tanchun",
+   "truth_recipients": [
+    "baoyu"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c27-0067",
+    "ev-c27-0069",
+    "ev-c27-0071",
+    "ev-c27-0073",
+    "ev-c27-0075"
+   ],
+   "v3_recipients": [
+    "baoyu"
+   ],
+   "v3_rules": [
+    "turn_inherit",
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "tanchun",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S055",
+   "event_id": "ev-c28-0011",
+   "chapter": 28,
+   "unit_id": "ch28-p005",
+   "sentence_idx": 1,
+   "event_type": "對話",
+   "subtype": "道",
+   "stratum": "對話 × 第 21–40 回",
+   "weight": 66.61,
+   "v2_actor": "baoyu",
+   "v2_recipient": "daiyu",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "baoyu",
+   "truth_recipients": [
+    "daiyu"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c28-0011",
+    "ev-c28-0013",
+    "ev-c28-0015"
+   ],
+   "v3_recipients": [
+    "daiyu"
+   ],
+   "v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "baoyu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S056",
+   "event_id": "ev-c28-0086",
+   "chapter": 28,
+   "unit_id": "ch28-p011",
+   "sentence_idx": 2,
+   "event_type": "對話",
+   "subtype": "笑道",
+   "stratum": "對話 × 第 21–40 回",
+   "weight": 66.61,
+   "v2_actor": "baoyu",
+   "v2_recipient": "daiyu",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "baoyu",
+   "truth_recipients": [
+    "daiyu"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c28-0068"
+   ],
+   "v3_recipients": [
+    "daiyu"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "baoyu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S057",
+   "event_id": "ev-c28-0158",
+   "chapter": 28,
+   "unit_id": "ch28-p031",
+   "sentence_idx": 2,
+   "event_type": "對話",
+   "subtype": "道",
+   "stratum": "對話 × 第 21–40 回",
+   "weight": 66.61,
+   "v2_actor": "baoyu",
+   "v2_recipient": "xiren",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "baoyu",
+   "truth_recipients": [
+    "xiren"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c28-0148"
+   ],
+   "v3_recipients": [
+    "xiren"
+   ],
+   "v3_rules": [
+    "unique_partner"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "baoyu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S058",
+   "event_id": "ev-c29-0012",
+   "chapter": 29,
+   "unit_id": "ch29-p004",
+   "sentence_idx": 1,
+   "event_type": "贈予/傳話",
+   "subtype": "打發",
+   "stratum": "贈予/傳話 × 第 21–40 回",
+   "weight": 5.11,
+   "v2_actor": "jiamu",
+   "v2_recipient": "xueyima",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "jiamu",
+   "truth_recipients": [
+    "xueyima"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c29-0009"
+   ],
+   "v3_recipients": [
+    "xueyima"
+   ],
+   "v3_rules": [
+    "target_explicit"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "jiamu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 5,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S059",
+   "event_id": "ev-c29-0080",
+   "chapter": 29,
+   "unit_id": "ch29-p014",
+   "sentence_idx": 2,
+   "event_type": "衝突",
+   "subtype": "冷笑道",
+   "stratum": "衝突 × 第 21–40 回",
+   "weight": 4.5,
+   "v2_actor": "daiyu",
+   "v2_recipient": "baochai",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "daiyu",
+   "truth_recipients": [
+    "baochai"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c29-0069"
+   ],
+   "v3_recipients": [
+    "tanchun"
+   ],
+   "v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "daiyu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 8,
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S060",
+   "event_id": "ev-c29-0087",
+   "chapter": 29,
+   "unit_id": "ch29-p014",
+   "sentence_idx": 12,
+   "event_type": "衝突",
+   "subtype": "嗔著",
+   "stratum": "衝突 × 第 21–40 回",
+   "weight": 4.5,
+   "v2_actor": "baoyu",
+   "v2_recipient": "zhangdaoshi",
+   "llm_verdict": "wrong",
+   "llm_error_type": "非互动事件",
+   "llm_recipient_fix": "",
+   "truth_actor": "baoyu",
+   "truth_recipients": [],
+   "truth_kind": "ambiguous",
+   "v3_event_ids": [
+    "ev-c29-0076"
+   ],
+   "v3_recipients": [
+    "zhangdaoshi"
+   ],
+   "v3_rules": [
+    "target_explicit"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "baoyu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 5,
+   "status": "ambiguous"
+  },
+  {
+   "sample_id": "S061",
+   "event_id": "ev-c29-0096",
+   "chapter": 29,
+   "unit_id": "ch29-p017",
+   "sentence_idx": 4,
+   "event_type": "幫助/合作",
+   "subtype": "解勸",
+   "stratum": "幫助/合作 × 第 21–40 回",
+   "weight": 2.5,
+   "v2_actor": "xueyan",
+   "v2_recipient": "zijuan",
+   "llm_verdict": "wrong",
+   "llm_error_type": "受话人错",
+   "llm_recipient_fix": "賈寶玉、林黛玉",
+   "truth_actor": "xueyan",
+   "truth_recipients": [
+    "baoyu",
+    "daiyu"
+   ],
+   "truth_kind": "fix",
+   "v3_event_ids": [],
+   "v3_recipients": [],
+   "v3_rules": [],
+   "v3_confidence": [],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "",
+   "v3_actor_fallback": false,
+   "v3_match_score": 1,
+   "status": "missing_actor"
+  },
+  {
+   "sample_id": "S062",
+   "event_id": "ev-c30-0002",
+   "chapter": 30,
+   "unit_id": "ch30-p001",
+   "sentence_idx": 2,
+   "event_type": "衝突",
+   "subtype": "啐道",
+   "stratum": "衝突 × 第 21–40 回",
+   "weight": 4.5,
+   "v2_actor": "daiyu",
+   "v2_recipient": "zijuan",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "daiyu",
+   "truth_recipients": [
+    "zijuan"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c30-0002"
+   ],
+   "v3_recipients": [
+    "zijuan"
+   ],
+   "v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "daiyu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 8,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S063",
+   "event_id": "ev-c30-0025",
+   "chapter": 30,
+   "unit_id": "ch30-p004",
+   "sentence_idx": 8,
+   "event_type": "衝突",
+   "subtype": "摔了",
+   "stratum": "衝突 × 第 21–40 回",
+   "weight": 4.5,
+   "v2_actor": "baoyu",
+   "v2_recipient": "daiyu",
+   "llm_verdict": "wrong",
+   "llm_error_type": "说话人+受话人都错",
+   "llm_recipient_fix": "賈寶玉",
+   "truth_actor": "baoyu",
+   "truth_recipients": [
+    "baoyu"
+   ],
+   "truth_kind": "fix",
+   "v3_event_ids": [
+    "ev-c30-0022"
+   ],
+   "v3_recipients": [
+    "daiyu"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "baoyu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 5,
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S064",
+   "event_id": "ev-c30-0059",
+   "chapter": 30,
+   "unit_id": "ch30-p010",
+   "sentence_idx": 7,
+   "event_type": "衝突",
+   "subtype": "罵道",
+   "stratum": "衝突 × 第 21–40 回",
+   "weight": 4.5,
+   "v2_actor": "jinchuan",
+   "v2_recipient": "baoyu",
+   "llm_verdict": "wrong",
+   "llm_error_type": "说话人+受话人都错",
+   "llm_recipient_fix": "金釧兒",
+   "truth_actor": "jinchuan",
+   "truth_recipients": [
+    "jinchuan"
+   ],
+   "truth_kind": "fix",
+   "v3_event_ids": [
+    "ev-c30-0048"
+   ],
+   "v3_recipients": [
+    "jinchuan"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "wangfuren",
+   "v3_actor_fallback": true,
+   "v3_match_score": 4,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S065",
+   "event_id": "ev-c31-0005",
+   "chapter": 31,
+   "unit_id": "ch31-p003",
+   "sentence_idx": 10,
+   "event_type": "衝突",
+   "subtype": "冷笑道",
+   "stratum": "衝突 × 第 21–40 回",
+   "weight": 4.5,
+   "v2_actor": "qingwen",
+   "v2_recipient": "baoyu",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "qingwen",
+   "truth_recipients": [
+    "baoyu"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c31-0006"
+   ],
+   "v3_recipients": [
+    "baoyu"
+   ],
+   "v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "qingwen",
+   "v3_actor_fallback": false,
+   "v3_match_score": 8,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S066",
+   "event_id": "ev-c31-0009",
+   "chapter": 31,
+   "unit_id": "ch31-p004",
+   "sentence_idx": 1,
+   "event_type": "衝突",
+   "subtype": "冷笑道",
+   "stratum": "衝突 × 第 21–40 回",
+   "weight": 4.5,
+   "v2_actor": "qingwen",
+   "v2_recipient": "baoyu",
+   "llm_verdict": "wrong",
+   "llm_error_type": "受话人错",
+   "llm_recipient_fix": "襲人",
+   "truth_actor": "qingwen",
+   "truth_recipients": [
+    "xiren"
+   ],
+   "truth_kind": "fix",
+   "v3_event_ids": [
+    "ev-c31-0009"
+   ],
+   "v3_recipients": [
+    "xiren"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "qingwen",
+   "v3_actor_fallback": false,
+   "v3_match_score": 8,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S067",
+   "event_id": "ev-c31-0031",
+   "chapter": 31,
+   "unit_id": "ch31-p004",
+   "sentence_idx": 6,
+   "event_type": "衝突",
+   "subtype": "吵鬧",
+   "stratum": "衝突 × 第 21–40 回",
+   "weight": 4.5,
+   "v2_actor": "sheyue",
+   "v2_recipient": "xiren",
+   "llm_verdict": "wrong",
+   "llm_error_type": "非互动事件",
+   "llm_recipient_fix": "",
+   "truth_actor": "sheyue",
+   "truth_recipients": [],
+   "truth_kind": "ambiguous",
+   "v3_event_ids": [],
+   "v3_recipients": [],
+   "v3_rules": [],
+   "v3_confidence": [],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "",
+   "v3_actor_fallback": false,
+   "v3_match_score": 1,
+   "status": "missing_actor"
+  },
+  {
+   "sample_id": "S068",
+   "event_id": "ev-c31-0044",
+   "chapter": 31,
+   "unit_id": "ch31-p005",
+   "sentence_idx": 3,
+   "event_type": "對話",
+   "subtype": "笑道",
+   "stratum": "對話 × 第 21–40 回",
+   "weight": 66.61,
+   "v2_actor": "xiren",
+   "v2_recipient": "daiyu",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "xiren",
+   "truth_recipients": [
+    "daiyu"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c31-0029",
+    "ev-c31-0030",
+    "ev-c31-0033",
+    "ev-c31-0036"
+   ],
+   "v3_recipients": [
+    "baoyu",
+    "daiyu",
+    "xiren"
+   ],
+   "v3_rules": [
+    "llm_fix",
+    "turn_prev_speaker",
+    "vocative"
+   ],
+   "v3_confidence": [
+    "high",
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "xiren",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S069",
+   "event_id": "ev-c31-0074",
+   "chapter": 31,
+   "unit_id": "ch31-p006",
+   "sentence_idx": 7,
+   "event_type": "贈予/傳話",
+   "subtype": "遞與",
+   "stratum": "贈予/傳話 × 第 21–40 回",
+   "weight": 5.11,
+   "v2_actor": "baoyu",
+   "v2_recipient": "qingwen",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "baoyu",
+   "truth_recipients": [
+    "qingwen"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c31-0054"
+   ],
+   "v3_recipients": [
+    "qingwen"
+   ],
+   "v3_rules": [
+    "target_explicit"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "baoyu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 5,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S070",
+   "event_id": "ev-c31-0134",
+   "chapter": 31,
+   "unit_id": "ch31-p007",
+   "sentence_idx": 9,
+   "event_type": "對話",
+   "subtype": "道",
+   "stratum": "對話 × 第 21–40 回",
+   "weight": 66.61,
+   "v2_actor": "baoyu",
+   "v2_recipient": "xiren",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "baoyu",
+   "truth_recipients": [
+    "xiren"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c31-0128",
+    "ev-c31-0130",
+    "ev-c31-0132"
+   ],
+   "v3_recipients": [
+    "xiangyun",
+    "xiren"
+   ],
+   "v3_rules": [
+    "explicit_address",
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "high",
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "baoyu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S071",
+   "event_id": "ev-c31-0136",
+   "chapter": 31,
+   "unit_id": "ch31-p007",
+   "sentence_idx": 9,
+   "event_type": "對話",
+   "subtype": "說道",
+   "stratum": "對話 × 第 21–40 回",
+   "weight": 66.61,
+   "v2_actor": "baoyu",
+   "v2_recipient": "xiren",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "baoyu",
+   "truth_recipients": [
+    "xiren"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c31-0128",
+    "ev-c31-0130",
+    "ev-c31-0132"
+   ],
+   "v3_recipients": [
+    "xiangyun",
+    "xiren"
+   ],
+   "v3_rules": [
+    "explicit_address",
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "high",
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "baoyu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S072",
+   "event_id": "ev-c32-0024",
+   "chapter": 32,
+   "unit_id": "ch32-p001",
+   "sentence_idx": 4,
+   "event_type": "對話",
+   "subtype": "道",
+   "stratum": "對話 × 第 21–40 回",
+   "weight": 66.61,
+   "v2_actor": "baoyu",
+   "v2_recipient": "xiren",
+   "llm_verdict": "wrong",
+   "llm_error_type": "受话人错",
+   "llm_recipient_fix": "史湘雲",
+   "truth_actor": "baoyu",
+   "truth_recipients": [
+    "xiangyun"
+   ],
+   "truth_kind": "fix",
+   "v3_event_ids": [
+    "ev-c32-0016",
+    "ev-c32-0019"
+   ],
+   "v3_recipients": [
+    "__GROUP__",
+    "xiangyun"
+   ],
+   "v3_rules": [
+    "group_pronoun",
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "baoyu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S073",
+   "event_id": "ev-c32-0086",
+   "chapter": 32,
+   "unit_id": "ch32-p004",
+   "sentence_idx": 2,
+   "event_type": "贈予/傳話",
+   "subtype": "送與",
+   "stratum": "贈予/傳話 × 第 21–40 回",
+   "weight": 5.11,
+   "v2_actor": "xiren",
+   "v2_recipient": "daiyu",
+   "llm_verdict": "wrong",
+   "llm_error_type": "受话人错",
+   "llm_recipient_fix": "賈寶玉",
+   "truth_actor": "xiren",
+   "truth_recipients": [
+    "baoyu"
+   ],
+   "truth_kind": "fix",
+   "v3_event_ids": [
+    "ev-c32-0062"
+   ],
+   "v3_recipients": [
+    "baoyu"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "xiren",
+   "v3_actor_fallback": false,
+   "v3_match_score": 5,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S074",
+   "event_id": "ev-c33-0001",
+   "chapter": 33,
+   "unit_id": "ch33-p001",
+   "sentence_idx": 3,
+   "event_type": "衝突",
+   "subtype": "數落",
+   "stratum": "衝突 × 第 21–40 回",
+   "weight": 4.5,
+   "v2_actor": "wangfuren",
+   "v2_recipient": "jinchuan",
+   "llm_verdict": "wrong",
+   "llm_error_type": "受话人错",
+   "llm_recipient_fix": "賈寶玉",
+   "truth_actor": "wangfuren",
+   "truth_recipients": [
+    "baoyu"
+   ],
+   "truth_kind": "fix",
+   "v3_event_ids": [
+    "ev-c33-0001"
+   ],
+   "v3_recipients": [
+    "baoyu"
+   ],
+   "v3_rules": [
+    "passive"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "wangfuren",
+   "v3_actor_fallback": false,
+   "v3_match_score": 5,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S075",
+   "event_id": "ev-c34-0067",
+   "chapter": 34,
+   "unit_id": "ch34-p008",
+   "sentence_idx": 5,
+   "event_type": "對話",
+   "subtype": "道",
+   "stratum": "對話 × 第 21–40 回",
+   "weight": 66.61,
+   "v2_actor": "daiyu",
+   "v2_recipient": "qingwen",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "daiyu",
+   "truth_recipients": [
+    "qingwen"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c34-0057",
+    "ev-c34-0059"
+   ],
+   "v3_recipients": [
+    "qingwen"
+   ],
+   "v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "daiyu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S076",
+   "event_id": "ev-c35-0052",
+   "chapter": 35,
+   "unit_id": "ch35-p006",
+   "sentence_idx": 1,
+   "event_type": "對話",
+   "subtype": "笑道",
+   "stratum": "對話 × 第 21–40 回",
+   "weight": 66.61,
+   "v2_actor": "baoyu",
+   "v2_recipient": "jiamu",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "baoyu",
+   "truth_recipients": [
+    "jiamu"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c35-0042",
+    "ev-c35-0044"
+   ],
+   "v3_recipients": [
+    "jiamu"
+   ],
+   "v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "baoyu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S077",
+   "event_id": "ev-c35-0062",
+   "chapter": 35,
+   "unit_id": "ch35-p006",
+   "sentence_idx": 3,
+   "event_type": "幫助/合作",
+   "subtype": "扶著",
+   "stratum": "幫助/合作 × 第 21–40 回",
+   "weight": 2.5,
+   "v2_actor": "baoyu",
+   "v2_recipient": "xifeng",
+   "llm_verdict": "wrong",
+   "llm_error_type": "说话人错",
+   "llm_recipient_fix": "",
+   "truth_actor": "baoyu",
+   "truth_recipients": [
+    "xifeng"
+   ],
+   "truth_kind": "assumed_orig",
+   "v3_event_ids": [
+    "ev-c35-0048"
+   ],
+   "v3_recipients": [
+    "xifeng"
+   ],
+   "v3_rules": [
+    "target_explicit"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "baoyu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 5,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S078",
+   "event_id": "ev-c35-0077",
+   "chapter": 35,
+   "unit_id": "ch35-p008",
+   "sentence_idx": 6,
+   "event_type": "幫助/合作",
+   "subtype": "扶著",
+   "stratum": "幫助/合作 × 第 21–40 回",
+   "weight": 2.5,
+   "v2_actor": "jiamu",
+   "v2_recipient": "xifeng",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "jiamu",
+   "truth_recipients": [
+    "xifeng"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c35-0059"
+   ],
+   "v3_recipients": [
+    "xifeng"
+   ],
+   "v3_rules": [
+    "target_explicit"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "jiamu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 5,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S079",
+   "event_id": "ev-c35-0100",
+   "chapter": 35,
+   "unit_id": "ch35-p010",
+   "sentence_idx": 5,
+   "event_type": "對話",
+   "subtype": "笑道",
+   "stratum": "對話 × 第 21–40 回",
+   "weight": 66.61,
+   "v2_actor": "baoyu",
+   "v2_recipient": "yuchuan",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "baoyu",
+   "truth_recipients": [
+    "yuchuan"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c35-0074"
+   ],
+   "v3_recipients": [
+    "yuchuan"
+   ],
+   "v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "baoyu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S080",
+   "event_id": "ev-c35-0122",
+   "chapter": 35,
+   "unit_id": "ch35-p013",
+   "sentence_idx": 2,
+   "event_type": "對話",
+   "subtype": "道",
+   "stratum": "對話 × 第 21–40 回",
+   "weight": 66.61,
+   "v2_actor": "baoyu",
+   "v2_recipient": "yinger",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "baoyu",
+   "truth_recipients": [
+    "yinger"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c35-0086",
+    "ev-c35-0090",
+    "ev-c35-0093",
+    "ev-c35-0095",
+    "ev-c35-0097",
+    "ev-c35-0099",
+    "ev-c35-0101",
+    "ev-c35-0103",
+    "ev-c35-0105",
+    "ev-c35-0107"
+   ],
+   "v3_recipients": [
+    "yinger"
+   ],
+   "v3_rules": [
+    "explicit_address",
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "high",
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "baoyu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S081",
+   "event_id": "ev-c35-0138",
+   "chapter": 35,
+   "unit_id": "ch35-p013",
+   "sentence_idx": 2,
+   "event_type": "對話",
+   "subtype": "道",
+   "stratum": "對話 × 第 21–40 回",
+   "weight": 66.61,
+   "v2_actor": "yinger",
+   "v2_recipient": "baoyu",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "yinger",
+   "truth_recipients": [
+    "baoyu"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c35-0087",
+    "ev-c35-0088",
+    "ev-c35-0089",
+    "ev-c35-0092",
+    "ev-c35-0094",
+    "ev-c35-0096",
+    "ev-c35-0098",
+    "ev-c35-0100",
+    "ev-c35-0102",
+    "ev-c35-0104",
+    "ev-c35-0106"
+   ],
+   "v3_recipients": [
+    "baoyu",
+    "xiren",
+    "yinger"
+   ],
+   "v3_rules": [
+    "llm_fix",
+    "turn_inherit",
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "high",
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "yinger",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S082",
+   "event_id": "ev-c36-0001",
+   "chapter": 36,
+   "unit_id": "ch36-p002",
+   "sentence_idx": 2,
+   "event_type": "贈予/傳話",
+   "subtype": "孝敬",
+   "stratum": "贈予/傳話 × 第 21–40 回",
+   "weight": 5.11,
+   "v2_actor": "jinchuan",
+   "v2_recipient": "xifeng",
+   "llm_verdict": "wrong",
+   "llm_error_type": "说话人错",
+   "llm_recipient_fix": "",
+   "truth_actor": "jinchuan",
+   "truth_recipients": [],
+   "truth_kind": "ambiguous",
+   "v3_event_ids": [
+    "ev-c36-0002"
+   ],
+   "v3_recipients": [
+    "xifeng"
+   ],
+   "v3_rules": [
+    "target_pronoun"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "jinchuan",
+   "v3_actor_fallback": false,
+   "v3_match_score": 5,
+   "status": "ambiguous"
+  },
+  {
+   "sample_id": "S083",
+   "event_id": "ev-c36-0037",
+   "chapter": 36,
+   "unit_id": "ch36-p004",
+   "sentence_idx": 2,
+   "event_type": "衝突",
+   "subtype": "冷笑道",
+   "stratum": "衝突 × 第 21–40 回",
+   "weight": 4.5,
+   "v2_actor": "xifeng",
+   "v2_recipient": "jiamu",
+   "llm_verdict": "wrong",
+   "llm_error_type": "受话人错",
+   "llm_recipient_fix": "執事媳婦子",
+   "truth_actor": "xifeng",
+   "truth_recipients": [
+    "__GROUP__"
+   ],
+   "truth_kind": "group",
+   "v3_event_ids": [
+    "ev-c36-0032"
+   ],
+   "v3_recipients": [
+    "__GROUP__"
+   ],
+   "v3_rules": [
+    "turn_inherit"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "xifeng",
+   "v3_actor_fallback": false,
+   "v3_match_score": 8,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S084",
+   "event_id": "ev-c36-0047",
+   "chapter": 36,
+   "unit_id": "ch36-p005",
+   "sentence_idx": 11,
+   "event_type": "幫助/合作",
+   "subtype": "替他",
+   "stratum": "幫助/合作 × 第 21–40 回",
+   "weight": 2.5,
+   "v2_actor": "xiren",
+   "v2_recipient": "baochai",
+   "llm_verdict": "wrong",
+   "llm_error_type": "说话人+受话人都错",
+   "llm_recipient_fix": "襲人",
+   "truth_actor": "xiren",
+   "truth_recipients": [
+    "xiren"
+   ],
+   "truth_kind": "fix",
+   "v3_event_ids": [
+    "ev-c36-0042"
+   ],
+   "v3_recipients": [
+    "xiren"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "xiren",
+   "v3_actor_fallback": false,
+   "v3_match_score": 5,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S085",
+   "event_id": "ev-c36-0067",
+   "chapter": 36,
+   "unit_id": "ch36-p009",
+   "sentence_idx": 2,
+   "event_type": "對話",
+   "subtype": "說",
+   "stratum": "對話 × 第 21–40 回",
+   "weight": 66.61,
+   "v2_actor": "baoyu",
+   "v2_recipient": "lingguan",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "baoyu",
+   "truth_recipients": [
+    "lingguan"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c36-0061",
+    "ev-c36-0062"
+   ],
+   "v3_recipients": [
+    "baoyu"
+   ],
+   "v3_rules": [
+    "llm_external",
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high",
+    "low"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "baoyu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S086",
+   "event_id": "ev-c37-0086",
+   "chapter": 37,
+   "unit_id": "ch37-p010",
+   "sentence_idx": 1,
+   "event_type": "贈予/傳話",
+   "subtype": "遞與",
+   "stratum": "贈予/傳話 × 第 21–40 回",
+   "weight": 5.11,
+   "v2_actor": "yingchun",
+   "v2_recipient": "baochai",
+   "llm_verdict": "wrong",
+   "llm_error_type": "受话人错",
+   "llm_recipient_fix": "眾人",
+   "truth_actor": "yingchun",
+   "truth_recipients": [
+    "__GROUP__"
+   ],
+   "truth_kind": "group",
+   "v3_event_ids": [
+    "ev-c37-0053"
+   ],
+   "v3_recipients": [
+    "__GROUP__"
+   ],
+   "v3_rules": [
+    "target_group"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "yingchun",
+   "v3_actor_fallback": false,
+   "v3_match_score": 5,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S087",
+   "event_id": "ev-c37-0105",
+   "chapter": 37,
+   "unit_id": "ch37-p024",
+   "sentence_idx": 2,
+   "event_type": "對話",
+   "subtype": "道",
+   "stratum": "對話 × 第 21–40 回",
+   "weight": 66.61,
+   "v2_actor": "liwan",
+   "v2_recipient": "tanchun",
+   "llm_verdict": "wrong",
+   "llm_error_type": "受话人错",
+   "llm_recipient_fix": "眾人",
+   "truth_actor": "liwan",
+   "truth_recipients": [
+    "__GROUP__"
+   ],
+   "truth_kind": "group",
+   "v3_event_ids": [
+    "ev-c37-0069",
+    "ev-c37-0071",
+    "ev-c37-0074"
+   ],
+   "v3_recipients": [
+    "__GROUP__",
+    "baoyu"
+   ],
+   "v3_rules": [
+    "group_pronoun",
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high",
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "liwan",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S088",
+   "event_id": "ev-c37-0178",
+   "chapter": 37,
+   "unit_id": "ch37-p035",
+   "sentence_idx": 3,
+   "event_type": "對話",
+   "subtype": "道",
+   "stratum": "對話 × 第 21–40 回",
+   "weight": 66.61,
+   "v2_actor": "xiangyun",
+   "v2_recipient": "baochai",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "xiangyun",
+   "truth_recipients": [
+    "baochai"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c37-0138",
+    "ev-c37-0140",
+    "ev-c37-0142",
+    "ev-c37-0144"
+   ],
+   "v3_recipients": [
+    "baochai"
+   ],
+   "v3_rules": [
+    "explicit_address",
+    "turn_inherit",
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "high",
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "xiangyun",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S089",
+   "event_id": "ev-c38-0034",
+   "chapter": 38,
+   "unit_id": "ch38-p005",
+   "sentence_idx": 12,
+   "event_type": "對話",
+   "subtype": "道",
+   "stratum": "對話 × 第 21–40 回",
+   "weight": 66.61,
+   "v2_actor": "xifeng",
+   "v2_recipient": "pinger",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "xifeng",
+   "truth_recipients": [
+    "pinger"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c38-0024",
+    "ev-c38-0025",
+    "ev-c38-0027"
+   ],
+   "v3_recipients": [
+    "__GROUP__",
+    "pinger",
+    "yuanyang"
+   ],
+   "v3_rules": [
+    "group_pronoun",
+    "llm_fix",
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "high",
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "xifeng",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S090",
+   "event_id": "ev-c38-0035",
+   "chapter": 38,
+   "unit_id": "ch38-p005",
+   "sentence_idx": 12,
+   "event_type": "對話",
+   "subtype": "道",
+   "stratum": "對話 × 第 21–40 回",
+   "weight": 66.61,
+   "v2_actor": "xifeng",
+   "v2_recipient": "yuanyang",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "xifeng",
+   "truth_recipients": [
+    "yuanyang"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c38-0024",
+    "ev-c38-0025",
+    "ev-c38-0027"
+   ],
+   "v3_recipients": [
+    "__GROUP__",
+    "pinger",
+    "yuanyang"
+   ],
+   "v3_rules": [
+    "group_pronoun",
+    "llm_fix",
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "high",
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "xifeng",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S091",
+   "event_id": "ev-c39-0087",
+   "chapter": 39,
+   "unit_id": "ch39-p007",
+   "sentence_idx": 1,
+   "event_type": "贈予/傳話",
+   "subtype": "打發",
+   "stratum": "贈予/傳話 × 第 21–40 回",
+   "weight": 5.11,
+   "v2_actor": "jiamu",
+   "v2_recipient": "xifeng",
+   "llm_verdict": "wrong",
+   "llm_error_type": "说话人+受话人都错",
+   "llm_recipient_fix": "賈母",
+   "truth_actor": "jiamu",
+   "truth_recipients": [
+    "jiamu"
+   ],
+   "truth_kind": "fix",
+   "v3_event_ids": [
+    "ev-c39-0073"
+   ],
+   "v3_recipients": [
+    "laolao"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "jiamu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 5,
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S092",
+   "event_id": "ev-c39-0117",
+   "chapter": 39,
+   "unit_id": "ch39-p010",
+   "sentence_idx": 5,
+   "event_type": "衝突",
+   "subtype": "罵道",
+   "stratum": "衝突 × 第 21–40 回",
+   "weight": 4.5,
+   "v2_actor": "baoyu",
+   "v2_recipient": "mingyan",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "baoyu",
+   "truth_recipients": [
+    "mingyan"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c39-0100"
+   ],
+   "v3_recipients": [
+    "mingyan"
+   ],
+   "v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "baoyu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 8,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S093",
+   "event_id": "ev-c40-0060",
+   "chapter": 40,
+   "unit_id": "ch40-p005",
+   "sentence_idx": 2,
+   "event_type": "對話",
+   "subtype": "說",
+   "stratum": "對話 × 第 21–40 回",
+   "weight": 66.61,
+   "v2_actor": "jiamu",
+   "v2_recipient": "xifeng",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "jiamu",
+   "truth_recipients": [
+    "xifeng"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c40-0044"
+   ],
+   "v3_recipients": [
+    "xifeng"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "jiamu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S094",
+   "event_id": "ev-c40-0136",
+   "chapter": 40,
+   "unit_id": "ch40-p011",
+   "sentence_idx": 10,
+   "event_type": "贈予/傳話",
+   "subtype": "回道",
+   "stratum": "贈予/傳話 × 第 21–40 回",
+   "weight": 5.11,
+   "v2_actor": "wangfuren",
+   "v2_recipient": "xifeng",
+   "llm_verdict": "wrong",
+   "llm_error_type": "受话人错",
+   "llm_recipient_fix": "賈母",
+   "truth_actor": "wangfuren",
+   "truth_recipients": [
+    "jiamu"
+   ],
+   "truth_kind": "fix",
+   "v3_event_ids": [
+    "ev-c40-0098"
+   ],
+   "v3_recipients": [
+    "jiamu"
+   ],
+   "v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "wangfuren",
+   "v3_actor_fallback": false,
+   "v3_match_score": 8,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S095",
+   "event_id": "ev-c40-0139",
+   "chapter": 40,
+   "unit_id": "ch40-p011",
+   "sentence_idx": 12,
+   "event_type": "對話",
+   "subtype": "笑道",
+   "stratum": "對話 × 第 21–40 回",
+   "weight": 66.61,
+   "v2_actor": "jiamu",
+   "v2_recipient": "xueyima",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "jiamu",
+   "truth_recipients": [
+    "xueyima"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c40-0101"
+   ],
+   "v3_recipients": [
+    "xueyima"
+   ],
+   "v3_rules": [
+    "explicit_address"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "jiamu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S096",
+   "event_id": "ev-c40-0141",
+   "chapter": 40,
+   "unit_id": "ch40-p011",
+   "sentence_idx": 13,
+   "event_type": "對話",
+   "subtype": "笑道",
+   "stratum": "對話 × 第 21–40 回",
+   "weight": 66.61,
+   "v2_actor": "jiamu",
+   "v2_recipient": "tanchun",
+   "llm_verdict": "wrong",
+   "llm_error_type": "受话人错",
+   "llm_recipient_fix": "薛姨媽",
+   "truth_actor": "jiamu",
+   "truth_recipients": [
+    "xueyima"
+   ],
+   "truth_kind": "fix",
+   "v3_event_ids": [
+    "ev-c40-0103"
+   ],
+   "v3_recipients": [
+    "tanchun"
+   ],
+   "v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "jiamu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S097",
+   "event_id": "ev-c40-0192",
+   "chapter": 40,
+   "unit_id": "ch40-p016",
+   "sentence_idx": 5,
+   "event_type": "對話",
+   "subtype": "道",
+   "stratum": "對話 × 第 21–40 回",
+   "weight": 66.61,
+   "v2_actor": "jiamu",
+   "v2_recipient": "yuanyang",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "jiamu",
+   "truth_recipients": [
+    "yuanyang"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c40-0138",
+    "ev-c40-0141",
+    "ev-c40-0143",
+    "ev-c40-0145"
+   ],
+   "v3_recipients": [
+    "yuanyang"
+   ],
+   "v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "jiamu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S098",
+   "event_id": "ev-c40-0246",
+   "chapter": 40,
+   "unit_id": "ch40-p016",
+   "sentence_idx": 16,
+   "event_type": "對話",
+   "subtype": "道",
+   "stratum": "對話 × 第 21–40 回",
+   "weight": 66.61,
+   "v2_actor": "yuanyang",
+   "v2_recipient": "jiamu",
+   "llm_verdict": "wrong",
+   "llm_error_type": "受话人错",
+   "llm_recipient_fix": "劉姥姥",
+   "truth_actor": "yuanyang",
+   "truth_recipients": [
+    "laolao"
+   ],
+   "truth_kind": "fix",
+   "v3_event_ids": [
+    "ev-c40-0188",
+    "ev-c40-0191"
+   ],
+   "v3_recipients": [
+    "laolao"
+   ],
+   "v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "yuanyang",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S099",
+   "event_id": "ev-c41-0074",
+   "chapter": 41,
+   "unit_id": "ch41-p006",
+   "sentence_idx": 15,
+   "event_type": "衝突",
+   "subtype": "冷笑道",
+   "stratum": "衝突 × 第 41–60 回",
+   "weight": 4.7,
+   "v2_actor": "miaoyu",
+   "v2_recipient": "daiyu",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "miaoyu",
+   "truth_recipients": [
+    "daiyu"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c41-0062"
+   ],
+   "v3_recipients": [
+    "daiyu"
+   ],
+   "v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "miaoyu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 8,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S100",
+   "event_id": "ev-c42-0077",
+   "chapter": 42,
+   "unit_id": "ch42-p014",
+   "sentence_idx": 1,
+   "event_type": "衝突",
+   "subtype": "冷笑道",
+   "stratum": "衝突 × 第 41–60 回",
+   "weight": 4.7,
+   "v2_actor": "baochai",
+   "v2_recipient": "xichun",
+   "llm_verdict": "wrong",
+   "llm_error_type": "受话人错",
+   "llm_recipient_fix": "賈寶玉",
+   "truth_actor": "baochai",
+   "truth_recipients": [
+    "baoyu"
+   ],
+   "truth_kind": "fix",
+   "v3_event_ids": [
+    "ev-c42-0075"
+   ],
+   "v3_recipients": [
+    "baoyu"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "baochai",
+   "v3_actor_fallback": false,
+   "v3_match_score": 8,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S101",
+   "event_id": "ev-c42-0090",
+   "chapter": 42,
+   "unit_id": "ch42-p015",
+   "sentence_idx": 1,
+   "event_type": "對話",
+   "subtype": "笑道",
+   "stratum": "對話 × 第 41–60 回",
+   "weight": 68.81,
+   "v2_actor": "baochai",
+   "v2_recipient": "tanchun",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "baochai",
+   "truth_recipients": [
+    "tanchun"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c42-0086"
+   ],
+   "v3_recipients": [
+    "tanchun"
+   ],
+   "v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "baochai",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S102",
+   "event_id": "ev-c43-0006",
+   "chapter": 43,
+   "unit_id": "ch43-p001",
+   "sentence_idx": 3,
+   "event_type": "對話",
+   "subtype": "笑道",
+   "stratum": "對話 × 第 41–60 回",
+   "weight": 68.81,
+   "v2_actor": "wangfuren",
+   "v2_recipient": "xifeng",
+   "llm_verdict": "wrong",
+   "llm_error_type": "受话人错",
+   "llm_recipient_fix": "賈母",
+   "truth_actor": "wangfuren",
+   "truth_recipients": [
+    "jiamu"
+   ],
+   "truth_kind": "fix",
+   "v3_event_ids": [
+    "ev-c43-0003",
+    "ev-c43-0005"
+   ],
+   "v3_recipients": [
+    "jiamu"
+   ],
+   "v3_rules": [
+    "llm_fix",
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "high",
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "wangfuren",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S103",
+   "event_id": "ev-c43-0102",
+   "chapter": 43,
+   "unit_id": "ch43-p009",
+   "sentence_idx": 5,
+   "event_type": "贈予/傳話",
+   "subtype": "打發",
+   "stratum": "贈予/傳話 × 第 41–60 回",
+   "weight": 5.44,
+   "v2_actor": "jiamu",
+   "v2_recipient": "liwan",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "jiamu",
+   "truth_recipients": [
+    "liwan"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c43-0075"
+   ],
+   "v3_recipients": [
+    "baoyu"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "jiamu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 5,
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S104",
+   "event_id": "ev-c44-0015",
+   "chapter": 44,
+   "unit_id": "ch44-p003",
+   "sentence_idx": 3,
+   "event_type": "幫助/合作",
+   "subtype": "扶著",
+   "stratum": "幫助/合作 × 第 41–60 回",
+   "weight": 2.6,
+   "v2_actor": "xifeng",
+   "v2_recipient": "pinger",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "xifeng",
+   "truth_recipients": [
+    "pinger"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c44-0012"
+   ],
+   "v3_recipients": [
+    "pinger"
+   ],
+   "v3_rules": [
+    "target_pronoun"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "xifeng",
+   "v3_actor_fallback": false,
+   "v3_match_score": 5,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S105",
+   "event_id": "ev-c44-0054",
+   "chapter": 44,
+   "unit_id": "ch44-p011",
+   "sentence_idx": 6,
+   "event_type": "衝突",
+   "subtype": "啐道",
+   "stratum": "衝突 × 第 41–60 回",
+   "weight": 4.7,
+   "v2_actor": "jiamu",
+   "v2_recipient": "jialian",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "jiamu",
+   "truth_recipients": [
+    "jialian"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c44-0055"
+   ],
+   "v3_recipients": [
+    "jialian"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "jiamu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 8,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S106",
+   "event_id": "ev-c44-0063",
+   "chapter": 44,
+   "unit_id": "ch44-p012",
+   "sentence_idx": 4,
+   "event_type": "幫助/合作",
+   "subtype": "安慰",
+   "stratum": "幫助/合作 × 第 41–60 回",
+   "weight": 2.6,
+   "v2_actor": "xifeng",
+   "v2_recipient": "jiamu",
+   "llm_verdict": "wrong",
+   "llm_error_type": "受话人错",
+   "llm_recipient_fix": "平兒",
+   "truth_actor": "xifeng",
+   "truth_recipients": [
+    "pinger"
+   ],
+   "truth_kind": "fix",
+   "v3_event_ids": [
+    "ev-c44-0062"
+   ],
+   "v3_recipients": [
+    "pinger"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "xifeng",
+   "v3_actor_fallback": false,
+   "v3_match_score": 5,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S107",
+   "event_id": "ev-c44-0067",
+   "chapter": 44,
+   "unit_id": "ch44-p014",
+   "sentence_idx": 2,
+   "event_type": "衝突",
+   "subtype": "喝道",
+   "stratum": "衝突 × 第 41–60 回",
+   "weight": 4.7,
+   "v2_actor": "xifeng",
+   "v2_recipient": "linzhixiao",
+   "llm_verdict": "wrong",
+   "llm_error_type": "受话人错",
+   "llm_recipient_fix": "",
+   "truth_actor": "xifeng",
+   "truth_recipients": [],
+   "truth_kind": "ambiguous",
+   "v3_event_ids": [
+    "ev-c44-0068"
+   ],
+   "v3_recipients": [],
+   "v3_rules": [
+    "llm_external"
+   ],
+   "v3_confidence": [
+    "low"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "xifeng",
+   "v3_actor_fallback": false,
+   "v3_match_score": 8,
+   "status": "ambiguous"
+  },
+  {
+   "sample_id": "S108",
+   "event_id": "ev-c45-0050",
+   "chapter": 45,
+   "unit_id": "ch45-p013",
+   "sentence_idx": 2,
+   "event_type": "對話",
+   "subtype": "說道",
+   "stratum": "對話 × 第 41–60 回",
+   "weight": 68.81,
+   "v2_actor": "daiyu",
+   "v2_recipient": "baoyu",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "daiyu",
+   "truth_recipients": [
+    "baoyu"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c45-0063",
+    "ev-c45-0065",
+    "ev-c45-0067"
+   ],
+   "v3_recipients": [
+    "baoyu"
+   ],
+   "v3_rules": [
+    "llm_fix",
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "high",
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "daiyu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S109",
+   "event_id": "ev-c46-0014",
+   "chapter": 46,
+   "unit_id": "ch46-p006",
+   "sentence_idx": 1,
+   "event_type": "對話",
+   "subtype": "說道",
+   "stratum": "對話 × 第 41–60 回",
+   "weight": 68.81,
+   "v2_actor": "yuanyang",
+   "v2_recipient": "xingfuren",
+   "llm_verdict": "wrong",
+   "llm_error_type": "受话人错",
+   "llm_recipient_fix": "琥珀",
+   "truth_actor": "yuanyang",
+   "truth_recipients": [],
+   "truth_kind": "external",
+   "v3_event_ids": [
+    "ev-c46-0020"
+   ],
+   "v3_recipients": [],
+   "v3_rules": [
+    "llm_external"
+   ],
+   "v3_confidence": [
+    "low"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "yuanyang",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "external_only"
+  },
+  {
+   "sample_id": "S110",
+   "event_id": "ev-c46-0028",
+   "chapter": 46,
+   "unit_id": "ch46-p007",
+   "sentence_idx": 2,
+   "event_type": "衝突",
+   "subtype": "啐道",
+   "stratum": "衝突 × 第 41–60 回",
+   "weight": 4.7,
+   "v2_actor": "yuanyang",
+   "v2_recipient": "pinger",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "yuanyang",
+   "truth_recipients": [
+    "pinger"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c46-0030"
+   ],
+   "v3_recipients": [
+    "pinger"
+   ],
+   "v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "yuanyang",
+   "v3_actor_fallback": false,
+   "v3_match_score": 8,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S111",
+   "event_id": "ev-c46-0054",
+   "chapter": 46,
+   "unit_id": "ch46-p010",
+   "sentence_idx": 2,
+   "event_type": "對話",
+   "subtype": "笑道",
+   "stratum": "對話 × 第 41–60 回",
+   "weight": 68.81,
+   "v2_actor": "baoyu",
+   "v2_recipient": "pinger",
+   "llm_verdict": "wrong",
+   "llm_error_type": "受话人错",
+   "llm_recipient_fix": "襲人",
+   "truth_actor": "baoyu",
+   "truth_recipients": [
+    "xiren"
+   ],
+   "truth_kind": "fix",
+   "v3_event_ids": [
+    "ev-c46-0055",
+    "ev-c46-0057"
+   ],
+   "v3_recipients": [
+    "pinger",
+    "xiren"
+   ],
+   "v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "baoyu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S112",
+   "event_id": "ev-c46-0104",
+   "chapter": 46,
+   "unit_id": "ch46-p016",
+   "sentence_idx": 2,
+   "event_type": "對話",
+   "subtype": "笑道",
+   "stratum": "對話 × 第 41–60 回",
+   "weight": 68.81,
+   "v2_actor": "jiamu",
+   "v2_recipient": "xifeng",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "jiamu",
+   "truth_recipients": [
+    "xifeng"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c46-0085",
+    "ev-c46-0087",
+    "ev-c46-0089",
+    "ev-c46-0091",
+    "ev-c46-0093"
+   ],
+   "v3_recipients": [
+    "__GROUP__",
+    "xifeng"
+   ],
+   "v3_rules": [
+    "group_explicit",
+    "llm_fix",
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "high",
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "jiamu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S113",
+   "event_id": "ev-c47-0017",
+   "chapter": 47,
+   "unit_id": "ch47-p003",
+   "sentence_idx": 4,
+   "event_type": "對話",
+   "subtype": "道",
+   "stratum": "對話 × 第 41–60 回",
+   "weight": 68.81,
+   "v2_actor": "tanchun",
+   "v2_recipient": "jiamu",
+   "llm_verdict": "wrong",
+   "llm_error_type": "受话人错",
+   "llm_recipient_fix": "王熙鳳",
+   "truth_actor": "tanchun",
+   "truth_recipients": [
+    "xifeng"
+   ],
+   "truth_kind": "fix",
+   "v3_event_ids": [
+    "ev-c47-0013"
+   ],
+   "v3_recipients": [
+    "xifeng"
+   ],
+   "v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "tanchun",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S114",
+   "event_id": "ev-c47-0020",
+   "chapter": 47,
+   "unit_id": "ch47-p004",
+   "sentence_idx": 3,
+   "event_type": "贈予/傳話",
+   "subtype": "遞了",
+   "stratum": "贈予/傳話 × 第 41–60 回",
+   "weight": 5.44,
+   "v2_actor": "jiamu",
+   "v2_recipient": "xifeng",
+   "llm_verdict": "wrong",
+   "llm_error_type": "说话人错",
+   "llm_recipient_fix": "",
+   "truth_actor": "jiamu",
+   "truth_recipients": [
+    "xifeng"
+   ],
+   "truth_kind": "assumed_orig",
+   "v3_event_ids": [
+    "ev-c47-0015"
+   ],
+   "v3_recipients": [
+    "xifeng"
+   ],
+   "v3_rules": [
+    "target_explicit"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "jiamu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 5,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S115",
+   "event_id": "ev-c47-0040",
+   "chapter": 47,
+   "unit_id": "ch47-p004",
+   "sentence_idx": 5,
+   "event_type": "對話",
+   "subtype": "道",
+   "stratum": "對話 × 第 41–60 回",
+   "weight": 68.81,
+   "v2_actor": "jiamu",
+   "v2_recipient": "yuanyang",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "jiamu",
+   "truth_recipients": [
+    "yuanyang"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c47-0024",
+    "ev-c47-0025",
+    "ev-c47-0028",
+    "ev-c47-0029",
+    "ev-c47-0030"
+   ],
+   "v3_recipients": [
+    "jiamu",
+    "xifeng",
+    "xueyima",
+    "yuanyang"
+   ],
+   "v3_rules": [
+    "explicit_address",
+    "llm_fix",
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "high",
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "jiamu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S116",
+   "event_id": "ev-c47-0043",
+   "chapter": 47,
+   "unit_id": "ch47-p004",
+   "sentence_idx": 5,
+   "event_type": "對話",
+   "subtype": "笑道",
+   "stratum": "對話 × 第 41–60 回",
+   "weight": 68.81,
+   "v2_actor": "yuanyang",
+   "v2_recipient": "xueyima",
+   "llm_verdict": "wrong",
+   "llm_error_type": "受话人错",
+   "llm_recipient_fix": "賈母",
+   "truth_actor": "yuanyang",
+   "truth_recipients": [
+    "jiamu"
+   ],
+   "truth_kind": "fix",
+   "v3_event_ids": [
+    "ev-c47-0020",
+    "ev-c47-0021",
+    "ev-c47-0022",
+    "ev-c47-0023",
+    "ev-c47-0024",
+    "ev-c47-0025",
+    "ev-c47-0026",
+    "ev-c47-0027",
+    "ev-c47-0028",
+    "ev-c47-0029",
+    "ev-c47-0030"
+   ],
+   "v3_recipients": [
+    "__GROUP__",
+    "jiamu",
+    "xifeng",
+    "xueyima",
+    "yuanyang"
+   ],
+   "v3_rules": [
+    "explicit_address",
+    "group_explicit",
+    "llm_fix",
+    "turn_inherit",
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "high",
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "xueyima",
+   "v3_actor_fallback": true,
+   "v3_match_score": 3,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S117",
+   "event_id": "ev-c47-0058",
+   "chapter": 47,
+   "unit_id": "ch47-p006",
+   "sentence_idx": 5,
+   "event_type": "對話",
+   "subtype": "問",
+   "stratum": "對話 × 第 41–60 回",
+   "weight": 68.81,
+   "v2_actor": "jiamu",
+   "v2_recipient": "xifeng",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "jiamu",
+   "truth_recipients": [
+    "xifeng"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c47-0039",
+    "ev-c47-0040"
+   ],
+   "v3_recipients": [
+    "__GROUP__",
+    "jiamu"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "jiamu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S118",
+   "event_id": "ev-c47-0063",
+   "chapter": 47,
+   "unit_id": "ch47-p006",
+   "sentence_idx": 6,
+   "event_type": "對話",
+   "subtype": "道",
+   "stratum": "對話 × 第 41–60 回",
+   "weight": 68.81,
+   "v2_actor": "jiamu",
+   "v2_recipient": "jialian",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "jiamu",
+   "truth_recipients": [
+    "jialian"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c47-0042",
+    "ev-c47-0044"
+   ],
+   "v3_recipients": [
+    "jialian"
+   ],
+   "v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "jiamu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S119",
+   "event_id": "ev-c47-0072",
+   "chapter": 47,
+   "unit_id": "ch47-p008",
+   "sentence_idx": 1,
+   "event_type": "贈予/傳話",
+   "subtype": "打發",
+   "stratum": "贈予/傳話 × 第 41–60 回",
+   "weight": 5.44,
+   "v2_actor": "jiamu",
+   "v2_recipient": "xingfuren",
+   "llm_verdict": "wrong",
+   "llm_error_type": "说话人+受话人都错",
+   "llm_recipient_fix": "賈母",
+   "truth_actor": "jiamu",
+   "truth_recipients": [
+    "jiamu"
+   ],
+   "truth_kind": "fix",
+   "v3_event_ids": [
+    "ev-c47-0052"
+   ],
+   "v3_recipients": [
+    "xingfuren"
+   ],
+   "v3_rules": [
+    "target_explicit"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "jiamu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 5,
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S120",
+   "event_id": "ev-c49-0009",
+   "chapter": 49,
+   "unit_id": "ch49-p006",
+   "sentence_idx": 3,
+   "event_type": "對話",
+   "subtype": "道",
+   "stratum": "對話 × 第 41–60 回",
+   "weight": 68.81,
+   "v2_actor": "qingwen",
+   "v2_recipient": "xiren",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "qingwen",
+   "truth_recipients": [
+    "xiren"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c49-0010"
+   ],
+   "v3_recipients": [
+    "xiren"
+   ],
+   "v3_rules": [
+    "explicit_address"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "qingwen",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S121",
+   "event_id": "ev-c49-0029",
+   "chapter": 49,
+   "unit_id": "ch49-p008",
+   "sentence_idx": 6,
+   "event_type": "贈予/傳話",
+   "subtype": "送到",
+   "stratum": "贈予/傳話 × 第 41–60 回",
+   "weight": 5.44,
+   "v2_actor": "xifeng",
+   "v2_recipient": "yingchun",
+   "llm_verdict": "wrong",
+   "llm_error_type": "非互动事件",
+   "llm_recipient_fix": "",
+   "truth_actor": "xifeng",
+   "truth_recipients": [],
+   "truth_kind": "ambiguous",
+   "v3_event_ids": [
+    "ev-c49-0027"
+   ],
+   "v3_recipients": [
+    "yingchun"
+   ],
+   "v3_rules": [
+    "target_explicit"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "xifeng",
+   "v3_actor_fallback": false,
+   "v3_match_score": 5,
+   "status": "ambiguous"
+  },
+  {
+   "sample_id": "S122",
+   "event_id": "ev-c49-0032",
+   "chapter": 49,
+   "unit_id": "ch49-p012",
+   "sentence_idx": 3,
+   "event_type": "對話",
+   "subtype": "笑道",
+   "stratum": "對話 × 第 41–60 回",
+   "weight": 68.81,
+   "v2_actor": "baochai",
+   "v2_recipient": "xiangling",
+   "llm_verdict": "wrong",
+   "llm_error_type": "受话人错",
+   "llm_recipient_fix": "史湘雲",
+   "truth_actor": "baochai",
+   "truth_recipients": [
+    "xiangyun"
+   ],
+   "truth_kind": "fix",
+   "v3_event_ids": [
+    "ev-c49-0029",
+    "ev-c49-0031"
+   ],
+   "v3_recipients": [
+    "xiangyun"
+   ],
+   "v3_rules": [
+    "llm_fix",
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "high",
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "baochai",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S123",
+   "event_id": "ev-c49-0048",
+   "chapter": 49,
+   "unit_id": "ch49-p013",
+   "sentence_idx": 3,
+   "event_type": "對話",
+   "subtype": "笑道",
+   "stratum": "對話 × 第 41–60 回",
+   "weight": 68.81,
+   "v2_actor": "baochai",
+   "v2_recipient": "xiangyun",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "baochai",
+   "truth_recipients": [
+    "xiangyun"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c49-0038",
+    "ev-c49-0040"
+   ],
+   "v3_recipients": [
+    "baochai",
+    "xiangyun"
+   ],
+   "v3_rules": [
+    "llm_fix",
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "high",
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "baochai",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S124",
+   "event_id": "ev-c50-0007",
+   "chapter": 50,
+   "unit_id": "ch50-p025",
+   "sentence_idx": 1,
+   "event_type": "對話",
+   "subtype": "笑道",
+   "stratum": "對話 × 第 41–60 回",
+   "weight": 68.81,
+   "v2_actor": "liwan",
+   "v2_recipient": "xuebaoqin",
+   "llm_verdict": "wrong",
+   "llm_error_type": "受话人错",
+   "llm_recipient_fix": "眾人",
+   "truth_actor": "liwan",
+   "truth_recipients": [
+    "__GROUP__"
+   ],
+   "truth_kind": "group",
+   "v3_event_ids": [
+    "ev-c50-0008"
+   ],
+   "v3_recipients": [
+    "__GROUP__"
+   ],
+   "v3_rules": [
+    "group_pronoun"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "liwan",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S125",
+   "event_id": "ev-c50-0025",
+   "chapter": 50,
+   "unit_id": "ch50-p092",
+   "sentence_idx": 3,
+   "event_type": "贈予/傳話",
+   "subtype": "遞了",
+   "stratum": "贈予/傳話 × 第 41–60 回",
+   "weight": 5.44,
+   "v2_actor": "daiyu",
+   "v2_recipient": "xiangyun",
+   "llm_verdict": "wrong",
+   "llm_error_type": "受话人错",
+   "llm_recipient_fix": "賈寶玉",
+   "truth_actor": "daiyu",
+   "truth_recipients": [
+    "baoyu"
+   ],
+   "truth_kind": "fix",
+   "v3_event_ids": [
+    "ev-c50-0022"
+   ],
+   "v3_recipients": [
+    "baoyu"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "daiyu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 5,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S126",
+   "event_id": "ev-c50-0042",
+   "chapter": 50,
+   "unit_id": "ch50-p092",
+   "sentence_idx": 6,
+   "event_type": "對話",
+   "subtype": "又道",
+   "stratum": "對話 × 第 41–60 回",
+   "weight": 68.81,
+   "v2_actor": "baochai",
+   "v2_recipient": "liwan",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "baochai",
+   "truth_recipients": [
+    "liwan"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c50-0028",
+    "ev-c50-0030",
+    "ev-c50-0032"
+   ],
+   "v3_recipients": [
+    "__GROUP__",
+    "daiyu",
+    "xiangyun"
+   ],
+   "v3_rules": [
+    "group_pronoun",
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "baochai",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S127",
+   "event_id": "ev-c50-0072",
+   "chapter": 50,
+   "unit_id": "ch50-p112",
+   "sentence_idx": 3,
+   "event_type": "幫助/合作",
+   "subtype": "扶著",
+   "stratum": "幫助/合作 × 第 41–60 回",
+   "weight": 2.6,
+   "v2_actor": "jiamu",
+   "v2_recipient": "liwan",
+   "llm_verdict": "wrong",
+   "llm_error_type": "说话人+受话人都错",
+   "llm_recipient_fix": "賈母",
+   "truth_actor": "jiamu",
+   "truth_recipients": [
+    "jiamu"
+   ],
+   "truth_kind": "fix",
+   "v3_event_ids": [
+    "ev-c50-0053"
+   ],
+   "v3_recipients": [],
+   "v3_rules": [
+    "llm_unclear"
+   ],
+   "v3_confidence": [
+    "low"
+   ],
+   "v3_needs_llm": true,
+   "v3_actor_matched": "jiamu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 5,
+   "status": "abstain"
+  },
+  {
+   "sample_id": "S128",
+   "event_id": "ev-c50-0096",
+   "chapter": 50,
+   "unit_id": "ch50-p115",
+   "sentence_idx": 3,
+   "event_type": "對話",
+   "subtype": "笑道",
+   "stratum": "對話 × 第 41–60 回",
+   "weight": 68.81,
+   "v2_actor": "xueyima",
+   "v2_recipient": "jiamu",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "xueyima",
+   "truth_recipients": [
+    "jiamu"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c50-0075",
+    "ev-c50-0077",
+    "ev-c50-0079"
+   ],
+   "v3_recipients": [
+    "jiamu"
+   ],
+   "v3_rules": [
+    "llm_fix",
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "high",
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "xueyima",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S129",
+   "event_id": "ev-c50-0122",
+   "chapter": 50,
+   "unit_id": "ch50-p117",
+   "sentence_idx": 4,
+   "event_type": "對話",
+   "subtype": "笑道",
+   "stratum": "對話 × 第 41–60 回",
+   "weight": 68.81,
+   "v2_actor": "daiyu",
+   "v2_recipient": "liwan",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "daiyu",
+   "truth_recipients": [
+    "liwan"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c50-0095",
+    "ev-c50-0096",
+    "ev-c50-0106"
+   ],
+   "v3_recipients": [
+    "__GROUP__",
+    "daiyu",
+    "liwan"
+   ],
+   "v3_rules": [
+    "llm_fix",
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "high",
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "daiyu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S130",
+   "event_id": "ev-c51-0020",
+   "chapter": 51,
+   "unit_id": "ch51-p026",
+   "sentence_idx": 2,
+   "event_type": "對話",
+   "subtype": "笑道",
+   "stratum": "對話 × 第 41–60 回",
+   "weight": 68.81,
+   "v2_actor": "xifeng",
+   "v2_recipient": "xiren",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "xifeng",
+   "truth_recipients": [
+    "xiren"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c51-0016",
+    "ev-c51-0018"
+   ],
+   "v3_recipients": [
+    "__GROUP__",
+    "pinger"
+   ],
+   "v3_rules": [
+    "llm_fix",
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "high",
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "xifeng",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S131",
+   "event_id": "ev-c51-0026",
+   "chapter": 51,
+   "unit_id": "ch51-p028",
+   "sentence_idx": 1,
+   "event_type": "贈予/傳話",
+   "subtype": "送去",
+   "stratum": "贈予/傳話 × 第 41–60 回",
+   "weight": 5.44,
+   "v2_actor": "sheyue",
+   "v2_recipient": "qingwen",
+   "llm_verdict": "wrong",
+   "llm_error_type": "受话人错",
+   "llm_recipient_fix": "襲人",
+   "truth_actor": "sheyue",
+   "truth_recipients": [
+    "xiren"
+   ],
+   "truth_kind": "fix",
+   "v3_event_ids": [],
+   "v3_recipients": [],
+   "v3_rules": [],
+   "v3_confidence": [],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "",
+   "v3_actor_fallback": false,
+   "v3_match_score": 1,
+   "status": "missing_actor"
+  },
+  {
+   "sample_id": "S132",
+   "event_id": "ev-c51-0047",
+   "chapter": 51,
+   "unit_id": "ch51-p029",
+   "sentence_idx": 6,
+   "event_type": "贈予/傳話",
+   "subtype": "遞與",
+   "stratum": "贈予/傳話 × 第 41–60 回",
+   "weight": 5.44,
+   "v2_actor": "baoyu",
+   "v2_recipient": "sheyue",
+   "llm_verdict": "wrong",
+   "llm_error_type": "说话人+受话人都错",
+   "llm_recipient_fix": "賈寶玉",
+   "truth_actor": "baoyu",
+   "truth_recipients": [
+    "baoyu"
+   ],
+   "truth_kind": "fix",
+   "v3_event_ids": [
+    "ev-c51-0038"
+   ],
+   "v3_recipients": [
+    "sheyue"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "baoyu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 5,
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S133",
+   "event_id": "ev-c51-0095",
+   "chapter": 51,
+   "unit_id": "ch51-p036",
+   "sentence_idx": 4,
+   "event_type": "幫助/合作",
+   "subtype": "勸他",
+   "stratum": "幫助/合作 × 第 41–60 回",
+   "weight": 2.6,
+   "v2_actor": "xiren",
+   "v2_recipient": "sheyue",
+   "llm_verdict": "wrong",
+   "llm_error_type": "说话人+受话人都错",
+   "llm_recipient_fix": "麝月",
+   "truth_actor": "xiren",
+   "truth_recipients": [
+    "sheyue"
+   ],
+   "truth_kind": "fix",
+   "v3_event_ids": [
+    "ev-c51-0090"
+   ],
+   "v3_recipients": [
+    "xiren"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "xiren",
+   "v3_actor_fallback": false,
+   "v3_match_score": 5,
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S134",
+   "event_id": "ev-c52-0021",
+   "chapter": 52,
+   "unit_id": "ch52-p005",
+   "sentence_idx": 4,
+   "event_type": "贈予/傳話",
+   "subtype": "遞與",
+   "stratum": "贈予/傳話 × 第 41–60 回",
+   "weight": 5.44,
+   "v2_actor": "sheyue",
+   "v2_recipient": "baoyu",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "sheyue",
+   "truth_recipients": [
+    "baoyu"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c52-0018"
+   ],
+   "v3_recipients": [
+    "baoyu"
+   ],
+   "v3_rules": [
+    "target_explicit"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "sheyue",
+   "v3_actor_fallback": false,
+   "v3_match_score": 5,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S135",
+   "event_id": "ev-c52-0107",
+   "chapter": 52,
+   "unit_id": "ch52-p017",
+   "sentence_idx": 1,
+   "event_type": "衝突",
+   "subtype": "冷笑道",
+   "stratum": "衝突 × 第 41–60 回",
+   "weight": 4.7,
+   "v2_actor": "qingwen",
+   "v2_recipient": "sheyue",
+   "llm_verdict": "wrong",
+   "llm_error_type": "受话人错",
+   "llm_recipient_fix": "墜兒娘",
+   "truth_actor": "qingwen",
+   "truth_recipients": [],
+   "truth_kind": "external",
+   "v3_event_ids": [
+    "ev-c52-0094"
+   ],
+   "v3_recipients": [
+    "qingwen"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "qingwen",
+   "v3_actor_fallback": false,
+   "v3_match_score": 8,
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S136",
+   "event_id": "ev-c54-0120",
+   "chapter": 54,
+   "unit_id": "ch54-p013",
+   "sentence_idx": 17,
+   "event_type": "對話",
+   "subtype": "笑道",
+   "stratum": "對話 × 第 41–60 回",
+   "weight": 68.81,
+   "v2_actor": "xifeng",
+   "v2_recipient": "xiangyun",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "xifeng",
+   "truth_recipients": [
+    "xiangyun"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c54-0111",
+    "ev-c54-0113"
+   ],
+   "v3_recipients": [
+    "__GROUP__",
+    "xiangyun"
+   ],
+   "v3_rules": [
+    "llm_fix",
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "high",
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "xifeng",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S137",
+   "event_id": "ev-c54-0126",
+   "chapter": 54,
+   "unit_id": "ch54-p013",
+   "sentence_idx": 19,
+   "event_type": "贈予/傳話",
+   "subtype": "吩咐道",
+   "stratum": "贈予/傳話 × 第 41–60 回",
+   "weight": 5.44,
+   "v2_actor": "xifeng",
+   "v2_recipient": "jiamu",
+   "llm_verdict": "wrong",
+   "llm_error_type": "说话人+受话人都错",
+   "llm_recipient_fix": "下人",
+   "truth_actor": "xifeng",
+   "truth_recipients": [
+    "__GROUP__"
+   ],
+   "truth_kind": "group",
+   "v3_event_ids": [
+    "ev-c54-0118"
+   ],
+   "v3_recipients": [
+    "__GROUP__"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "jiamu",
+   "v3_actor_fallback": true,
+   "v3_match_score": 4,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S138",
+   "event_id": "ev-c55-0030",
+   "chapter": 55,
+   "unit_id": "ch55-p011",
+   "sentence_idx": 1,
+   "event_type": "衝突",
+   "subtype": "冷笑道",
+   "stratum": "衝突 × 第 41–60 回",
+   "weight": 4.7,
+   "v2_actor": "pinger",
+   "v2_recipient": "tanchun",
+   "llm_verdict": "wrong",
+   "llm_error_type": "受话人错",
+   "llm_recipient_fix": "眾媳婦",
+   "truth_actor": "pinger",
+   "truth_recipients": [
+    "__GROUP__"
+   ],
+   "truth_kind": "group",
+   "v3_event_ids": [
+    "ev-c55-0033"
+   ],
+   "v3_recipients": [
+    "__GROUP__"
+   ],
+   "v3_rules": [
+    "group_pronoun"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "pinger",
+   "v3_actor_fallback": false,
+   "v3_match_score": 8,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S139",
+   "event_id": "ev-c56-0004",
+   "chapter": 56,
+   "unit_id": "ch56-p002",
+   "sentence_idx": 2,
+   "event_type": "對話",
+   "subtype": "笑道",
+   "stratum": "對話 × 第 41–60 回",
+   "weight": 68.81,
+   "v2_actor": "liwan",
+   "v2_recipient": "pinger",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "liwan",
+   "truth_recipients": [
+    "pinger"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c56-0001",
+    "ev-c56-0002",
+    "ev-c56-0003",
+    "ev-c56-0004",
+    "ev-c56-0004-L1",
+    "ev-c56-0005",
+    "ev-c56-0006",
+    "ev-c56-0007"
+   ],
+   "v3_recipients": [
+    "liwan",
+    "pinger",
+    "tanchun"
+   ],
+   "v3_rules": [
+    "llm_fix",
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "high",
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "tanchun",
+   "v3_actor_fallback": true,
+   "v3_match_score": 3,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S140",
+   "event_id": "ev-c57-0018",
+   "chapter": 57,
+   "unit_id": "ch57-p005",
+   "sentence_idx": 1,
+   "event_type": "對話",
+   "subtype": "笑道",
+   "stratum": "對話 × 第 41–60 回",
+   "weight": 68.81,
+   "v2_actor": "baoyu",
+   "v2_recipient": "zijuan",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "baoyu",
+   "truth_recipients": [
+    "zijuan"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c57-0015",
+    "ev-c57-0016"
+   ],
+   "v3_recipients": [
+    "baoyu",
+    "zijuan"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "baoyu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S141",
+   "event_id": "ev-c57-0092",
+   "chapter": 57,
+   "unit_id": "ch57-p015",
+   "sentence_idx": 4,
+   "event_type": "衝突",
+   "subtype": "啐道",
+   "stratum": "衝突 × 第 41–60 回",
+   "weight": 4.7,
+   "v2_actor": "daiyu",
+   "v2_recipient": "zijuan",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "daiyu",
+   "truth_recipients": [
+    "zijuan"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c57-0083"
+   ],
+   "v3_recipients": [
+    "zijuan"
+   ],
+   "v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "daiyu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 8,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S142",
+   "event_id": "ev-c57-0116",
+   "chapter": 57,
+   "unit_id": "ch57-p020",
+   "sentence_idx": 4,
+   "event_type": "對話",
+   "subtype": "問",
+   "stratum": "對話 × 第 41–60 回",
+   "weight": 68.81,
+   "v2_actor": "xingxiuyan",
+   "v2_recipient": "baochai",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "xingxiuyan",
+   "truth_recipients": [
+    "baochai"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c57-0100",
+    "ev-c57-0102",
+    "ev-c57-0104",
+    "ev-c57-0106"
+   ],
+   "v3_recipients": [
+    "baochai"
+   ],
+   "v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "xingxiuyan",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S143",
+   "event_id": "ev-c57-0183",
+   "chapter": 57,
+   "unit_id": "ch57-p022",
+   "sentence_idx": 4,
+   "event_type": "對話",
+   "subtype": "笑道",
+   "stratum": "對話 × 第 41–60 回",
+   "weight": 68.81,
+   "v2_actor": "xiangyun",
+   "v2_recipient": "daiyu",
+   "llm_verdict": "wrong",
+   "llm_error_type": "受话人错",
+   "llm_recipient_fix": "眾人",
+   "truth_actor": "xiangyun",
+   "truth_recipients": [
+    "__GROUP__"
+   ],
+   "truth_kind": "group",
+   "v3_event_ids": [
+    "ev-c57-0146",
+    "ev-c57-0147",
+    "ev-c57-0147-L1"
+   ],
+   "v3_recipients": [
+    "daiyu",
+    "xiangyun",
+    "xueyima"
+   ],
+   "v3_rules": [
+    "llm_fix",
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "high",
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "xiangyun",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S144",
+   "event_id": "ev-c57-0198",
+   "chapter": 57,
+   "unit_id": "ch57-p023",
+   "sentence_idx": 5,
+   "event_type": "對話",
+   "subtype": "笑道",
+   "stratum": "對話 × 第 41–60 回",
+   "weight": 68.81,
+   "v2_actor": "baochai",
+   "v2_recipient": "xiangyun",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "baochai",
+   "truth_recipients": [
+    "xiangyun"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c57-0152",
+    "ev-c57-0155"
+   ],
+   "v3_recipients": [
+    "xiangyun"
+   ],
+   "v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "baochai",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S145",
+   "event_id": "ev-c58-0021",
+   "chapter": 58,
+   "unit_id": "ch58-p012",
+   "sentence_idx": 4,
+   "event_type": "對話",
+   "subtype": "說",
+   "stratum": "對話 × 第 41–60 回",
+   "weight": 68.81,
+   "v2_actor": "xiren",
+   "v2_recipient": "qingwen",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "xiren",
+   "truth_recipients": [
+    "qingwen"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c58-0028",
+    "ev-c58-0028-EXT",
+    "ev-c58-0030",
+    "ev-c58-0033"
+   ],
+   "v3_recipients": [
+    "baoyu",
+    "fangguan",
+    "qingwen"
+   ],
+   "v3_rules": [
+    "llm_external",
+    "llm_fix",
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "high",
+    "low",
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "xiren",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S146",
+   "event_id": "ev-c58-0028",
+   "chapter": 58,
+   "unit_id": "ch58-p012",
+   "sentence_idx": 4,
+   "event_type": "對話",
+   "subtype": "道",
+   "stratum": "對話 × 第 41–60 回",
+   "weight": 68.81,
+   "v2_actor": "xiren",
+   "v2_recipient": "fangguan",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "xiren",
+   "truth_recipients": [
+    "fangguan"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c58-0028",
+    "ev-c58-0028-EXT",
+    "ev-c58-0030",
+    "ev-c58-0033"
+   ],
+   "v3_recipients": [
+    "baoyu",
+    "fangguan",
+    "qingwen"
+   ],
+   "v3_rules": [
+    "llm_external",
+    "llm_fix",
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "high",
+    "low",
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "xiren",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S147",
+   "event_id": "ev-c59-0032",
+   "chapter": 59,
+   "unit_id": "ch59-p010",
+   "sentence_idx": 3,
+   "event_type": "衝突",
+   "subtype": "冷笑道",
+   "stratum": "衝突 × 第 41–60 回",
+   "weight": 4.7,
+   "v2_actor": "yinger",
+   "v2_recipient": "ouguan",
+   "llm_verdict": "wrong",
+   "llm_error_type": "受话人错",
+   "llm_recipient_fix": "婆子",
+   "truth_actor": "yinger",
+   "truth_recipients": [
+    "__GROUP__"
+   ],
+   "truth_kind": "group",
+   "v3_event_ids": [
+    "ev-c59-0031"
+   ],
+   "v3_recipients": [],
+   "v3_rules": [
+    "llm_external"
+   ],
+   "v3_confidence": [
+    "low"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "yinger",
+   "v3_actor_fallback": false,
+   "v3_match_score": 8,
+   "status": "external_only"
+  },
+  {
+   "sample_id": "S148",
+   "event_id": "ev-c60-0031",
+   "chapter": 60,
+   "unit_id": "ch60-p009",
+   "sentence_idx": 3,
+   "event_type": "衝突",
+   "subtype": "鬧起來",
+   "stratum": "衝突 × 第 41–60 回",
+   "weight": 4.7,
+   "v2_actor": "fangguan",
+   "v2_recipient": "xiren",
+   "llm_verdict": "wrong",
+   "llm_error_type": "受话人错",
+   "llm_recipient_fix": "趙姨娘",
+   "truth_actor": "fangguan",
+   "truth_recipients": [
+    "zhaoyiniang"
+   ],
+   "truth_kind": "fix",
+   "v3_event_ids": [
+    "ev-c60-0031"
+   ],
+   "v3_recipients": [
+    "zhaoyiniang"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "fangguan",
+   "v3_actor_fallback": false,
+   "v3_match_score": 5,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S149",
+   "event_id": "ev-c60-0051",
+   "chapter": 60,
+   "unit_id": "ch60-p020",
+   "sentence_idx": 2,
+   "event_type": "幫助/合作",
+   "subtype": "勸了",
+   "stratum": "幫助/合作 × 第 41–60 回",
+   "weight": 2.6,
+   "v2_actor": "tanchun",
+   "v2_recipient": "fangguan",
+   "llm_verdict": "wrong",
+   "llm_error_type": "说话人错",
+   "llm_recipient_fix": "",
+   "truth_actor": "tanchun",
+   "truth_recipients": [
+    "fangguan"
+   ],
+   "truth_kind": "assumed_orig",
+   "v3_event_ids": [
+    "ev-c60-0054"
+   ],
+   "v3_recipients": [
+    "zhaoyiniang"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "tanchun",
+   "v3_actor_fallback": false,
+   "v3_match_score": 5,
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S150",
+   "event_id": "ev-c62-0004",
+   "chapter": 62,
+   "unit_id": "ch62-p001",
+   "sentence_idx": 7,
+   "event_type": "贈予/傳話",
+   "subtype": "贈了",
+   "stratum": "贈予/傳話 × 第 61–80 回",
+   "weight": 5.3,
+   "v2_actor": "caiyun",
+   "v2_recipient": "yuchuan",
+   "llm_verdict": "wrong",
+   "llm_error_type": "受话人错",
+   "llm_recipient_fix": "賈環",
+   "truth_actor": "caiyun",
+   "truth_recipients": [
+    "jiahuan"
+   ],
+   "truth_kind": "fix",
+   "v3_event_ids": [
+    "ev-c62-0004"
+   ],
+   "v3_recipients": [
+    "zhaoyiniang"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "caiyun",
+   "v3_actor_fallback": false,
+   "v3_match_score": 5,
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S151",
+   "event_id": "ev-c62-0054",
+   "chapter": 62,
+   "unit_id": "ch62-p010",
+   "sentence_idx": 20,
+   "event_type": "對話",
+   "subtype": "笑道",
+   "stratum": "對話 × 第 61–80 回",
+   "weight": 67.04,
+   "v2_actor": "baochai",
+   "v2_recipient": "xiren",
+   "llm_verdict": "wrong",
+   "llm_error_type": "受话人错",
+   "llm_recipient_fix": "眾人",
+   "truth_actor": "baochai",
+   "truth_recipients": [
+    "__GROUP__"
+   ],
+   "truth_kind": "group",
+   "v3_event_ids": [
+    "ev-c62-0044"
+   ],
+   "v3_recipients": [
+    "__GROUP__"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "baochai",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S152",
+   "event_id": "ev-c62-0141",
+   "chapter": 62,
+   "unit_id": "ch62-p027",
+   "sentence_idx": 2,
+   "event_type": "對話",
+   "subtype": "道",
+   "stratum": "對話 × 第 61–80 回",
+   "weight": 67.04,
+   "v2_actor": "xiangling",
+   "v2_recipient": "baoyu",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "xiangling",
+   "truth_recipients": [
+    "baoyu"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c62-0117",
+    "ev-c62-0118",
+    "ev-c62-0119",
+    "ev-c62-0121",
+    "ev-c62-0122",
+    "ev-c62-0123",
+    "ev-c62-0125",
+    "ev-c62-0127",
+    "ev-c62-0129",
+    "ev-c62-0131",
+    "ev-c62-0133",
+    "ev-c62-0135",
+    "ev-c62-0137"
+   ],
+   "v3_recipients": [
+    "__GROUP__",
+    "baoyu",
+    "xiangling",
+    "xiren"
+   ],
+   "v3_rules": [
+    "llm_external",
+    "llm_fix",
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "high",
+    "low",
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "xiangling",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S153",
+   "event_id": "ev-c63-0065",
+   "chapter": 63,
+   "unit_id": "ch63-p008",
+   "sentence_idx": 4,
+   "event_type": "對話",
+   "subtype": "笑道",
+   "stratum": "對話 × 第 61–80 回",
+   "weight": 67.04,
+   "v2_actor": "tanchun",
+   "v2_recipient": "baochai",
+   "llm_verdict": "wrong",
+   "llm_error_type": "受话人错",
+   "llm_recipient_fix": "眾人",
+   "truth_actor": "tanchun",
+   "truth_recipients": [
+    "__GROUP__"
+   ],
+   "truth_kind": "group",
+   "v3_event_ids": [
+    "ev-c63-0056"
+   ],
+   "v3_recipients": [
+    "__GROUP__"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "tanchun",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S154",
+   "event_id": "ev-c64-0001",
+   "chapter": 64,
+   "unit_id": "ch64-p001",
+   "sentence_idx": 12,
+   "event_type": "幫助/合作",
+   "subtype": "料理",
+   "stratum": "幫助/合作 × 第 61–80 回",
+   "weight": 2.6,
+   "v2_actor": "youshi",
+   "v2_recipient": "xifeng",
+   "llm_verdict": "wrong",
+   "llm_error_type": "说话人+受话人都错",
+   "llm_recipient_fix": "尤氏",
+   "truth_actor": "youshi",
+   "truth_recipients": [
+    "youshi"
+   ],
+   "truth_kind": "fix",
+   "v3_event_ids": [
+    "ev-c64-0001"
+   ],
+   "v3_recipients": [
+    "youshi"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "youshi",
+   "v3_actor_fallback": false,
+   "v3_match_score": 5,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S155",
+   "event_id": "ev-c64-0002",
+   "chapter": 64,
+   "unit_id": "ch64-p002",
+   "sentence_idx": 8,
+   "event_type": "衝突",
+   "subtype": "罵道",
+   "stratum": "衝突 × 第 61–80 回",
+   "weight": 4.58,
+   "v2_actor": "qingwen",
+   "v2_recipient": "baoyu",
+   "llm_verdict": "wrong",
+   "llm_error_type": "受话人错",
+   "llm_recipient_fix": "芳官",
+   "truth_actor": "qingwen",
+   "truth_recipients": [
+    "fangguan"
+   ],
+   "truth_kind": "fix",
+   "v3_event_ids": [
+    "ev-c64-0003"
+   ],
+   "v3_recipients": [
+    "fangguan"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "qingwen",
+   "v3_actor_fallback": false,
+   "v3_match_score": 8,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S156",
+   "event_id": "ev-c64-0020",
+   "chapter": 64,
+   "unit_id": "ch64-p002",
+   "sentence_idx": 19,
+   "event_type": "對話",
+   "subtype": "道",
+   "stratum": "對話 × 第 61–80 回",
+   "weight": 67.04,
+   "v2_actor": "fangguan",
+   "v2_recipient": "baoyu",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "fangguan",
+   "truth_recipients": [
+    "baoyu"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c64-0014"
+   ],
+   "v3_recipients": [
+    "xiren"
+   ],
+   "v3_rules": [
+    "explicit_address"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "fangguan",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S157",
+   "event_id": "ev-c64-0087",
+   "chapter": 64,
+   "unit_id": "ch64-p026",
+   "sentence_idx": 8,
+   "event_type": "對話",
+   "subtype": "問道",
+   "stratum": "對話 × 第 61–80 回",
+   "weight": 67.04,
+   "v2_actor": "jialian",
+   "v2_recipient": "youerjie",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "jialian",
+   "truth_recipients": [
+    "youerjie"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c64-0072"
+   ],
+   "v3_recipients": [
+    "youerjie"
+   ],
+   "v3_rules": [
+    "explicit_address"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "jialian",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S158",
+   "event_id": "ev-c64-0095",
+   "chapter": 64,
+   "unit_id": "ch64-p030",
+   "sentence_idx": 2,
+   "event_type": "贈予/傳話",
+   "subtype": "回道",
+   "stratum": "贈予/傳話 × 第 61–80 回",
+   "weight": 5.3,
+   "v2_actor": "jiazhen",
+   "v2_recipient": "youerjie",
+   "llm_verdict": "wrong",
+   "llm_error_type": "说话人+受话人都错",
+   "llm_recipient_fix": "賈珍",
+   "truth_actor": "jiazhen",
+   "truth_recipients": [
+    "jiazhen"
+   ],
+   "truth_kind": "fix",
+   "v3_event_ids": [
+    "ev-c64-0082"
+   ],
+   "v3_recipients": [
+    "jiazhen"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "jiazhen",
+   "v3_actor_fallback": false,
+   "v3_match_score": 8,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S159",
+   "event_id": "ev-c66-0020",
+   "chapter": 66,
+   "unit_id": "ch66-p004",
+   "sentence_idx": 4,
+   "event_type": "對話",
+   "subtype": "笑道",
+   "stratum": "對話 × 第 61–80 回",
+   "weight": 67.04,
+   "v2_actor": "xuepan",
+   "v2_recipient": "youshi",
+   "llm_verdict": "wrong",
+   "llm_error_type": "受话人错",
+   "llm_recipient_fix": "賈璉",
+   "truth_actor": "xuepan",
+   "truth_recipients": [
+    "jialian"
+   ],
+   "truth_kind": "fix",
+   "v3_event_ids": [
+    "ev-c66-0020"
+   ],
+   "v3_recipients": [
+    "jialian"
+   ],
+   "v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "xuepan",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S160",
+   "event_id": "ev-c67-0017",
+   "chapter": 67,
+   "unit_id": "ch67-p004",
+   "sentence_idx": 7,
+   "event_type": "贈予/傳話",
+   "subtype": "送給",
+   "stratum": "贈予/傳話 × 第 61–80 回",
+   "weight": 5.3,
+   "v2_actor": "xueyima",
+   "v2_recipient": "jiamu",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "xueyima",
+   "truth_recipients": [
+    "jiamu"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c67-0017",
+    "ev-c67-0017-L1"
+   ],
+   "v3_recipients": [
+    "jiamu",
+    "wangfuren"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "xueyima",
+   "v3_actor_fallback": false,
+   "v3_match_score": 5,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S161",
+   "event_id": "ev-c67-0117",
+   "chapter": 67,
+   "unit_id": "ch67-p017",
+   "sentence_idx": 11,
+   "event_type": "衝突",
+   "subtype": "打了",
+   "stratum": "衝突 × 第 61–80 回",
+   "weight": 4.58,
+   "v2_actor": "xinger",
+   "v2_recipient": "xifeng",
+   "llm_verdict": "wrong",
+   "llm_error_type": "受话人错",
+   "llm_recipient_fix": "",
+   "truth_actor": "xinger",
+   "truth_recipients": [],
+   "truth_kind": "ambiguous",
+   "v3_event_ids": [
+    "ev-c67-0110"
+   ],
+   "v3_recipients": [
+    "xinger"
+   ],
+   "v3_rules": [
+    "self_reference"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "xinger",
+   "v3_actor_fallback": false,
+   "v3_match_score": 5,
+   "status": "ambiguous"
+  },
+  {
+   "sample_id": "S162",
+   "event_id": "ev-c67-0124",
+   "chapter": 67,
+   "unit_id": "ch67-p017",
+   "sentence_idx": 13,
+   "event_type": "贈予/傳話",
+   "subtype": "回道",
+   "stratum": "贈予/傳話 × 第 61–80 回",
+   "weight": 5.3,
+   "v2_actor": "xinger",
+   "v2_recipient": "xifeng",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "xinger",
+   "truth_recipients": [
+    "xifeng"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c67-0117"
+   ],
+   "v3_recipients": [
+    "xifeng"
+   ],
+   "v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "xinger",
+   "v3_actor_fallback": false,
+   "v3_match_score": 8,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S163",
+   "event_id": "ev-c67-0128",
+   "chapter": 67,
+   "unit_id": "ch67-p017",
+   "sentence_idx": 13,
+   "event_type": "對話",
+   "subtype": "道",
+   "stratum": "對話 × 第 61–80 回",
+   "weight": 67.04,
+   "v2_actor": "xinger",
+   "v2_recipient": "pinger",
+   "llm_verdict": "wrong",
+   "llm_error_type": "受话人错",
+   "llm_recipient_fix": "王熙鳳",
+   "truth_actor": "xinger",
+   "truth_recipients": [
+    "xifeng"
+   ],
+   "truth_kind": "fix",
+   "v3_event_ids": [
+    "ev-c67-0111",
+    "ev-c67-0113",
+    "ev-c67-0120",
+    "ev-c67-0122"
+   ],
+   "v3_recipients": [
+    "xifeng"
+   ],
+   "v3_rules": [
+    "turn_inherit",
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "xinger",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S164",
+   "event_id": "ev-c67-0134",
+   "chapter": 67,
+   "unit_id": "ch67-p017",
+   "sentence_idx": 13,
+   "event_type": "對話",
+   "subtype": "道",
+   "stratum": "對話 × 第 61–80 回",
+   "weight": 67.04,
+   "v2_actor": "xifeng",
+   "v2_recipient": "xinger",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "xifeng",
+   "truth_recipients": [
+    "xinger"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c67-0112",
+    "ev-c67-0114",
+    "ev-c67-0116",
+    "ev-c67-0118",
+    "ev-c67-0119",
+    "ev-c67-0121",
+    "ev-c67-0123"
+   ],
+   "v3_recipients": [
+    "__GROUP__",
+    "pinger",
+    "xinger"
+   ],
+   "v3_rules": [
+    "explicit_address",
+    "group_explicit",
+    "turn_inherit",
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "high",
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "xifeng",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S165",
+   "event_id": "ev-c67-0148",
+   "chapter": 67,
+   "unit_id": "ch67-p017",
+   "sentence_idx": 20,
+   "event_type": "贈予/傳話",
+   "subtype": "回道",
+   "stratum": "贈予/傳話 × 第 61–80 回",
+   "weight": 5.3,
+   "v2_actor": "xinger",
+   "v2_recipient": "xifeng",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "xinger",
+   "truth_recipients": [
+    "xifeng"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c67-0137"
+   ],
+   "v3_recipients": [
+    "xifeng"
+   ],
+   "v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "xinger",
+   "v3_actor_fallback": false,
+   "v3_match_score": 8,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S166",
+   "event_id": "ev-c68-0008",
+   "chapter": 68,
+   "unit_id": "ch68-p005",
+   "sentence_idx": 9,
+   "event_type": "對話",
+   "subtype": "道",
+   "stratum": "對話 × 第 61–80 回",
+   "weight": 67.04,
+   "v2_actor": "xifeng",
+   "v2_recipient": "youerjie",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "xifeng",
+   "truth_recipients": [
+    "youerjie"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c68-0006"
+   ],
+   "v3_recipients": [
+    "youerjie"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "xifeng",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S167",
+   "event_id": "ev-c68-0019",
+   "chapter": 68,
+   "unit_id": "ch68-p011",
+   "sentence_idx": 1,
+   "event_type": "衝突",
+   "subtype": "啐道",
+   "stratum": "衝突 × 第 61–80 回",
+   "weight": 4.58,
+   "v2_actor": "xifeng",
+   "v2_recipient": "jiarong",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "xifeng",
+   "truth_recipients": [
+    "jiarong"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c68-0018"
+   ],
+   "v3_recipients": [
+    "youshi"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "xifeng",
+   "v3_actor_fallback": false,
+   "v3_match_score": 8,
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S168",
+   "event_id": "ev-c68-0021",
+   "chapter": 68,
+   "unit_id": "ch68-p012",
+   "sentence_idx": 1,
+   "event_type": "衝突",
+   "subtype": "又罵",
+   "stratum": "衝突 × 第 61–80 回",
+   "weight": 4.58,
+   "v2_actor": "youshi",
+   "v2_recipient": "xifeng",
+   "llm_verdict": "wrong",
+   "llm_error_type": "说话人+受话人都错",
+   "llm_recipient_fix": "尤氏",
+   "truth_actor": "youshi",
+   "truth_recipients": [
+    "youshi"
+   ],
+   "truth_kind": "fix",
+   "v3_event_ids": [
+    "ev-c68-0022"
+   ],
+   "v3_recipients": [
+    "jiarong"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "youshi",
+   "v3_actor_fallback": false,
+   "v3_match_score": 5,
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S169",
+   "event_id": "ev-c68-0022",
+   "chapter": 68,
+   "unit_id": "ch68-p012",
+   "sentence_idx": 2,
+   "event_type": "對話",
+   "subtype": "問道",
+   "stratum": "對話 × 第 61–80 回",
+   "weight": 67.04,
+   "v2_actor": "xifeng",
+   "v2_recipient": "youshi",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "xifeng",
+   "truth_recipients": [
+    "youshi"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c68-0023"
+   ],
+   "v3_recipients": [
+    "youshi"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "youshi",
+   "v3_actor_fallback": true,
+   "v3_match_score": 3,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S170",
+   "event_id": "ev-c69-0018",
+   "chapter": 69,
+   "unit_id": "ch69-p002",
+   "sentence_idx": 11,
+   "event_type": "衝突",
+   "subtype": "打了",
+   "stratum": "衝突 × 第 61–80 回",
+   "weight": 4.58,
+   "v2_actor": "zhanghua",
+   "v2_recipient": "jiarong",
+   "llm_verdict": "wrong",
+   "llm_error_type": "说话人+受话人都错",
+   "llm_recipient_fix": "張華",
+   "truth_actor": "zhanghua",
+   "truth_recipients": [
+    "zhanghua"
+   ],
+   "truth_kind": "fix",
+   "v3_event_ids": [
+    "ev-c69-0010"
+   ],
+   "v3_recipients": [
+    "zhanghua"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "zhanghua",
+   "v3_actor_fallback": false,
+   "v3_match_score": 5,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S171",
+   "event_id": "ev-c69-0029",
+   "chapter": 69,
+   "unit_id": "ch69-p004",
+   "sentence_idx": 2,
+   "event_type": "贈予/傳話",
+   "subtype": "送到",
+   "stratum": "贈予/傳話 × 第 61–80 回",
+   "weight": 5.3,
+   "v2_actor": "jiarong",
+   "v2_recipient": "jialian",
+   "llm_verdict": "wrong",
+   "llm_error_type": "受话人错",
+   "llm_recipient_fix": "賈珍",
+   "truth_actor": "jiarong",
+   "truth_recipients": [
+    "jiazhen"
+   ],
+   "truth_kind": "fix",
+   "v3_event_ids": [],
+   "v3_recipients": [],
+   "v3_rules": [],
+   "v3_confidence": [],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "",
+   "v3_actor_fallback": false,
+   "v3_match_score": 0,
+   "status": "missing_sentence"
+  },
+  {
+   "sample_id": "S172",
+   "event_id": "ev-c69-0044",
+   "chapter": 69,
+   "unit_id": "ch69-p008",
+   "sentence_idx": 26,
+   "event_type": "衝突",
+   "subtype": "罵道",
+   "stratum": "衝突 × 第 61–80 回",
+   "weight": 4.58,
+   "v2_actor": "qiutong",
+   "v2_recipient": "xifeng",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "qiutong",
+   "truth_recipients": [
+    "xifeng"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c69-0037"
+   ],
+   "v3_recipients": [
+    "xifeng"
+   ],
+   "v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "qiutong",
+   "v3_actor_fallback": false,
+   "v3_match_score": 8,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S173",
+   "event_id": "ev-c70-0041",
+   "chapter": 70,
+   "unit_id": "ch70-p015",
+   "sentence_idx": 7,
+   "event_type": "對話",
+   "subtype": "笑道",
+   "stratum": "對話 × 第 61–80 回",
+   "weight": 67.04,
+   "v2_actor": "baochai",
+   "v2_recipient": "tanchun",
+   "llm_verdict": "wrong",
+   "llm_error_type": "受话人错",
+   "llm_recipient_fix": "林黛玉",
+   "truth_actor": "baochai",
+   "truth_recipients": [
+    "daiyu"
+   ],
+   "truth_kind": "fix",
+   "v3_event_ids": [
+    "ev-c70-0039"
+   ],
+   "v3_recipients": [
+    "__GROUP__"
+   ],
+   "v3_rules": [
+    "group_pronoun"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "baochai",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S174",
+   "event_id": "ev-c70-0045",
+   "chapter": 70,
+   "unit_id": "ch70-p015",
+   "sentence_idx": 9,
+   "event_type": "對話",
+   "subtype": "笑道",
+   "stratum": "對話 × 第 61–80 回",
+   "weight": 67.04,
+   "v2_actor": "liwan",
+   "v2_recipient": "tanchun",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "liwan",
+   "truth_recipients": [
+    "tanchun"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c70-0041"
+   ],
+   "v3_recipients": [
+    "tanchun"
+   ],
+   "v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "liwan",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S175",
+   "event_id": "ev-c71-0001",
+   "chapter": 71,
+   "unit_id": "ch71-p001",
+   "sentence_idx": 25,
+   "event_type": "贈予/傳話",
+   "subtype": "遞與",
+   "stratum": "贈予/傳話 × 第 61–80 回",
+   "weight": 5.3,
+   "v2_actor": "youshi",
+   "v2_recipient": "linzhixiao",
+   "llm_verdict": "wrong",
+   "llm_error_type": "说话人+受话人都错",
+   "llm_recipient_fix": "佩鳳",
+   "truth_actor": "youshi",
+   "truth_recipients": [],
+   "truth_kind": "external",
+   "v3_event_ids": [],
+   "v3_recipients": [],
+   "v3_rules": [],
+   "v3_confidence": [],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "",
+   "v3_actor_fallback": false,
+   "v3_match_score": 1,
+   "status": "missing_actor"
+  },
+  {
+   "sample_id": "S176",
+   "event_id": "ev-c71-0048",
+   "chapter": 71,
+   "unit_id": "ch71-p009",
+   "sentence_idx": 4,
+   "event_type": "衝突",
+   "subtype": "啐道",
+   "stratum": "衝突 × 第 61–80 回",
+   "weight": 4.58,
+   "v2_actor": "linzhixiao",
+   "v2_recipient": "wangfuren",
+   "llm_verdict": "wrong",
+   "llm_error_type": "受话人错",
+   "llm_recipient_fix": "",
+   "truth_actor": "linzhixiao",
+   "truth_recipients": [],
+   "truth_kind": "ambiguous",
+   "v3_event_ids": [
+    "ev-c71-0038"
+   ],
+   "v3_recipients": [],
+   "v3_rules": [
+    "llm_external"
+   ],
+   "v3_confidence": [
+    "low"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "linzhixiao",
+   "v3_actor_fallback": false,
+   "v3_match_score": 8,
+   "status": "ambiguous"
+  },
+  {
+   "sample_id": "S177",
+   "event_id": "ev-c72-0003",
+   "chapter": 72,
+   "unit_id": "ch72-p002",
+   "sentence_idx": 21,
+   "event_type": "對話",
+   "subtype": "歎道",
+   "stratum": "對話 × 第 61–80 回",
+   "weight": 67.04,
+   "v2_actor": "pinger",
+   "v2_recipient": "yuanyang",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "pinger",
+   "truth_recipients": [
+    "yuanyang"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c72-0005",
+    "ev-c72-0007",
+    "ev-c72-0009",
+    "ev-c72-0011",
+    "ev-c72-0013",
+    "ev-c72-0015"
+   ],
+   "v3_recipients": [
+    "yuanyang"
+   ],
+   "v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "pinger",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S178",
+   "event_id": "ev-c72-0075",
+   "chapter": 72,
+   "unit_id": "ch72-p008",
+   "sentence_idx": 8,
+   "event_type": "對話",
+   "subtype": "道",
+   "stratum": "對話 × 第 61–80 回",
+   "weight": 67.04,
+   "v2_actor": "zhaoyiniang",
+   "v2_recipient": "jiazheng",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "zhaoyiniang",
+   "truth_recipients": [
+    "jiazheng"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c72-0089"
+   ],
+   "v3_recipients": [
+    "jiazheng"
+   ],
+   "v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "zhaoyiniang",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S179",
+   "event_id": "ev-c73-0037",
+   "chapter": 73,
+   "unit_id": "ch73-p008",
+   "sentence_idx": 1,
+   "event_type": "幫助/合作",
+   "subtype": "安慰",
+   "stratum": "幫助/合作 × 第 61–80 回",
+   "weight": 2.6,
+   "v2_actor": "yingchun",
+   "v2_recipient": "tanchun",
+   "llm_verdict": "wrong",
+   "llm_error_type": "说话人+受话人都错",
+   "llm_recipient_fix": "賈迎春",
+   "truth_actor": "yingchun",
+   "truth_recipients": [
+    "yingchun"
+   ],
+   "truth_kind": "fix",
+   "v3_event_ids": [],
+   "v3_recipients": [],
+   "v3_rules": [],
+   "v3_confidence": [],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "",
+   "v3_actor_fallback": false,
+   "v3_match_score": 1,
+   "status": "missing_actor"
+  },
+  {
+   "sample_id": "S180",
+   "event_id": "ev-c73-0038",
+   "chapter": 73,
+   "unit_id": "ch73-p008",
+   "sentence_idx": 7,
+   "event_type": "對話",
+   "subtype": "問",
+   "stratum": "對話 × 第 61–80 回",
+   "weight": 67.04,
+   "v2_actor": "tanchun",
+   "v2_recipient": "yingchun",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "tanchun",
+   "truth_recipients": [
+    "yingchun"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c73-0048",
+    "ev-c73-0050",
+    "ev-c73-0052",
+    "ev-c73-0054"
+   ],
+   "v3_recipients": [
+    "yingchun"
+   ],
+   "v3_rules": [
+    "llm_fix",
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "high",
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "tanchun",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S181",
+   "event_id": "ev-c73-0052",
+   "chapter": 73,
+   "unit_id": "ch73-p009",
+   "sentence_idx": 6,
+   "event_type": "對話",
+   "subtype": "接著道",
+   "stratum": "對話 × 第 61–80 回",
+   "weight": 67.04,
+   "v2_actor": "tanchun",
+   "v2_recipient": "pinger",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "tanchun",
+   "truth_recipients": [
+    "pinger"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c73-0064",
+    "ev-c73-0068"
+   ],
+   "v3_recipients": [
+    "pinger"
+   ],
+   "v3_rules": [
+    "llm_fix",
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "high",
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "tanchun",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S182",
+   "event_id": "ev-c73-0053",
+   "chapter": 73,
+   "unit_id": "ch73-p009",
+   "sentence_idx": 6,
+   "event_type": "對話",
+   "subtype": "笑道",
+   "stratum": "對話 × 第 61–80 回",
+   "weight": 67.04,
+   "v2_actor": "pinger",
+   "v2_recipient": "tanchun",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "pinger",
+   "truth_recipients": [
+    "tanchun"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c73-0065",
+    "ev-c73-0067"
+   ],
+   "v3_recipients": [
+    "tanchun"
+   ],
+   "v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "pinger",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S183",
+   "event_id": "ev-c74-0012",
+   "chapter": 74,
+   "unit_id": "ch74-p002",
+   "sentence_idx": 2,
+   "event_type": "對話",
+   "subtype": "道",
+   "stratum": "對話 × 第 61–80 回",
+   "weight": 67.04,
+   "v2_actor": "xifeng",
+   "v2_recipient": "jialian",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "xifeng",
+   "truth_recipients": [
+    "jialian"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c74-0011",
+    "ev-c74-0013"
+   ],
+   "v3_recipients": [
+    "jialian",
+    "pinger"
+   ],
+   "v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "xifeng",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S184",
+   "event_id": "ev-c74-0074",
+   "chapter": 74,
+   "unit_id": "ch74-p009",
+   "sentence_idx": 14,
+   "event_type": "對話",
+   "subtype": "說",
+   "stratum": "對話 × 第 61–80 回",
+   "weight": 67.04,
+   "v2_actor": "xifeng",
+   "v2_recipient": "tanchun",
+   "llm_verdict": "wrong",
+   "llm_error_type": "受话人错",
+   "llm_recipient_fix": "王善保家的",
+   "truth_actor": "xifeng",
+   "truth_recipients": [
+    "wangshanbao"
+   ],
+   "truth_kind": "fix",
+   "v3_event_ids": [
+    "ev-c74-0068"
+   ],
+   "v3_recipients": [
+    "wangshanbao"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "xifeng",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S185",
+   "event_id": "ev-c74-0084",
+   "chapter": 74,
+   "unit_id": "ch74-p009",
+   "sentence_idx": 17,
+   "event_type": "衝突",
+   "subtype": "冷笑道",
+   "stratum": "衝突 × 第 61–80 回",
+   "weight": 4.58,
+   "v2_actor": "tanchun",
+   "v2_recipient": "pinger",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "tanchun",
+   "truth_recipients": [
+    "pinger"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c74-0076"
+   ],
+   "v3_recipients": [
+    "xifeng"
+   ],
+   "v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "tanchun",
+   "v3_actor_fallback": false,
+   "v3_match_score": 8,
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S186",
+   "event_id": "ev-c74-0086",
+   "chapter": 74,
+   "unit_id": "ch74-p010",
+   "sentence_idx": 3,
+   "event_type": "幫助/合作",
+   "subtype": "安慰",
+   "stratum": "幫助/合作 × 第 61–80 回",
+   "weight": 2.6,
+   "v2_actor": "xifeng",
+   "v2_recipient": "xichun",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "xifeng",
+   "truth_recipients": [
+    "xichun"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c74-0077"
+   ],
+   "v3_recipients": [
+    "xichun"
+   ],
+   "v3_rules": [
+    "target_pronoun"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "xifeng",
+   "v3_actor_fallback": false,
+   "v3_match_score": 5,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S187",
+   "event_id": "ev-c74-0108",
+   "chapter": 74,
+   "unit_id": "ch74-p011",
+   "sentence_idx": 8,
+   "event_type": "衝突",
+   "subtype": "冷笑道",
+   "stratum": "衝突 × 第 61–80 回",
+   "weight": 4.58,
+   "v2_actor": "xichun",
+   "v2_recipient": "youshi",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "xichun",
+   "truth_recipients": [
+    "youshi"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c74-0098"
+   ],
+   "v3_recipients": [
+    "youshi"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "xichun",
+   "v3_actor_fallback": false,
+   "v3_match_score": 8,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S188",
+   "event_id": "ev-c75-0020",
+   "chapter": 75,
+   "unit_id": "ch75-p003",
+   "sentence_idx": 1,
+   "event_type": "衝突",
+   "subtype": "冷笑道",
+   "stratum": "衝突 × 第 61–80 回",
+   "weight": 4.58,
+   "v2_actor": "tanchun",
+   "v2_recipient": "youshi",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "tanchun",
+   "truth_recipients": [
+    "youshi"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c75-0022"
+   ],
+   "v3_recipients": [
+    "youshi"
+   ],
+   "v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "tanchun",
+   "v3_actor_fallback": false,
+   "v3_match_score": 8,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S189",
+   "event_id": "ev-c75-0031",
+   "chapter": 75,
+   "unit_id": "ch75-p003",
+   "sentence_idx": 4,
+   "event_type": "衝突",
+   "subtype": "冷笑道",
+   "stratum": "衝突 × 第 61–80 回",
+   "weight": 4.58,
+   "v2_actor": "tanchun",
+   "v2_recipient": "youshi",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "tanchun",
+   "truth_recipients": [
+    "youshi"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c75-0031",
+    "ev-c75-0031-L1"
+   ],
+   "v3_recipients": [
+    "liwan",
+    "youshi"
+   ],
+   "v3_rules": [
+    "llm_fix"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "youshi",
+   "v3_actor_fallback": true,
+   "v3_match_score": 4,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S190",
+   "event_id": "ev-c75-0036",
+   "chapter": 75,
+   "unit_id": "ch75-p003",
+   "sentence_idx": 8,
+   "event_type": "贈予/傳話",
+   "subtype": "回道",
+   "stratum": "贈予/傳話 × 第 61–80 回",
+   "weight": 5.3,
+   "v2_actor": "youshi",
+   "v2_recipient": "wangfuren",
+   "llm_verdict": "wrong",
+   "llm_error_type": "受话人错",
+   "llm_recipient_fix": "賈母",
+   "truth_actor": "youshi",
+   "truth_recipients": [
+    "jiamu"
+   ],
+   "truth_kind": "fix",
+   "v3_event_ids": [
+    "ev-c75-0033"
+   ],
+   "v3_recipients": [
+    "jiamu"
+   ],
+   "v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "youshi",
+   "v3_actor_fallback": false,
+   "v3_match_score": 8,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S191",
+   "event_id": "ev-c75-0078",
+   "chapter": 75,
+   "unit_id": "ch75-p004",
+   "sentence_idx": 35,
+   "event_type": "幫助/合作",
+   "subtype": "解勸",
+   "stratum": "幫助/合作 × 第 61–80 回",
+   "weight": 2.6,
+   "v2_actor": "jiazhen",
+   "v2_recipient": "xingfuren",
+   "llm_verdict": "wrong",
+   "llm_error_type": "受话人错",
+   "llm_recipient_fix": "邢大舅",
+   "truth_actor": "jiazhen",
+   "truth_recipients": [],
+   "truth_kind": "external",
+   "v3_event_ids": [
+    "ev-c75-0066"
+   ],
+   "v3_recipients": [],
+   "v3_rules": [
+    "llm_external"
+   ],
+   "v3_confidence": [
+    "low"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "jiazhen",
+   "v3_actor_fallback": false,
+   "v3_match_score": 5,
+   "status": "external_only"
+  },
+  {
+   "sample_id": "S192",
+   "event_id": "ev-c75-0080",
+   "chapter": 75,
+   "unit_id": "ch75-p006",
+   "sentence_idx": 2,
+   "event_type": "贈予/傳話",
+   "subtype": "送去",
+   "stratum": "贈予/傳話 × 第 61–80 回",
+   "weight": 5.3,
+   "v2_actor": "youshi",
+   "v2_recipient": "jiazhen",
+   "llm_verdict": "wrong",
+   "llm_error_type": "受话人错",
+   "llm_recipient_fix": "",
+   "truth_actor": "youshi",
+   "truth_recipients": [],
+   "truth_kind": "ambiguous",
+   "v3_event_ids": [
+    "ev-c75-0070"
+   ],
+   "v3_recipients": [],
+   "v3_rules": [
+    "llm_unclear"
+   ],
+   "v3_confidence": [
+    "low"
+   ],
+   "v3_needs_llm": true,
+   "v3_actor_matched": "youshi",
+   "v3_actor_fallback": false,
+   "v3_match_score": 5,
+   "status": "ambiguous"
+  },
+  {
+   "sample_id": "S193",
+   "event_id": "ev-c75-0097",
+   "chapter": 75,
+   "unit_id": "ch75-p007",
+   "sentence_idx": 26,
+   "event_type": "幫助/合作",
+   "subtype": "扶著",
+   "stratum": "幫助/合作 × 第 61–80 回",
+   "weight": 2.6,
+   "v2_actor": "jiamu",
+   "v2_recipient": "baoyu",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "jiamu",
+   "truth_recipients": [
+    "baoyu"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c75-0089"
+   ],
+   "v3_recipients": [
+    "baoyu"
+   ],
+   "v3_rules": [
+    "target_explicit"
+   ],
+   "v3_confidence": [
+    "high"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "jiamu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 5,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S194",
+   "event_id": "ev-c75-0107",
+   "chapter": 75,
+   "unit_id": "ch75-p008",
+   "sentence_idx": 27,
+   "event_type": "對話",
+   "subtype": "笑道",
+   "stratum": "對話 × 第 61–80 回",
+   "weight": 67.04,
+   "v2_actor": "jiamu",
+   "v2_recipient": "jiazheng",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "jiamu",
+   "truth_recipients": [
+    "jiazheng"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c75-0097"
+   ],
+   "v3_recipients": [
+    "jiazheng"
+   ],
+   "v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "jiamu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S195",
+   "event_id": "ev-c76-0076",
+   "chapter": 76,
+   "unit_id": "ch76-p054",
+   "sentence_idx": 8,
+   "event_type": "對話",
+   "subtype": "說",
+   "stratum": "對話 × 第 61–80 回",
+   "weight": 67.04,
+   "v2_actor": "daiyu",
+   "v2_recipient": "miaoyu",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "daiyu",
+   "truth_recipients": [
+    "miaoyu"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c76-0086",
+    "ev-c76-0088"
+   ],
+   "v3_recipients": [
+    "miaoyu"
+   ],
+   "v3_rules": [
+    "llm_fix",
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "high",
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "daiyu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S196",
+   "event_id": "ev-c77-0044",
+   "chapter": 77,
+   "unit_id": "ch77-p004",
+   "sentence_idx": 3,
+   "event_type": "對話",
+   "subtype": "便道",
+   "stratum": "對話 × 第 61–80 回",
+   "weight": 67.04,
+   "v2_actor": "zhouruijia",
+   "v2_recipient": "baoyu",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "zhouruijia",
+   "truth_recipients": [
+    "baoyu"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c77-0028",
+    "ev-c77-0030",
+    "ev-c77-0033"
+   ],
+   "v3_recipients": [
+    "baoyu",
+    "siqi"
+   ],
+   "v3_rules": [
+    "explicit_address",
+    "llm_fix",
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "high",
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "zhouruijia",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S197",
+   "event_id": "ev-c77-0063",
+   "chapter": 77,
+   "unit_id": "ch77-p005",
+   "sentence_idx": 6,
+   "event_type": "對話",
+   "subtype": "道",
+   "stratum": "對話 × 第 61–80 回",
+   "weight": 67.04,
+   "v2_actor": "baoyu",
+   "v2_recipient": "xiren",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "baoyu",
+   "truth_recipients": [
+    "xiren"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c77-0046",
+    "ev-c77-0048",
+    "ev-c77-0050",
+    "ev-c77-0052"
+   ],
+   "v3_recipients": [
+    "xiren"
+   ],
+   "v3_rules": [
+    "llm_fix",
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "high",
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "baoyu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S198",
+   "event_id": "ev-c77-0077",
+   "chapter": 77,
+   "unit_id": "ch77-p005",
+   "sentence_idx": 9,
+   "event_type": "對話",
+   "subtype": "笑道",
+   "stratum": "對話 × 第 61–80 回",
+   "weight": 67.04,
+   "v2_actor": "xiren",
+   "v2_recipient": "baoyu",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "xiren",
+   "truth_recipients": [
+    "baoyu"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c77-0058",
+    "ev-c77-0060",
+    "ev-c77-0062",
+    "ev-c77-0064"
+   ],
+   "v3_recipients": [
+    "baoyu"
+   ],
+   "v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "xiren",
+   "v3_actor_fallback": false,
+   "v3_match_score": 7,
+   "status": "correct"
+  },
+  {
+   "sample_id": "S199",
+   "event_id": "ev-c77-0078",
+   "chapter": 77,
+   "unit_id": "ch77-p005",
+   "sentence_idx": 17,
+   "event_type": "贈予/傳話",
+   "subtype": "孝敬",
+   "stratum": "贈予/傳話 × 第 61–80 回",
+   "weight": 5.3,
+   "v2_actor": "baoyu",
+   "v2_recipient": "jiamu",
+   "llm_verdict": "wrong",
+   "llm_error_type": "说话人错",
+   "llm_recipient_fix": "",
+   "truth_actor": "baoyu",
+   "truth_recipients": [
+    "jiamu"
+   ],
+   "truth_kind": "assumed_orig",
+   "v3_event_ids": [],
+   "v3_recipients": [],
+   "v3_rules": [],
+   "v3_confidence": [],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "",
+   "v3_actor_fallback": false,
+   "v3_match_score": 0,
+   "status": "missing_sentence"
+  },
+  {
+   "sample_id": "S200",
+   "event_id": "ev-c79-0033",
+   "chapter": 79,
+   "unit_id": "ch79-p004",
+   "sentence_idx": 3,
+   "event_type": "衝突",
+   "subtype": "冷笑道",
+   "stratum": "衝突 × 第 61–80 回",
+   "weight": 4.58,
+   "v2_actor": "baoyu",
+   "v2_recipient": "xiangling",
+   "llm_verdict": "correct",
+   "llm_error_type": "",
+   "llm_recipient_fix": "",
+   "truth_actor": "baoyu",
+   "truth_recipients": [
+    "xiangling"
+   ],
+   "truth_kind": "orig",
+   "v3_event_ids": [
+    "ev-c79-0034"
+   ],
+   "v3_recipients": [
+    "xiangling"
+   ],
+   "v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "v3_confidence": [
+    "medium"
+   ],
+   "v3_needs_llm": false,
+   "v3_actor_matched": "baoyu",
+   "v3_actor_fallback": false,
+   "v3_match_score": 8,
+   "status": "correct"
+  }
+ ]
+}

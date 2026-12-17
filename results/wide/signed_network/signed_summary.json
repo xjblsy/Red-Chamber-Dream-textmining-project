@@ -1,0 +1,498 @@
+{
+  "meta": {
+    "layer": "v3.2 终审层（events_wide_final）",
+    "polarity_rule": "對話/贈予·傳話/幫助·合作=+，衝突=−；混合边按多数极性定号",
+    "seed": 20261212,
+    "n_nodes": 78,
+    "n_pairs": 401,
+    "n_pos_only": 319,
+    "n_neg_only": 8,
+    "n_ambivalent": 74
+  },
+  "balance": {
+    "n_triangles": 2703,
+    "n_balanced": 2490,
+    "n_unbalanced": 213,
+    "frac_balanced": 0.9212,
+    "unbalanced_by_n_neg_edges": {
+      "1": 213
+    },
+    "null_permutations": 1000,
+    "null_frac_mean": 0.8644,
+    "null_frac_p025": 0.8224,
+    "null_frac_p975": 0.9034,
+    "p_balance_greater": 0.002
+  },
+  "subgraphs": {
+    "positive_only": {
+      "n_edges": 319,
+      "density": 0.10623,
+      "n_components": 2,
+      "giant_component": 77,
+      "isolates": 1,
+      "top_degree": [
+        {
+          "name": "賈寶玉",
+          "degree": 46
+        },
+        {
+          "name": "賈母",
+          "degree": 29
+        },
+        {
+          "name": "王熙鳳",
+          "degree": 27
+        },
+        {
+          "name": "平兒",
+          "degree": 21
+        },
+        {
+          "name": "王夫人",
+          "degree": 20
+        },
+        {
+          "name": "薛寶釵",
+          "degree": 19
+        },
+        {
+          "name": "襲人",
+          "degree": 19
+        },
+        {
+          "name": "尤氏",
+          "degree": 18
+        },
+        {
+          "name": "賈探春",
+          "degree": 17
+        },
+        {
+          "name": "李紈",
+          "degree": 16
+        }
+      ]
+    },
+    "negative_only": {
+      "n_edges": 8,
+      "density": 0.00266,
+      "n_components": 70,
+      "giant_component": 5,
+      "isolates": 65,
+      "top_degree": [
+        {
+          "name": "薛寶釵",
+          "degree": 2
+        },
+        {
+          "name": "賈環",
+          "degree": 2
+        },
+        {
+          "name": "夏金桂",
+          "degree": 2
+        },
+        {
+          "name": "寶蟾",
+          "degree": 1
+        },
+        {
+          "name": "彩雲",
+          "degree": 1
+        },
+        {
+          "name": "賈母",
+          "degree": 1
+        },
+        {
+          "name": "金釧兒",
+          "degree": 1
+        },
+        {
+          "name": "晴雯",
+          "degree": 1
+        },
+        {
+          "name": "王夫人",
+          "degree": 1
+        },
+        {
+          "name": "王善保家的",
+          "degree": 1
+        }
+      ]
+    },
+    "positive_all": {
+      "n_edges": 393,
+      "density": 0.13087,
+      "n_components": 1,
+      "giant_component": 78,
+      "isolates": 0,
+      "top_degree": [
+        {
+          "name": "賈寶玉",
+          "degree": 60
+        },
+        {
+          "name": "王熙鳳",
+          "degree": 39
+        },
+        {
+          "name": "賈母",
+          "degree": 34
+        },
+        {
+          "name": "平兒",
+          "degree": 26
+        },
+        {
+          "name": "王夫人",
+          "degree": 25
+        },
+        {
+          "name": "薛寶釵",
+          "degree": 24
+        },
+        {
+          "name": "林黛玉",
+          "degree": 24
+        },
+        {
+          "name": "襲人",
+          "degree": 24
+        },
+        {
+          "name": "賈探春",
+          "degree": 22
+        },
+        {
+          "name": "尤氏",
+          "degree": 21
+        }
+      ]
+    },
+    "negative_all": {
+      "n_edges": 82,
+      "density": 0.02731,
+      "n_components": 26,
+      "giant_component": 52,
+      "isolates": 24,
+      "top_degree": [
+        {
+          "name": "賈寶玉",
+          "degree": 14
+        },
+        {
+          "name": "王熙鳳",
+          "degree": 12
+        },
+        {
+          "name": "林黛玉",
+          "degree": 9
+        },
+        {
+          "name": "薛寶釵",
+          "degree": 7
+        },
+        {
+          "name": "晴雯",
+          "degree": 7
+        },
+        {
+          "name": "賈母",
+          "degree": 6
+        },
+        {
+          "name": "王夫人",
+          "degree": 6
+        },
+        {
+          "name": "襲人",
+          "degree": 6
+        },
+        {
+          "name": "賈璉",
+          "degree": 5
+        },
+        {
+          "name": "平兒",
+          "degree": 5
+        }
+      ]
+    }
+  },
+  "foe_top12": [
+    {
+      "name": "賈寶玉",
+      "敌对数": 46,
+      "友好数": 1686
+    },
+    {
+      "name": "王熙鳳",
+      "敌对数": 25,
+      "友好数": 858
+    },
+    {
+      "name": "林黛玉",
+      "敌对数": 20,
+      "友好数": 695
+    },
+    {
+      "name": "襲人",
+      "敌对数": 18,
+      "友好数": 497
+    },
+    {
+      "name": "賈政",
+      "敌对数": 13,
+      "友好数": 137
+    },
+    {
+      "name": "平兒",
+      "敌对数": 13,
+      "友好数": 328
+    },
+    {
+      "name": "賈母",
+      "敌对数": 10,
+      "友好数": 559
+    },
+    {
+      "name": "薛寶釵",
+      "敌对数": 9,
+      "友好数": 503
+    },
+    {
+      "name": "賈璉",
+      "敌对数": 9,
+      "友好数": 237
+    },
+    {
+      "name": "賈探春",
+      "敌对数": 9,
+      "友好数": 221
+    },
+    {
+      "name": "王夫人",
+      "敌对数": 9,
+      "友好数": 307
+    },
+    {
+      "name": "薛蟠",
+      "敌对数": 9,
+      "友好数": 137
+    }
+  ],
+  "ambivalent_pairs": [
+    {
+      "source": "賈寶玉",
+      "target": "林黛玉",
+      "pos_events": 332,
+      "neg_events": 10,
+      "net": 322
+    },
+    {
+      "source": "賈寶玉",
+      "target": "襲人",
+      "pos_events": 245,
+      "neg_events": 12,
+      "net": 233
+    },
+    {
+      "source": "賈寶玉",
+      "target": "晴雯",
+      "pos_events": 118,
+      "neg_events": 1,
+      "net": 117
+    },
+    {
+      "source": "薛寶釵",
+      "target": "賈寶玉",
+      "pos_events": 95,
+      "neg_events": 3,
+      "net": 92
+    },
+    {
+      "source": "薛寶釵",
+      "target": "林黛玉",
+      "pos_events": 89,
+      "neg_events": 1,
+      "net": 88
+    },
+    {
+      "source": "平兒",
+      "target": "王熙鳳",
+      "pos_events": 82,
+      "neg_events": 4,
+      "net": 78
+    },
+    {
+      "source": "林黛玉",
+      "target": "史湘雲",
+      "pos_events": 80,
+      "neg_events": 2,
+      "net": 78
+    },
+    {
+      "source": "賈璉",
+      "target": "王熙鳳",
+      "pos_events": 70,
+      "neg_events": 3,
+      "net": 67
+    },
+    {
+      "source": "賈寶玉",
+      "target": "茗煙",
+      "pos_events": 60,
+      "neg_events": 2,
+      "net": 58
+    },
+    {
+      "source": "王熙鳳",
+      "target": "尤氏",
+      "pos_events": 54,
+      "neg_events": 5,
+      "net": 49
+    },
+    {
+      "source": "賈寶玉",
+      "target": "賈政",
+      "pos_events": 47,
+      "neg_events": 9,
+      "net": 38
+    },
+    {
+      "source": "賈寶玉",
+      "target": "賈母",
+      "pos_events": 54,
+      "neg_events": 1,
+      "net": 53
+    },
+    {
+      "source": "薛寶釵",
+      "target": "襲人",
+      "pos_events": 49,
+      "neg_events": 1,
+      "net": 48
+    },
+    {
+      "source": "賈寶玉",
+      "target": "紫鵑",
+      "pos_events": 48,
+      "neg_events": 1,
+      "net": 47
+    },
+    {
+      "source": "賈寶玉",
+      "target": "王夫人",
+      "pos_events": 44,
+      "neg_events": 2,
+      "net": 42
+    },
+    {
+      "source": "賈寶玉",
+      "target": "王熙鳳",
+      "pos_events": 45,
+      "neg_events": 1,
+      "net": 44
+    },
+    {
+      "source": "王熙鳳",
+      "target": "興兒",
+      "pos_events": 43,
+      "neg_events": 3,
+      "net": 40
+    },
+    {
+      "source": "柳湘蓮",
+      "target": "薛蟠",
+      "pos_events": 34,
+      "neg_events": 2,
+      "net": 32
+    },
+    {
+      "source": "平兒",
+      "target": "賈探春",
+      "pos_events": 34,
+      "neg_events": 2,
+      "net": 32
+    },
+    {
+      "source": "賈母",
+      "target": "賈政",
+      "pos_events": 32,
+      "neg_events": 3,
+      "net": 29
+    },
+    {
+      "source": "賈寶玉",
+      "target": "香菱",
+      "pos_events": 33,
+      "neg_events": 1,
+      "net": 32
+    },
+    {
+      "source": "賈璉",
+      "target": "平兒",
+      "pos_events": 31,
+      "neg_events": 2,
+      "net": 29
+    },
+    {
+      "source": "平兒",
+      "target": "鴛鴦",
+      "pos_events": 28,
+      "neg_events": 4,
+      "net": 24
+    },
+    {
+      "source": "晴雯",
+      "target": "麝月",
+      "pos_events": 31,
+      "neg_events": 1,
+      "net": 30
+    },
+    {
+      "source": "薛蟠",
+      "target": "薛姨媽",
+      "pos_events": 30,
+      "neg_events": 2,
+      "net": 28
+    },
+    {
+      "source": "林黛玉",
+      "target": "紫鵑",
+      "pos_events": 27,
+      "neg_events": 2,
+      "net": 25
+    },
+    {
+      "source": "史湘雲",
+      "target": "襲人",
+      "pos_events": 26,
+      "neg_events": 1,
+      "net": 25
+    },
+    {
+      "source": "賈蓉",
+      "target": "王熙鳳",
+      "pos_events": 25,
+      "neg_events": 1,
+      "net": 24
+    },
+    {
+      "source": "晴雯",
+      "target": "襲人",
+      "pos_events": 23,
+      "neg_events": 2,
+      "net": 21
+    },
+    {
+      "source": "賈寶玉",
+      "target": "柳湘蓮",
+      "pos_events": 22,
+      "neg_events": 1,
+      "net": 21
+    }
+  ]
+}

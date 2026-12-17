@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "model": "BAAI/bge-small-zh-v1.5",
+    "n_units": 1828,
+    "n_comments": 4054,
+    "n_anchored": 2872,
+    "top_k": 5,
+    "n_perms": 200,
+    "seed": 20261212,
+    "n_common_ncag": 66
+  },
+  "anchor_retrieval": {
+    "global_top1": 0.0139,
+    "global_top5": 0.0373,
+    "global_mrr5": 0.574,
+    "same_chapter_top1": 0.1132,
+    "same_chapter_top5": 0.4056,
+    "same_chapter_mrr5": 0.5186,
+    "baseline_same_chapter_random_top1": 0.0482,
+    "baseline_global_random_top1": 0.0005,
+    "z_same_chapter_top1": 16.37,
+    "p_same_chapter_top1": 2.9173944069395706e-60,
+    "p_same_chapter_top5": 1.0853402028455502e-147
+  },
+  "correlations": {
+    "set": "NCAG 双通道活跃人物（event_wdegree>0 且 comment_units>0）",
+    "rho_statistical_N_C": 0.6509,
+    "rho_semantic_N_C": 0.7667,
+    "rho_semantic_N_C_all80": 0.7667,
+    "delta_semantic_minus_statistical": 0.1158,
+    "rho_N_semantic_vs_N_event": 0.7628,
+    "rho_C_semantic_vs_C_ncag": 0.8159,
+    "rho_N_lexical_vs_N_semantic": 0.7655,
+    "rho_C_lexical_vs_C_semantic": 0.7839,
+    "ncag_reference_spearman_N_C": 0.6509
+  },
+  "relabel_null": {
+    "statistical": {
+      "null_mean": -0.0011,
+      "null_sd": 0.1187,
+      "null_q975": 0.2261,
+      "p": 0.004975124378109453
+    },
+    "semantic": {
+      "null_mean": -0.0025,
+      "null_sd": 0.121,
+      "null_q975": 0.2238,
+      "p": 0.004975124378109453
+    }
+  },
+  "top10_overlap": {
+    "N_semantic_vs_N_event": 8,
+    "C_semantic_vs_C_ncag": 7,
+    "N_semantic_vs_C_semantic": 7,
+    "N_event_vs_C_ncag": 8
+  }
+}

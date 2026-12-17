@@ -1,0 +1,256 @@
+{
+  "schema": "hlm-llm-annotation-summary/1",
+  "generated_at": "2026-12-14 16:34",
+  "annotator": "LLM (Qoder agent)",
+  "sample": {
+    "n": 200,
+    "population_total": 7236,
+    "design": [
+      {
+        "event_type": "對話",
+        "band": "第 1–20 回",
+        "population": 1079,
+        "sample": 16,
+        "weight": 67.44
+      },
+      {
+        "event_type": "對話",
+        "band": "第 21–40 回",
+        "population": 2198,
+        "sample": 33,
+        "weight": 66.61
+      },
+      {
+        "event_type": "對話",
+        "band": "第 41–60 回",
+        "population": 1858,
+        "sample": 27,
+        "weight": 68.81
+      },
+      {
+        "event_type": "對話",
+        "band": "第 61–80 回",
+        "population": 1609,
+        "sample": 24,
+        "weight": 67.04
+      },
+      {
+        "event_type": "衝突",
+        "band": "第 1–20 回",
+        "population": 33,
+        "sample": 7,
+        "weight": 4.71
+      },
+      {
+        "event_type": "衝突",
+        "band": "第 21–40 回",
+        "population": 72,
+        "sample": 16,
+        "weight": 4.5
+      },
+      {
+        "event_type": "衝突",
+        "band": "第 41–60 回",
+        "population": 47,
+        "sample": 10,
+        "weight": 4.7
+      },
+      {
+        "event_type": "衝突",
+        "band": "第 61–80 回",
+        "population": 55,
+        "sample": 12,
+        "weight": 4.58
+      },
+      {
+        "event_type": "贈予/傳話",
+        "band": "第 1–20 回",
+        "population": 38,
+        "sample": 7,
+        "weight": 5.43
+      },
+      {
+        "event_type": "贈予/傳話",
+        "band": "第 21–40 回",
+        "population": 46,
+        "sample": 9,
+        "weight": 5.11
+      },
+      {
+        "event_type": "贈予/傳話",
+        "band": "第 41–60 回",
+        "population": 49,
+        "sample": 9,
+        "weight": 5.44
+      },
+      {
+        "event_type": "贈予/傳話",
+        "band": "第 61–80 回",
+        "population": 53,
+        "sample": 10,
+        "weight": 5.3
+      },
+      {
+        "event_type": "幫助/合作",
+        "band": "第 1–20 回",
+        "population": 12,
+        "sample": 4,
+        "weight": 3.0
+      },
+      {
+        "event_type": "幫助/合作",
+        "band": "第 21–40 回",
+        "population": 15,
+        "sample": 6,
+        "weight": 2.5
+      },
+      {
+        "event_type": "幫助/合作",
+        "band": "第 41–60 回",
+        "population": 13,
+        "sample": 5,
+        "weight": 2.6
+      },
+      {
+        "event_type": "幫助/合作",
+        "band": "第 61–80 回",
+        "population": 13,
+        "sample": 5,
+        "weight": 2.6
+      }
+    ],
+    "seed": 20261212
+  },
+  "counts": {
+    "correct": 109,
+    "wrong": 91
+  },
+  "unweighted_rate": 0.545,
+  "unweighted_ci": [
+    0.4758,
+    0.6125
+  ],
+  "weighted_rate": 0.6895,
+  "weighted_ci": [
+    0.6082,
+    0.7704
+  ],
+  "by_type": {
+    "對話": {
+      "n": 100,
+      "correct": 71,
+      "wrong": 29,
+      "unsure": 0,
+      "raw_rate": 0.71
+    },
+    "衝突": {
+      "n": 45,
+      "correct": 21,
+      "wrong": 24,
+      "unsure": 0,
+      "raw_rate": 0.4667
+    },
+    "贈予/傳話": {
+      "n": 35,
+      "correct": 10,
+      "wrong": 25,
+      "unsure": 0,
+      "raw_rate": 0.2857
+    },
+    "幫助/合作": {
+      "n": 20,
+      "correct": 7,
+      "wrong": 13,
+      "unsure": 0,
+      "raw_rate": 0.35
+    }
+  },
+  "by_band": {
+    "第 1–20 回": {
+      "n": 34,
+      "correct": 21,
+      "wrong": 13,
+      "unsure": 0,
+      "raw_rate": 0.6176
+    },
+    "第 21–40 回": {
+      "n": 64,
+      "correct": 32,
+      "wrong": 32,
+      "unsure": 0,
+      "raw_rate": 0.5
+    },
+    "第 41–60 回": {
+      "n": 51,
+      "correct": 26,
+      "wrong": 25,
+      "unsure": 0,
+      "raw_rate": 0.5098
+    },
+    "第 61–80 回": {
+      "n": 51,
+      "correct": 30,
+      "wrong": 21,
+      "unsure": 0,
+      "raw_rate": 0.5882
+    }
+  },
+  "error_types": {
+    "说话人+受话人都错": 19,
+    "受话人错": 54,
+    "非互动事件": 9,
+    "事件类型错": 3,
+    "说话人错": 6
+  },
+  "calibration_46": {
+    "n": 46,
+    "agreement": 0.8478,
+    "kappa_binary": {
+      "n": 46,
+      "po": 0.8478,
+      "pe": 0.5019,
+      "k": 0.6945
+    },
+    "kappa_three_class": {
+      "n": 46,
+      "po": 0.8478,
+      "pe": 0.5019,
+      "k": 0.6945
+    },
+    "human_accept": 0.5217,
+    "llm_accept": 0.5435,
+    "note": "单模型对单标注者盲测；7 条分歧经原文回读，6 条支持 LLM，1 条属句级切分歧义。回读由同一模型完成，非独立仲裁。"
+  },
+  "retest_40": {
+    "n": 40,
+    "agreement": 0.9,
+    "kappa": {
+      "n": 40,
+      "po": 0.9,
+      "pe": 0.5,
+      "k": 0.8
+    },
+    "note": "首次判定与重测判定的一致性；只说明同模型稳定性，不是正确率。"
+  },
+  "adjudication": {
+    "n_disagreements": 7,
+    "favor_llm": 6,
+    "split_or_ambiguous": 1,
+    "event_ids": [
+      "ev-c15-0035",
+      "ev-c17-0050",
+      "ev-c46-0034",
+      "ev-c64-0054",
+      "ev-c66-0009",
+      "ev-c70-0026",
+      "ev-c72-0015"
+    ],
+    "ambiguous_event_id": "ev-c72-0015",
+    "note": "回读依据见报告《LLM预标注_200条事件.md》第 3 节；不是独立第三人仲裁。"
+  },
+  "caveats": [
+    "LLM 判定不是金标；46 条校准的一致率/κ 只说明与单标注者的接近程度。",
+    "未加权率是逐条口径；加权率按总体类型×回目段结构，对话占 93.5% 会显著拉高数值。",
+    "若用于替换主口径人工精度，需人工抽检 LLM 标注（建议 ≥40 条，含 wrong/correct 分层）。"
+  ]
+}

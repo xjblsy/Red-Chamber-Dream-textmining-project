@@ -1,0 +1,5233 @@
+{
+ "schema": "hlm-recipient-human-review-results/1",
+ "generated_at": "2026-12-15T13:03:35",
+ "export_file": "recipient_review_20261215_1242.json",
+ "exported_at": "2026-12-15T04:42:52.732Z",
+ "coverage": {
+  "total_items": 118,
+  "answered": 118,
+  "unclear": 0,
+  "completion_rate": 1.0
+ },
+ "choice_counts": {
+  "llm": 51,
+  "v3": 7,
+  "agree": 51,
+  "other": 9
+ },
+ "by_category": {
+  "contest": {
+   "n": 73,
+   "choices": {
+    "llm": 39,
+    "v3": 3,
+    "agree": 23,
+    "other": 8
+   },
+   "candidates": {
+    "production_v3": {
+     "exact": 39,
+     "n": 73,
+     "exact_rate": 0.5342,
+     "tp": 48,
+     "fp": 28,
+     "fn": 33,
+     "precision": 0.6316,
+     "recall": 0.5926,
+     "f1": 0.6115
+    },
+    "rule_v3": {
+     "exact": 26,
+     "n": 73,
+     "exact_rate": 0.3562,
+     "tp": 33,
+     "fp": 22,
+     "fn": 48,
+     "precision": 0.6,
+     "recall": 0.4074,
+     "f1": 0.4853
+    },
+    "pilot_llm": {
+     "exact": 62,
+     "n": 73,
+     "exact_rate": 0.8493,
+     "tp": 69,
+     "fp": 4,
+     "fn": 12,
+     "precision": 0.9452,
+     "recall": 0.8519,
+     "f1": 0.8961
+    },
+    "pre_annotation_truth": {
+     "exact": 42,
+     "n": 73,
+     "exact_rate": 0.5753,
+     "tp": 50,
+     "fp": 15,
+     "fn": 31,
+     "precision": 0.7692,
+     "recall": 0.6173,
+     "f1": 0.6849
+    },
+    "v2": {
+     "exact": 7,
+     "n": 73,
+     "exact_rate": 0.0959,
+     "tp": 10,
+     "fp": 63,
+     "fn": 71,
+     "precision": 0.137,
+     "recall": 0.1235,
+     "f1": 0.1299
+    }
+   }
+  },
+  "spot": {
+   "n": 20,
+   "choices": {
+    "agree": 17,
+    "llm": 2,
+    "v3": 1
+   },
+   "candidates": {
+    "production_v3": {
+     "exact": 17,
+     "n": 20,
+     "exact_rate": 0.85,
+     "tp": 19,
+     "fp": 1,
+     "fn": 3,
+     "precision": 0.95,
+     "recall": 0.8636,
+     "f1": 0.9048
+    },
+    "rule_v3": {
+     "exact": 18,
+     "n": 20,
+     "exact_rate": 0.9,
+     "tp": 20,
+     "fp": 1,
+     "fn": 2,
+     "precision": 0.9524,
+     "recall": 0.9091,
+     "f1": 0.9302
+    },
+    "pilot_llm": {
+     "exact": 19,
+     "n": 20,
+     "exact_rate": 0.95,
+     "tp": 21,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.9545,
+     "f1": 0.9767
+    },
+    "pre_annotation_truth": {
+     "exact": 17,
+     "n": 20,
+     "exact_rate": 0.85,
+     "tp": 19,
+     "fp": 1,
+     "fn": 3,
+     "precision": 0.95,
+     "recall": 0.8636,
+     "f1": 0.9048
+    },
+    "v2": {
+     "exact": 17,
+     "n": 20,
+     "exact_rate": 0.85,
+     "tp": 19,
+     "fp": 1,
+     "fn": 3,
+     "precision": 0.95,
+     "recall": 0.8636,
+     "f1": 0.9048
+    }
+   }
+  },
+  "edge": {
+   "n": 25,
+   "choices": {
+    "llm": 10,
+    "v3": 3,
+    "agree": 11,
+    "other": 1
+   },
+   "candidates": {
+    "production_v3": {
+     "exact": 17,
+     "n": 25,
+     "exact_rate": 0.68,
+     "tp": 25,
+     "fp": 10,
+     "fn": 3,
+     "precision": 0.7143,
+     "recall": 0.8929,
+     "f1": 0.7937
+    },
+    "rule_v3": {
+     "exact": 14,
+     "n": 25,
+     "exact_rate": 0.56,
+     "tp": 19,
+     "fp": 7,
+     "fn": 9,
+     "precision": 0.7308,
+     "recall": 0.6786,
+     "f1": 0.7037
+    },
+    "pilot_llm": {
+     "exact": 21,
+     "n": 25,
+     "exact_rate": 0.84,
+     "tp": 23,
+     "fp": 2,
+     "fn": 5,
+     "precision": 0.92,
+     "recall": 0.8214,
+     "f1": 0.8679
+    },
+    "pre_annotation_truth": {
+     "exact": 15,
+     "n": 25,
+     "exact_rate": 0.6,
+     "tp": 18,
+     "fp": 5,
+     "fn": 10,
+     "precision": 0.7826,
+     "recall": 0.6429,
+     "f1": 0.7059
+    },
+    "v2": {
+     "exact": 16,
+     "n": 25,
+     "exact_rate": 0.64,
+     "tp": 19,
+     "fp": 6,
+     "fn": 9,
+     "precision": 0.76,
+     "recall": 0.6786,
+     "f1": 0.717
+    }
+   }
+  },
+  "all": {
+   "n": 118,
+   "choices": {
+    "llm": 51,
+    "v3": 7,
+    "agree": 51,
+    "other": 9
+   },
+   "candidates": {
+    "production_v3": {
+     "exact": 73,
+     "n": 118,
+     "exact_rate": 0.6186,
+     "tp": 92,
+     "fp": 39,
+     "fn": 39,
+     "precision": 0.7023,
+     "recall": 0.7023,
+     "f1": 0.7023
+    },
+    "rule_v3": {
+     "exact": 58,
+     "n": 118,
+     "exact_rate": 0.4915,
+     "tp": 72,
+     "fp": 30,
+     "fn": 59,
+     "precision": 0.7059,
+     "recall": 0.5496,
+     "f1": 0.618
+    },
+    "pilot_llm": {
+     "exact": 102,
+     "n": 118,
+     "exact_rate": 0.8644,
+     "tp": 113,
+     "fp": 6,
+     "fn": 18,
+     "precision": 0.9496,
+     "recall": 0.8626,
+     "f1": 0.904
+    },
+    "pre_annotation_truth": {
+     "exact": 74,
+     "n": 118,
+     "exact_rate": 0.6271,
+     "tp": 87,
+     "fp": 21,
+     "fn": 44,
+     "precision": 0.8056,
+     "recall": 0.6641,
+     "f1": 0.728
+    },
+    "v2": {
+     "exact": 40,
+     "n": 118,
+     "exact_rate": 0.339,
+     "tp": 48,
+     "fp": 70,
+     "fn": 83,
+     "precision": 0.4068,
+     "recall": 0.3664,
+     "f1": 0.3855
+    }
+   }
+  }
+ },
+ "by_event_type": {
+  "對話": {
+   "n": 55,
+   "choices": {
+    "v3": 7,
+    "agree": 31,
+    "other": 2,
+    "llm": 15
+   },
+   "exact": {
+    "production_v3": 35,
+    "rule_v3": 38,
+    "pilot_llm": 46,
+    "pre_annotation_truth": 33,
+    "v2": 21
+   }
+  },
+  "幫助/合作": {
+   "n": 13,
+   "choices": {
+    "llm": 10,
+    "other": 1,
+    "agree": 2
+   },
+   "exact": {
+    "production_v3": 7,
+    "rule_v3": 2,
+    "pilot_llm": 12,
+    "pre_annotation_truth": 7,
+    "v2": 5
+   }
+  },
+  "衝突": {
+   "n": 28,
+   "choices": {
+    "llm": 11,
+    "agree": 12,
+    "other": 5
+   },
+   "exact": {
+    "production_v3": 20,
+    "rule_v3": 12,
+    "pilot_llm": 23,
+    "pre_annotation_truth": 18,
+    "v2": 11
+   }
+  },
+  "贈予/傳話": {
+   "n": 22,
+   "choices": {
+    "llm": 15,
+    "other": 1,
+    "agree": 6
+   },
+   "exact": {
+    "production_v3": 11,
+    "rule_v3": 6,
+    "pilot_llm": 21,
+    "pre_annotation_truth": 16,
+    "v2": 3
+   }
+  }
+ },
+ "candidate_vs_human": {
+  "all": {
+   "production_v3": {
+    "exact": 73,
+    "n": 118,
+    "exact_rate": 0.6186,
+    "tp": 92,
+    "fp": 39,
+    "fn": 39,
+    "precision": 0.7023,
+    "recall": 0.7023,
+    "f1": 0.7023
+   },
+   "rule_v3": {
+    "exact": 58,
+    "n": 118,
+    "exact_rate": 0.4915,
+    "tp": 72,
+    "fp": 30,
+    "fn": 59,
+    "precision": 0.7059,
+    "recall": 0.5496,
+    "f1": 0.618
+   },
+   "pilot_llm": {
+    "exact": 102,
+    "n": 118,
+    "exact_rate": 0.8644,
+    "tp": 113,
+    "fp": 6,
+    "fn": 18,
+    "precision": 0.9496,
+    "recall": 0.8626,
+    "f1": 0.904
+   },
+   "pre_annotation_truth": {
+    "exact": 74,
+    "n": 118,
+    "exact_rate": 0.6271,
+    "tp": 87,
+    "fp": 21,
+    "fn": 44,
+    "precision": 0.8056,
+    "recall": 0.6641,
+    "f1": 0.728
+   },
+   "v2": {
+    "exact": 40,
+    "n": 118,
+    "exact_rate": 0.339,
+    "tp": 48,
+    "fp": 70,
+    "fn": 83,
+    "precision": 0.4068,
+    "recall": 0.3664,
+    "f1": 0.3855
+   }
+  }
+ },
+ "needs_llm_gate": {
+  "true": {
+   "n": 66,
+   "choices": {
+    "llm": 34,
+    "v3": 6,
+    "agree": 20,
+    "other": 6
+   },
+   "exact": {
+    "production_v3": 41,
+    "rule_v3": 26,
+    "pilot_llm": 54,
+    "pre_annotation_truth": 37,
+    "v2": 23
+   },
+   "exact_rate": {
+    "production_v3": 0.6212,
+    "rule_v3": 0.3939,
+    "pilot_llm": 0.8182,
+    "pre_annotation_truth": 0.5606,
+    "v2": 0.3485
+   }
+  },
+  "false": {
+   "n": 52,
+   "choices": {
+    "agree": 31,
+    "other": 3,
+    "llm": 17,
+    "v3": 1
+   },
+   "exact": {
+    "production_v3": 32,
+    "rule_v3": 32,
+    "pilot_llm": 48,
+    "pre_annotation_truth": 37,
+    "v2": 17
+   },
+   "exact_rate": {
+    "production_v3": 0.6154,
+    "rule_v3": 0.6154,
+    "pilot_llm": 0.9231,
+    "pre_annotation_truth": 0.7115,
+    "v2": 0.3269
+   }
+  }
+ },
+ "contest_resolution": {
+  "n": 73,
+  "choices": {
+   "llm": 39,
+   "v3": 3,
+   "agree": 23,
+   "other": 8
+  },
+  "v3_human_confirmed": 26,
+  "llm_human_confirmed": 62,
+  "neither": 8,
+  "exact": {
+   "production_v3": 39,
+   "rule_v3": 26,
+   "pilot_llm": 62,
+   "pre_annotation_truth": 42,
+   "v2": 7
+  }
+ },
+ "sensitivity_eval200": {
+  "n_evaluable": 179,
+  "old_correct": 135,
+  "old_strict_accuracy": 0.7542,
+  "reviewed_in_evaluable": 107,
+  "old_correct_in_reviewed": 77,
+  "new_correct_in_reviewed": 69,
+  "new_correct": 127,
+  "new_strict_accuracy": 0.7095,
+  "note": "仅将 107 条复核子集（非随机、含争议/边界/抽检）的成立与否替换为人工裁决，其余 72 条沿用旧口径。"
+ },
+ "custom_answers": [
+  {
+   "rid": "R004",
+   "sample_id": "S018",
+   "category": "contest",
+   "custom": "平儿、王熙凤、贾琏",
+   "normalized": [
+    "平兒",
+    "王熙鳳",
+    "賈璉"
+   ],
+   "rule_v3": [
+    "王熙鳳"
+   ],
+   "pilot_llm": [
+    "王熙鳳"
+   ],
+   "production_v3": [
+    "王熙鳳"
+   ]
+  },
+  {
+   "rid": "R007",
+   "sample_id": "S029",
+   "category": "contest",
+   "custom": "宝钗、黛玉",
+   "normalized": [
+    "薛寶釵",
+    "林黛玉"
+   ],
+   "rule_v3": [],
+   "pilot_llm": [
+    "賈寶玉",
+    "林黛玉"
+   ],
+   "production_v3": [
+    "林黛玉",
+    "薛寶釵",
+    "賈寶玉"
+   ]
+  },
+  {
+   "rid": "R011",
+   "sample_id": "S042",
+   "category": "contest",
+   "custom": "王夫人、赵姨娘",
+   "normalized": [
+    "王夫人",
+    "趙姨娘"
+   ],
+   "rule_v3": [
+    "眾人"
+   ],
+   "pilot_llm": [
+    "趙姨娘"
+   ],
+   "production_v3": [
+    "眾人"
+   ]
+  },
+  {
+   "rid": "R020",
+   "sample_id": "S066",
+   "category": "contest",
+   "custom": "贾宝玉、袭人",
+   "normalized": [
+    "賈寶玉",
+    "襲人"
+   ],
+   "rule_v3": [
+    "賈寶玉"
+   ],
+   "pilot_llm": [
+    "襲人"
+   ],
+   "production_v3": [
+    "賈寶玉"
+   ]
+  },
+  {
+   "rid": "R035",
+   "sample_id": "S107",
+   "category": "contest",
+   "custom": "林之孝家的",
+   "normalized": [
+    "林之孝家的"
+   ],
+   "rule_v3": [],
+   "pilot_llm": [],
+   "production_v3": [
+    "眾人"
+   ]
+  },
+  {
+   "rid": "R038",
+   "sample_id": "S113",
+   "category": "contest",
+   "custom": "众人",
+   "normalized": [
+    "眾人"
+   ],
+   "rule_v3": [
+    "王熙鳳"
+   ],
+   "pilot_llm": [
+    "王熙鳳"
+   ],
+   "production_v3": [
+    "王熙鳳"
+   ]
+  },
+  {
+   "rid": "R044",
+   "sample_id": "S127",
+   "category": "contest",
+   "custom": "李紈",
+   "normalized": [
+    "李紈"
+   ],
+   "rule_v3": [],
+   "pilot_llm": [
+    "眾人"
+   ],
+   "production_v3": [
+    "眾人"
+   ]
+  },
+  {
+   "rid": "R052",
+   "sample_id": "S147",
+   "category": "contest",
+   "custom": "鶯兒",
+   "normalized": [
+    "鶯兒"
+   ],
+   "rule_v3": [
+    "藕官"
+   ],
+   "pilot_llm": [],
+   "production_v3": [
+    "藕官"
+   ]
+  },
+  {
+   "rid": "R100",
+   "sample_id": "S048",
+   "category": "edge",
+   "custom": "贾宝玉",
+   "normalized": [
+    "賈寶玉"
+   ],
+   "rule_v3": [],
+   "pilot_llm": [
+    "賈政"
+   ],
+   "production_v3": [
+    "賈寶玉"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "rid": "R001",
+   "sample_id": "S002",
+   "category": "contest",
+   "event_type": "贈予/傳話",
+   "choice": "llm",
+   "custom": "",
+   "human_recipients": [
+    "賈母"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [],
+   "rule_v3_rules": [
+    "no_evidence"
+   ],
+   "pilot_llm": [
+    "賈母"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [
+    "賈母"
+   ],
+   "production_rules": [
+    "llm_fix"
+   ],
+   "pre_annotation_truth": [
+    "賈母"
+   ],
+   "v2": "秦可卿",
+   "match": {
+    "production_v3": true,
+    "rule_v3": false,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R002",
+   "sample_id": "S003",
+   "category": "contest",
+   "event_type": "對話",
+   "choice": "v3",
+   "custom": "",
+   "human_recipients": [
+    "王夫人"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [
+    "王夫人"
+   ],
+   "rule_v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [
+    "周瑞家的"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [
+    "周瑞家的"
+   ],
+   "production_rules": [
+    "llm_fix"
+   ],
+   "pre_annotation_truth": [
+    "周瑞家的"
+   ],
+   "v2": "王夫人",
+   "match": {
+    "production_v3": false,
+    "rule_v3": true,
+    "pilot_llm": false,
+    "pre_annotation_truth": false,
+    "v2": true
+   }
+  },
+  {
+   "rid": "R003",
+   "sample_id": "S004",
+   "category": "contest",
+   "event_type": "對話",
+   "choice": "agree",
+   "custom": "",
+   "human_recipients": [
+    "林黛玉"
+   ],
+   "needs_llm_shown": false,
+   "rule_v3": [
+    "林黛玉"
+   ],
+   "rule_v3_rules": [
+    "vocative"
+   ],
+   "pilot_llm": [
+    "林黛玉"
+   ],
+   "pilot_llm_verdict": "keep",
+   "production_v3": [
+    "林黛玉"
+   ],
+   "production_rules": [
+    "vocative"
+   ],
+   "pre_annotation_truth": [
+    "林黛玉"
+   ],
+   "v2": "賈寶玉",
+   "match": {
+    "production_v3": true,
+    "rule_v3": true,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R004",
+   "sample_id": "S018",
+   "category": "contest",
+   "event_type": "贈予/傳話",
+   "choice": "other",
+   "custom": "平儿、王熙凤、贾琏",
+   "human_recipients": [
+    "平兒",
+    "王熙鳳",
+    "賈璉"
+   ],
+   "needs_llm_shown": false,
+   "rule_v3": [
+    "王熙鳳"
+   ],
+   "rule_v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [
+    "王熙鳳"
+   ],
+   "pilot_llm_verdict": "keep",
+   "production_v3": [
+    "王熙鳳"
+   ],
+   "production_rules": [
+    "turn_prev_speaker"
+   ],
+   "pre_annotation_truth": [
+    "王熙鳳"
+   ],
+   "v2": "賈璉",
+   "match": {
+    "production_v3": false,
+    "rule_v3": false,
+    "pilot_llm": false,
+    "pre_annotation_truth": false,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R005",
+   "sample_id": "S024",
+   "category": "contest",
+   "event_type": "衝突",
+   "choice": "llm",
+   "custom": "",
+   "human_recipients": [
+    "賈寶玉"
+   ],
+   "needs_llm_shown": false,
+   "rule_v3": [
+    "賈政"
+   ],
+   "rule_v3_rules": [
+    "unique_partner"
+   ],
+   "pilot_llm": [
+    "賈寶玉"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [
+    "賈政"
+   ],
+   "production_rules": [
+    "unique_partner"
+   ],
+   "pre_annotation_truth": [
+    "賈寶玉"
+   ],
+   "v2": "賈政",
+   "match": {
+    "production_v3": false,
+    "rule_v3": false,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R006",
+   "sample_id": "S026",
+   "category": "contest",
+   "event_type": "贈予/傳話",
+   "choice": "agree",
+   "custom": "",
+   "human_recipients": [
+    "王夫人"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [
+    "王夫人"
+   ],
+   "rule_v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [
+    "王夫人"
+   ],
+   "pilot_llm_verdict": "keep",
+   "production_v3": [
+    "王夫人"
+   ],
+   "production_rules": [
+    "turn_prev_speaker"
+   ],
+   "pre_annotation_truth": [
+    "王夫人"
+   ],
+   "v2": "妙玉",
+   "match": {
+    "production_v3": true,
+    "rule_v3": true,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R007",
+   "sample_id": "S029",
+   "category": "contest",
+   "event_type": "對話",
+   "choice": "other",
+   "custom": "宝钗、黛玉",
+   "human_recipients": [
+    "薛寶釵",
+    "林黛玉"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [],
+   "rule_v3_rules": [
+    "no_evidence"
+   ],
+   "pilot_llm": [
+    "賈寶玉",
+    "林黛玉"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [
+    "林黛玉",
+    "薛寶釵",
+    "賈寶玉"
+   ],
+   "production_rules": [
+    "llm_fix"
+   ],
+   "pre_annotation_truth": [
+    "林黛玉"
+   ],
+   "v2": "賈寶玉",
+   "match": {
+    "production_v3": false,
+    "rule_v3": false,
+    "pilot_llm": false,
+    "pre_annotation_truth": false,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R008",
+   "sample_id": "S030",
+   "category": "contest",
+   "event_type": "對話",
+   "choice": "agree",
+   "custom": "",
+   "human_recipients": [
+    "李嬤嬤"
+   ],
+   "needs_llm_shown": false,
+   "rule_v3": [
+    "李嬤嬤"
+   ],
+   "rule_v3_rules": [
+    "vocative_role"
+   ],
+   "pilot_llm": [
+    "李嬤嬤"
+   ],
+   "pilot_llm_verdict": "keep",
+   "production_v3": [
+    "李嬤嬤"
+   ],
+   "production_rules": [
+    "vocative_role"
+   ],
+   "pre_annotation_truth": [
+    "李嬤嬤"
+   ],
+   "v2": "薛寶釵",
+   "match": {
+    "production_v3": true,
+    "rule_v3": true,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R009",
+   "sample_id": "S033",
+   "category": "contest",
+   "event_type": "衝突",
+   "choice": "agree",
+   "custom": "",
+   "human_recipients": [
+    "賈環"
+   ],
+   "needs_llm_shown": false,
+   "rule_v3": [
+    "賈環"
+   ],
+   "rule_v3_rules": [
+    "explicit_address"
+   ],
+   "pilot_llm": [
+    "賈環"
+   ],
+   "pilot_llm_verdict": "keep",
+   "production_v3": [
+    "賈環"
+   ],
+   "production_rules": [
+    "explicit_address"
+   ],
+   "pre_annotation_truth": [
+    "賈環"
+   ],
+   "v2": "王熙鳳",
+   "match": {
+    "production_v3": true,
+    "rule_v3": true,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R010",
+   "sample_id": "S041",
+   "category": "contest",
+   "event_type": "對話",
+   "choice": "llm",
+   "custom": "",
+   "human_recipients": [
+    "小紅"
+   ],
+   "needs_llm_shown": false,
+   "rule_v3": [
+    "茗煙"
+   ],
+   "rule_v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [
+    "小紅"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [
+    "茗煙"
+   ],
+   "production_rules": [
+    "turn_prev_speaker"
+   ],
+   "pre_annotation_truth": [
+    "小紅"
+   ],
+   "v2": "賈芸",
+   "match": {
+    "production_v3": false,
+    "rule_v3": false,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R011",
+   "sample_id": "S042",
+   "category": "contest",
+   "event_type": "衝突",
+   "choice": "other",
+   "custom": "王夫人、赵姨娘",
+   "human_recipients": [
+    "王夫人",
+    "趙姨娘"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [
+    "眾人"
+   ],
+   "rule_v3_rules": [
+    "group_pronoun"
+   ],
+   "pilot_llm": [
+    "趙姨娘"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [
+    "眾人"
+   ],
+   "production_rules": [
+    "group_pronoun"
+   ],
+   "pre_annotation_truth": [
+    "趙姨娘"
+   ],
+   "v2": "賈環",
+   "match": {
+    "production_v3": false,
+    "rule_v3": false,
+    "pilot_llm": false,
+    "pre_annotation_truth": false,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R012",
+   "sample_id": "S044",
+   "category": "contest",
+   "event_type": "對話",
+   "choice": "v3",
+   "custom": "",
+   "human_recipients": [
+    "眾人",
+    "林黛玉"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [
+    "眾人",
+    "林黛玉"
+   ],
+   "rule_v3_rules": [
+    "group_pronoun",
+    "vocative"
+   ],
+   "pilot_llm": [
+    "眾人"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [
+    "林黛玉",
+    "眾人"
+   ],
+   "production_rules": [
+    "group_pronoun",
+    "vocative"
+   ],
+   "pre_annotation_truth": [
+    "林黛玉"
+   ],
+   "v2": "王熙鳳",
+   "match": {
+    "production_v3": true,
+    "rule_v3": true,
+    "pilot_llm": false,
+    "pre_annotation_truth": false,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R013",
+   "sample_id": "S045",
+   "category": "contest",
+   "event_type": "對話",
+   "choice": "agree",
+   "custom": "",
+   "human_recipients": [
+    "賈惜春"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [
+    "賈惜春"
+   ],
+   "rule_v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [
+    "賈惜春"
+   ],
+   "pilot_llm_verdict": "keep",
+   "production_v3": [
+    "賈惜春"
+   ],
+   "production_rules": [
+    "turn_prev_speaker"
+   ],
+   "pre_annotation_truth": [
+    "賈惜春"
+   ],
+   "v2": "林黛玉",
+   "match": {
+    "production_v3": true,
+    "rule_v3": true,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R014",
+   "sample_id": "S047",
+   "category": "contest",
+   "event_type": "對話",
+   "choice": "llm",
+   "custom": "",
+   "human_recipients": [
+    "ext:墜兒"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [
+    "小紅"
+   ],
+   "rule_v3_rules": [
+    "turn_inherit",
+    "unique_partner"
+   ],
+   "pilot_llm": [
+    "ext:墜兒"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [
+    "小紅"
+   ],
+   "production_rules": [
+    "llm_external",
+    "turn_inherit"
+   ],
+   "pre_annotation_truth": [],
+   "v2": "小紅",
+   "match": {
+    "production_v3": false,
+    "rule_v3": false,
+    "pilot_llm": true,
+    "pre_annotation_truth": false,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R015",
+   "sample_id": "S049",
+   "category": "contest",
+   "event_type": "對話",
+   "choice": "llm",
+   "custom": "",
+   "human_recipients": [
+    "馮紫英"
+   ],
+   "needs_llm_shown": false,
+   "rule_v3": [
+    "賈寶玉"
+   ],
+   "rule_v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [
+    "馮紫英"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [
+    "賈寶玉"
+   ],
+   "production_rules": [
+    "turn_prev_speaker"
+   ],
+   "pre_annotation_truth": [
+    "馮紫英"
+   ],
+   "v2": "賈寶玉",
+   "match": {
+    "production_v3": false,
+    "rule_v3": false,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R016",
+   "sample_id": "S051",
+   "category": "contest",
+   "event_type": "贈予/傳話",
+   "choice": "llm",
+   "custom": "",
+   "human_recipients": [
+    "薛寶釵"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [],
+   "rule_v3_rules": [
+    "target_absent"
+   ],
+   "pilot_llm": [
+    "薛寶釵"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [
+    "薛寶釵"
+   ],
+   "production_rules": [
+    "llm_fix"
+   ],
+   "pre_annotation_truth": [
+    "薛寶釵"
+   ],
+   "v2": "賈寶玉",
+   "match": {
+    "production_v3": true,
+    "rule_v3": false,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R017",
+   "sample_id": "S061",
+   "category": "contest",
+   "event_type": "幫助/合作",
+   "choice": "llm",
+   "custom": "",
+   "human_recipients": [
+    "賈寶玉"
+   ],
+   "needs_llm_shown": false,
+   "rule_v3": [],
+   "rule_v3_rules": [],
+   "pilot_llm": [
+    "賈寶玉"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [],
+   "production_rules": [],
+   "pre_annotation_truth": [
+    "林黛玉",
+    "賈寶玉"
+   ],
+   "v2": "紫鵑",
+   "match": {
+    "production_v3": false,
+    "rule_v3": false,
+    "pilot_llm": true,
+    "pre_annotation_truth": false,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R018",
+   "sample_id": "S063",
+   "category": "contest",
+   "event_type": "衝突",
+   "choice": "llm",
+   "custom": "",
+   "human_recipients": [
+    "林黛玉"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [],
+   "rule_v3_rules": [
+    "target_absent"
+   ],
+   "pilot_llm": [
+    "林黛玉"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [
+    "林黛玉"
+   ],
+   "production_rules": [
+    "llm_fix"
+   ],
+   "pre_annotation_truth": [
+    "賈寶玉"
+   ],
+   "v2": "林黛玉",
+   "match": {
+    "production_v3": true,
+    "rule_v3": false,
+    "pilot_llm": true,
+    "pre_annotation_truth": false,
+    "v2": true
+   }
+  },
+  {
+   "rid": "R019",
+   "sample_id": "S064",
+   "category": "contest",
+   "event_type": "衝突",
+   "choice": "llm",
+   "custom": "",
+   "human_recipients": [
+    "金釧兒"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [
+    "賈寶玉"
+   ],
+   "rule_v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [
+    "金釧兒"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [
+    "金釧兒"
+   ],
+   "production_rules": [
+    "llm_fix"
+   ],
+   "pre_annotation_truth": [
+    "金釧兒"
+   ],
+   "v2": "賈寶玉",
+   "match": {
+    "production_v3": true,
+    "rule_v3": false,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R020",
+   "sample_id": "S066",
+   "category": "contest",
+   "event_type": "衝突",
+   "choice": "other",
+   "custom": "贾宝玉、袭人",
+   "human_recipients": [
+    "賈寶玉",
+    "襲人"
+   ],
+   "needs_llm_shown": false,
+   "rule_v3": [
+    "賈寶玉"
+   ],
+   "rule_v3_rules": [
+    "explicit_address"
+   ],
+   "pilot_llm": [
+    "襲人"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [
+    "賈寶玉"
+   ],
+   "production_rules": [
+    "explicit_address"
+   ],
+   "pre_annotation_truth": [
+    "襲人"
+   ],
+   "v2": "賈寶玉",
+   "match": {
+    "production_v3": false,
+    "rule_v3": false,
+    "pilot_llm": false,
+    "pre_annotation_truth": false,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R021",
+   "sample_id": "S072",
+   "category": "contest",
+   "event_type": "對話",
+   "choice": "v3",
+   "custom": "",
+   "human_recipients": [
+    "眾人",
+    "史湘雲"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [
+    "眾人",
+    "史湘雲"
+   ],
+   "rule_v3_rules": [
+    "group_pronoun",
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [
+    "史湘雲"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [
+    "史湘雲",
+    "眾人"
+   ],
+   "production_rules": [
+    "group_pronoun",
+    "turn_prev_speaker"
+   ],
+   "pre_annotation_truth": [
+    "史湘雲"
+   ],
+   "v2": "襲人",
+   "match": {
+    "production_v3": true,
+    "rule_v3": true,
+    "pilot_llm": false,
+    "pre_annotation_truth": false,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R022",
+   "sample_id": "S073",
+   "category": "contest",
+   "event_type": "贈予/傳話",
+   "choice": "llm",
+   "custom": "",
+   "human_recipients": [
+    "賈寶玉"
+   ],
+   "needs_llm_shown": false,
+   "rule_v3": [
+    "林黛玉"
+   ],
+   "rule_v3_rules": [
+    "target_explicit"
+   ],
+   "pilot_llm": [
+    "賈寶玉"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [
+    "林黛玉"
+   ],
+   "production_rules": [
+    "target_explicit"
+   ],
+   "pre_annotation_truth": [
+    "賈寶玉"
+   ],
+   "v2": "林黛玉",
+   "match": {
+    "production_v3": false,
+    "rule_v3": false,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R023",
+   "sample_id": "S074",
+   "category": "contest",
+   "event_type": "衝突",
+   "choice": "agree",
+   "custom": "",
+   "human_recipients": [
+    "賈寶玉"
+   ],
+   "needs_llm_shown": false,
+   "rule_v3": [
+    "賈寶玉"
+   ],
+   "rule_v3_rules": [
+    "passive"
+   ],
+   "pilot_llm": [
+    "賈寶玉"
+   ],
+   "pilot_llm_verdict": "keep",
+   "production_v3": [
+    "賈寶玉"
+   ],
+   "production_rules": [
+    "passive"
+   ],
+   "pre_annotation_truth": [
+    "賈寶玉"
+   ],
+   "v2": "金釧兒",
+   "match": {
+    "production_v3": true,
+    "rule_v3": true,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R024",
+   "sample_id": "S083",
+   "category": "contest",
+   "event_type": "衝突",
+   "choice": "agree",
+   "custom": "",
+   "human_recipients": [
+    "眾人"
+   ],
+   "needs_llm_shown": false,
+   "rule_v3": [
+    "眾人"
+   ],
+   "rule_v3_rules": [
+    "turn_inherit"
+   ],
+   "pilot_llm": [
+    "眾人"
+   ],
+   "pilot_llm_verdict": "keep",
+   "production_v3": [
+    "眾人"
+   ],
+   "production_rules": [
+    "turn_inherit"
+   ],
+   "pre_annotation_truth": [
+    "眾人"
+   ],
+   "v2": "賈母",
+   "match": {
+    "production_v3": true,
+    "rule_v3": true,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R025",
+   "sample_id": "S084",
+   "category": "contest",
+   "event_type": "幫助/合作",
+   "choice": "llm",
+   "custom": "",
+   "human_recipients": [
+    "襲人"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [],
+   "rule_v3_rules": [
+    "target_absent"
+   ],
+   "pilot_llm": [
+    "襲人"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [
+    "襲人"
+   ],
+   "production_rules": [
+    "llm_fix"
+   ],
+   "pre_annotation_truth": [
+    "襲人"
+   ],
+   "v2": "薛寶釵",
+   "match": {
+    "production_v3": true,
+    "rule_v3": false,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R026",
+   "sample_id": "S086",
+   "category": "contest",
+   "event_type": "贈予/傳話",
+   "choice": "agree",
+   "custom": "",
+   "human_recipients": [
+    "眾人"
+   ],
+   "needs_llm_shown": false,
+   "rule_v3": [
+    "眾人"
+   ],
+   "rule_v3_rules": [
+    "target_group"
+   ],
+   "pilot_llm": [
+    "眾人"
+   ],
+   "pilot_llm_verdict": "keep",
+   "production_v3": [
+    "眾人"
+   ],
+   "production_rules": [
+    "target_group"
+   ],
+   "pre_annotation_truth": [
+    "眾人"
+   ],
+   "v2": "薛寶釵",
+   "match": {
+    "production_v3": true,
+    "rule_v3": true,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R027",
+   "sample_id": "S087",
+   "category": "contest",
+   "event_type": "對話",
+   "choice": "agree",
+   "custom": "",
+   "human_recipients": [
+    "眾人",
+    "賈探春"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [
+    "眾人",
+    "賈探春"
+   ],
+   "rule_v3_rules": [
+    "group_pronoun",
+    "no_evidence",
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [
+    "眾人",
+    "賈探春"
+   ],
+   "pilot_llm_verdict": "keep",
+   "production_v3": [
+    "眾人",
+    "賈寶玉"
+   ],
+   "production_rules": [
+    "group_pronoun",
+    "llm_fix"
+   ],
+   "pre_annotation_truth": [
+    "眾人"
+   ],
+   "v2": "賈探春",
+   "match": {
+    "production_v3": false,
+    "rule_v3": true,
+    "pilot_llm": true,
+    "pre_annotation_truth": false,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R028",
+   "sample_id": "S091",
+   "category": "contest",
+   "event_type": "贈予/傳話",
+   "choice": "llm",
+   "custom": "",
+   "human_recipients": [
+    "賈母"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [],
+   "rule_v3_rules": [
+    "target_absent"
+   ],
+   "pilot_llm": [
+    "賈母"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [
+    "劉姥姥"
+   ],
+   "production_rules": [
+    "llm_fix"
+   ],
+   "pre_annotation_truth": [
+    "賈母"
+   ],
+   "v2": "王熙鳳",
+   "match": {
+    "production_v3": false,
+    "rule_v3": false,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R029",
+   "sample_id": "S094",
+   "category": "contest",
+   "event_type": "贈予/傳話",
+   "choice": "agree",
+   "custom": "",
+   "human_recipients": [
+    "賈母"
+   ],
+   "needs_llm_shown": false,
+   "rule_v3": [
+    "賈母"
+   ],
+   "rule_v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [
+    "賈母"
+   ],
+   "pilot_llm_verdict": "keep",
+   "production_v3": [
+    "賈母"
+   ],
+   "production_rules": [
+    "turn_prev_speaker"
+   ],
+   "pre_annotation_truth": [
+    "賈母"
+   ],
+   "v2": "王熙鳳",
+   "match": {
+    "production_v3": true,
+    "rule_v3": true,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R030",
+   "sample_id": "S096",
+   "category": "contest",
+   "event_type": "對話",
+   "choice": "agree",
+   "custom": "",
+   "human_recipients": [
+    "賈探春"
+   ],
+   "needs_llm_shown": false,
+   "rule_v3": [
+    "賈探春"
+   ],
+   "rule_v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [
+    "賈探春"
+   ],
+   "pilot_llm_verdict": "keep",
+   "production_v3": [
+    "賈探春"
+   ],
+   "production_rules": [
+    "turn_prev_speaker"
+   ],
+   "pre_annotation_truth": [
+    "薛姨媽"
+   ],
+   "v2": "賈探春",
+   "match": {
+    "production_v3": true,
+    "rule_v3": true,
+    "pilot_llm": true,
+    "pre_annotation_truth": false,
+    "v2": true
+   }
+  },
+  {
+   "rid": "R031",
+   "sample_id": "S098",
+   "category": "contest",
+   "event_type": "對話",
+   "choice": "agree",
+   "custom": "",
+   "human_recipients": [
+    "劉姥姥"
+   ],
+   "needs_llm_shown": false,
+   "rule_v3": [
+    "劉姥姥"
+   ],
+   "rule_v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [
+    "劉姥姥"
+   ],
+   "pilot_llm_verdict": "keep",
+   "production_v3": [
+    "劉姥姥"
+   ],
+   "production_rules": [
+    "turn_prev_speaker"
+   ],
+   "pre_annotation_truth": [
+    "劉姥姥"
+   ],
+   "v2": "賈母",
+   "match": {
+    "production_v3": true,
+    "rule_v3": true,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R032",
+   "sample_id": "S100",
+   "category": "contest",
+   "event_type": "衝突",
+   "choice": "llm",
+   "custom": "",
+   "human_recipients": [
+    "賈寶玉"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [
+    "眾人"
+   ],
+   "rule_v3_rules": [
+    "group_pronoun"
+   ],
+   "pilot_llm": [
+    "賈寶玉"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [
+    "眾人"
+   ],
+   "production_rules": [
+    "group_pronoun"
+   ],
+   "pre_annotation_truth": [
+    "賈寶玉"
+   ],
+   "v2": "賈惜春",
+   "match": {
+    "production_v3": false,
+    "rule_v3": false,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R033",
+   "sample_id": "S102",
+   "category": "contest",
+   "event_type": "對話",
+   "choice": "agree",
+   "custom": "",
+   "human_recipients": [
+    "賈母"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [
+    "賈母"
+   ],
+   "rule_v3_rules": [
+    "no_evidence",
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [
+    "賈母"
+   ],
+   "pilot_llm_verdict": "keep",
+   "production_v3": [
+    "賈母"
+   ],
+   "production_rules": [
+    "llm_fix",
+    "turn_prev_speaker"
+   ],
+   "pre_annotation_truth": [
+    "賈母"
+   ],
+   "v2": "王熙鳳",
+   "match": {
+    "production_v3": true,
+    "rule_v3": true,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R034",
+   "sample_id": "S106",
+   "category": "contest",
+   "event_type": "幫助/合作",
+   "choice": "llm",
+   "custom": "",
+   "human_recipients": [
+    "平兒"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [
+    "賈母"
+   ],
+   "rule_v3_rules": [
+    "target_pronoun"
+   ],
+   "pilot_llm": [
+    "平兒"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [
+    "平兒"
+   ],
+   "production_rules": [
+    "llm_fix"
+   ],
+   "pre_annotation_truth": [
+    "平兒"
+   ],
+   "v2": "賈母",
+   "match": {
+    "production_v3": true,
+    "rule_v3": false,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R035",
+   "sample_id": "S107",
+   "category": "contest",
+   "event_type": "衝突",
+   "choice": "other",
+   "custom": "林之孝家的",
+   "human_recipients": [
+    "林之孝家的"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [],
+   "rule_v3_rules": [
+    "no_evidence"
+   ],
+   "pilot_llm": [],
+   "pilot_llm_verdict": "unclear",
+   "production_v3": [
+    "眾人"
+   ],
+   "production_rules": [
+    "llm_fix"
+   ],
+   "pre_annotation_truth": [],
+   "v2": "林之孝家的",
+   "match": {
+    "production_v3": false,
+    "rule_v3": false,
+    "pilot_llm": false,
+    "pre_annotation_truth": false,
+    "v2": true
+   }
+  },
+  {
+   "rid": "R036",
+   "sample_id": "S109",
+   "category": "contest",
+   "event_type": "對話",
+   "choice": "llm",
+   "custom": "",
+   "human_recipients": [
+    "ext:琥珀"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [],
+   "rule_v3_rules": [
+    "no_evidence"
+   ],
+   "pilot_llm": [
+    "ext:琥珀"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [
+    "眾人"
+   ],
+   "production_rules": [
+    "llm_fix"
+   ],
+   "pre_annotation_truth": [],
+   "v2": "邢夫人",
+   "match": {
+    "production_v3": false,
+    "rule_v3": false,
+    "pilot_llm": true,
+    "pre_annotation_truth": false,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R037",
+   "sample_id": "S111",
+   "category": "contest",
+   "event_type": "對話",
+   "choice": "llm",
+   "custom": "",
+   "human_recipients": [
+    "襲人"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [
+    "平兒",
+    "襲人"
+   ],
+   "rule_v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [
+    "襲人"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [
+    "平兒",
+    "襲人"
+   ],
+   "production_rules": [
+    "turn_prev_speaker"
+   ],
+   "pre_annotation_truth": [
+    "襲人"
+   ],
+   "v2": "平兒",
+   "match": {
+    "production_v3": false,
+    "rule_v3": false,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R038",
+   "sample_id": "S113",
+   "category": "contest",
+   "event_type": "對話",
+   "choice": "other",
+   "custom": "众人",
+   "human_recipients": [
+    "眾人"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [
+    "王熙鳳"
+   ],
+   "rule_v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [
+    "王熙鳳"
+   ],
+   "pilot_llm_verdict": "keep",
+   "production_v3": [
+    "王熙鳳"
+   ],
+   "production_rules": [
+    "turn_prev_speaker"
+   ],
+   "pre_annotation_truth": [
+    "王熙鳳"
+   ],
+   "v2": "賈母",
+   "match": {
+    "production_v3": false,
+    "rule_v3": false,
+    "pilot_llm": false,
+    "pre_annotation_truth": false,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R039",
+   "sample_id": "S116",
+   "category": "contest",
+   "event_type": "對話",
+   "choice": "llm",
+   "custom": "",
+   "human_recipients": [
+    "王熙鳳"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [
+    "眾人",
+    "賈母",
+    "王熙鳳",
+    "薛姨媽"
+   ],
+   "rule_v3_rules": [
+    "explicit_address",
+    "group_explicit",
+    "turn_inherit",
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [
+    "王熙鳳"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [
+    "王熙鳳",
+    "眾人",
+    "薛姨媽",
+    "賈母",
+    "鴛鴦"
+   ],
+   "production_rules": [
+    "explicit_address",
+    "group_explicit",
+    "llm_fix",
+    "turn_inherit",
+    "turn_prev_speaker"
+   ],
+   "pre_annotation_truth": [
+    "賈母"
+   ],
+   "v2": "薛姨媽",
+   "match": {
+    "production_v3": false,
+    "rule_v3": false,
+    "pilot_llm": true,
+    "pre_annotation_truth": false,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R040",
+   "sample_id": "S119",
+   "category": "contest",
+   "event_type": "贈予/傳話",
+   "choice": "llm",
+   "custom": "",
+   "human_recipients": [
+    "賈赦"
+   ],
+   "needs_llm_shown": false,
+   "rule_v3": [
+    "邢夫人"
+   ],
+   "rule_v3_rules": [
+    "target_explicit"
+   ],
+   "pilot_llm": [
+    "賈赦"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [
+    "邢夫人"
+   ],
+   "production_rules": [
+    "target_explicit"
+   ],
+   "pre_annotation_truth": [
+    "賈母"
+   ],
+   "v2": "邢夫人",
+   "match": {
+    "production_v3": false,
+    "rule_v3": false,
+    "pilot_llm": true,
+    "pre_annotation_truth": false,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R041",
+   "sample_id": "S122",
+   "category": "contest",
+   "event_type": "對話",
+   "choice": "agree",
+   "custom": "",
+   "human_recipients": [
+    "史湘雲"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [
+    "史湘雲"
+   ],
+   "rule_v3_rules": [
+    "no_evidence",
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [
+    "史湘雲"
+   ],
+   "pilot_llm_verdict": "keep",
+   "production_v3": [
+    "史湘雲"
+   ],
+   "production_rules": [
+    "llm_fix",
+    "turn_prev_speaker"
+   ],
+   "pre_annotation_truth": [
+    "史湘雲"
+   ],
+   "v2": "香菱",
+   "match": {
+    "production_v3": true,
+    "rule_v3": true,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R042",
+   "sample_id": "S124",
+   "category": "contest",
+   "event_type": "對話",
+   "choice": "agree",
+   "custom": "",
+   "human_recipients": [
+    "眾人"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [
+    "眾人"
+   ],
+   "rule_v3_rules": [
+    "group_pronoun"
+   ],
+   "pilot_llm": [
+    "眾人"
+   ],
+   "pilot_llm_verdict": "keep",
+   "production_v3": [
+    "眾人"
+   ],
+   "production_rules": [
+    "group_pronoun"
+   ],
+   "pre_annotation_truth": [
+    "眾人"
+   ],
+   "v2": "薛寶琴",
+   "match": {
+    "production_v3": true,
+    "rule_v3": true,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R043",
+   "sample_id": "S125",
+   "category": "contest",
+   "event_type": "贈予/傳話",
+   "choice": "llm",
+   "custom": "",
+   "human_recipients": [
+    "賈寶玉"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [],
+   "rule_v3_rules": [
+    "target_absent"
+   ],
+   "pilot_llm": [
+    "賈寶玉"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [
+    "賈寶玉"
+   ],
+   "production_rules": [
+    "llm_fix"
+   ],
+   "pre_annotation_truth": [
+    "賈寶玉"
+   ],
+   "v2": "史湘雲",
+   "match": {
+    "production_v3": true,
+    "rule_v3": false,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R044",
+   "sample_id": "S127",
+   "category": "contest",
+   "event_type": "幫助/合作",
+   "choice": "other",
+   "custom": "李紈",
+   "human_recipients": [
+    "李紈"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [],
+   "rule_v3_rules": [
+    "target_absent"
+   ],
+   "pilot_llm": [
+    "眾人"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [
+    "眾人"
+   ],
+   "production_rules": [
+    "llm_fix"
+   ],
+   "pre_annotation_truth": [
+    "賈母"
+   ],
+   "v2": "李紈",
+   "match": {
+    "production_v3": false,
+    "rule_v3": false,
+    "pilot_llm": false,
+    "pre_annotation_truth": false,
+    "v2": true
+   }
+  },
+  {
+   "rid": "R045",
+   "sample_id": "S131",
+   "category": "contest",
+   "event_type": "贈予/傳話",
+   "choice": "llm",
+   "custom": "",
+   "human_recipients": [
+    "襲人"
+   ],
+   "needs_llm_shown": false,
+   "rule_v3": [],
+   "rule_v3_rules": [],
+   "pilot_llm": [
+    "襲人"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [],
+   "production_rules": [],
+   "pre_annotation_truth": [
+    "襲人"
+   ],
+   "v2": "晴雯",
+   "match": {
+    "production_v3": false,
+    "rule_v3": false,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R046",
+   "sample_id": "S132",
+   "category": "contest",
+   "event_type": "贈予/傳話",
+   "choice": "llm",
+   "custom": "",
+   "human_recipients": [
+    "麝月"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [],
+   "rule_v3_rules": [
+    "target_absent"
+   ],
+   "pilot_llm": [
+    "麝月"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [
+    "麝月"
+   ],
+   "production_rules": [
+    "llm_fix"
+   ],
+   "pre_annotation_truth": [
+    "賈寶玉"
+   ],
+   "v2": "麝月",
+   "match": {
+    "production_v3": true,
+    "rule_v3": false,
+    "pilot_llm": true,
+    "pre_annotation_truth": false,
+    "v2": true
+   }
+  },
+  {
+   "rid": "R047",
+   "sample_id": "S133",
+   "category": "contest",
+   "event_type": "幫助/合作",
+   "choice": "llm",
+   "custom": "",
+   "human_recipients": [
+    "襲人"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [],
+   "rule_v3_rules": [
+    "target_absent"
+   ],
+   "pilot_llm": [
+    "襲人"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [
+    "襲人"
+   ],
+   "production_rules": [
+    "llm_fix"
+   ],
+   "pre_annotation_truth": [
+    "麝月"
+   ],
+   "v2": "麝月",
+   "match": {
+    "production_v3": true,
+    "rule_v3": false,
+    "pilot_llm": true,
+    "pre_annotation_truth": false,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R048",
+   "sample_id": "S135",
+   "category": "contest",
+   "event_type": "衝突",
+   "choice": "agree",
+   "custom": "",
+   "human_recipients": [
+    "眾人"
+   ],
+   "needs_llm_shown": false,
+   "rule_v3": [
+    "眾人"
+   ],
+   "rule_v3_rules": [
+    "turn_inherit"
+   ],
+   "pilot_llm": [
+    "眾人"
+   ],
+   "pilot_llm_verdict": "keep",
+   "production_v3": [
+    "眾人"
+   ],
+   "production_rules": [
+    "turn_inherit"
+   ],
+   "pre_annotation_truth": [],
+   "v2": "麝月",
+   "match": {
+    "production_v3": true,
+    "rule_v3": true,
+    "pilot_llm": true,
+    "pre_annotation_truth": false,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R049",
+   "sample_id": "S137",
+   "category": "contest",
+   "event_type": "贈予/傳話",
+   "choice": "llm",
+   "custom": "",
+   "human_recipients": [
+    "眾人"
+   ],
+   "needs_llm_shown": false,
+   "rule_v3": [
+    "尤氏"
+   ],
+   "rule_v3_rules": [
+    "turn_inherit"
+   ],
+   "pilot_llm": [
+    "眾人"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [
+    "尤氏"
+   ],
+   "production_rules": [
+    "turn_inherit"
+   ],
+   "pre_annotation_truth": [
+    "眾人"
+   ],
+   "v2": "賈母",
+   "match": {
+    "production_v3": false,
+    "rule_v3": false,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R050",
+   "sample_id": "S138",
+   "category": "contest",
+   "event_type": "衝突",
+   "choice": "agree",
+   "custom": "",
+   "human_recipients": [
+    "眾人"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [
+    "眾人"
+   ],
+   "rule_v3_rules": [
+    "group_pronoun"
+   ],
+   "pilot_llm": [
+    "眾人"
+   ],
+   "pilot_llm_verdict": "keep",
+   "production_v3": [
+    "眾人"
+   ],
+   "production_rules": [
+    "group_pronoun"
+   ],
+   "pre_annotation_truth": [
+    "眾人"
+   ],
+   "v2": "賈探春",
+   "match": {
+    "production_v3": true,
+    "rule_v3": true,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R051",
+   "sample_id": "S143",
+   "category": "contest",
+   "event_type": "對話",
+   "choice": "agree",
+   "custom": "",
+   "human_recipients": [
+    "薛姨媽"
+   ],
+   "needs_llm_shown": false,
+   "rule_v3": [
+    "薛姨媽"
+   ],
+   "rule_v3_rules": [
+    "turn_inherit",
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [
+    "薛姨媽"
+   ],
+   "pilot_llm_verdict": "keep",
+   "production_v3": [
+    "薛姨媽"
+   ],
+   "production_rules": [
+    "turn_inherit",
+    "turn_prev_speaker"
+   ],
+   "pre_annotation_truth": [
+    "眾人"
+   ],
+   "v2": "林黛玉",
+   "match": {
+    "production_v3": true,
+    "rule_v3": true,
+    "pilot_llm": true,
+    "pre_annotation_truth": false,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R052",
+   "sample_id": "S147",
+   "category": "contest",
+   "event_type": "衝突",
+   "choice": "other",
+   "custom": "鶯兒",
+   "human_recipients": [
+    "鶯兒"
+   ],
+   "needs_llm_shown": false,
+   "rule_v3": [
+    "藕官"
+   ],
+   "rule_v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [],
+   "pilot_llm_verdict": "unclear",
+   "production_v3": [
+    "藕官"
+   ],
+   "production_rules": [
+    "turn_prev_speaker"
+   ],
+   "pre_annotation_truth": [
+    "眾人"
+   ],
+   "v2": "藕官",
+   "match": {
+    "production_v3": false,
+    "rule_v3": false,
+    "pilot_llm": false,
+    "pre_annotation_truth": false,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R053",
+   "sample_id": "S148",
+   "category": "contest",
+   "event_type": "衝突",
+   "choice": "llm",
+   "custom": "",
+   "human_recipients": [
+    "趙姨娘"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [],
+   "rule_v3_rules": [
+    "target_absent"
+   ],
+   "pilot_llm": [
+    "趙姨娘"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [
+    "趙姨娘"
+   ],
+   "production_rules": [
+    "llm_fix"
+   ],
+   "pre_annotation_truth": [
+    "趙姨娘"
+   ],
+   "v2": "襲人",
+   "match": {
+    "production_v3": true,
+    "rule_v3": false,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R054",
+   "sample_id": "S150",
+   "category": "contest",
+   "event_type": "贈予/傳話",
+   "choice": "llm",
+   "custom": "",
+   "human_recipients": [
+    "賈環"
+   ],
+   "needs_llm_shown": false,
+   "rule_v3": [
+    "玉釧兒"
+   ],
+   "rule_v3_rules": [
+    "target_explicit"
+   ],
+   "pilot_llm": [
+    "賈環"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [
+    "玉釧兒"
+   ],
+   "production_rules": [
+    "target_explicit"
+   ],
+   "pre_annotation_truth": [
+    "賈環"
+   ],
+   "v2": "玉釧兒",
+   "match": {
+    "production_v3": false,
+    "rule_v3": false,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R055",
+   "sample_id": "S151",
+   "category": "contest",
+   "event_type": "對話",
+   "choice": "llm",
+   "custom": "",
+   "human_recipients": [
+    "賈探春"
+   ],
+   "needs_llm_shown": false,
+   "rule_v3": [
+    "香菱"
+   ],
+   "rule_v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [
+    "賈探春"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [
+    "香菱"
+   ],
+   "production_rules": [
+    "turn_prev_speaker"
+   ],
+   "pre_annotation_truth": [
+    "眾人"
+   ],
+   "v2": "襲人",
+   "match": {
+    "production_v3": false,
+    "rule_v3": false,
+    "pilot_llm": true,
+    "pre_annotation_truth": false,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R056",
+   "sample_id": "S153",
+   "category": "contest",
+   "event_type": "對話",
+   "choice": "llm",
+   "custom": "",
+   "human_recipients": [
+    "眾人"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [],
+   "rule_v3_rules": [
+    "no_evidence"
+   ],
+   "pilot_llm": [
+    "眾人"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [],
+   "production_rules": [
+    "llm_unclear"
+   ],
+   "pre_annotation_truth": [
+    "眾人"
+   ],
+   "v2": "薛寶釵",
+   "match": {
+    "production_v3": false,
+    "rule_v3": false,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R057",
+   "sample_id": "S154",
+   "category": "contest",
+   "event_type": "幫助/合作",
+   "choice": "llm",
+   "custom": "",
+   "human_recipients": [
+    "尤氏"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [],
+   "rule_v3_rules": [
+    "target_absent"
+   ],
+   "pilot_llm": [
+    "尤氏"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [
+    "尤氏"
+   ],
+   "production_rules": [
+    "llm_fix"
+   ],
+   "pre_annotation_truth": [
+    "尤氏"
+   ],
+   "v2": "王熙鳳",
+   "match": {
+    "production_v3": true,
+    "rule_v3": false,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R058",
+   "sample_id": "S155",
+   "category": "contest",
+   "event_type": "衝突",
+   "choice": "llm",
+   "custom": "",
+   "human_recipients": [
+    "芳官"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [
+    "賈寶玉"
+   ],
+   "rule_v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [
+    "芳官"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [
+    "芳官"
+   ],
+   "production_rules": [
+    "llm_fix"
+   ],
+   "pre_annotation_truth": [
+    "芳官"
+   ],
+   "v2": "賈寶玉",
+   "match": {
+    "production_v3": true,
+    "rule_v3": false,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R059",
+   "sample_id": "S158",
+   "category": "contest",
+   "event_type": "贈予/傳話",
+   "choice": "llm",
+   "custom": "",
+   "human_recipients": [
+    "賈珍"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [],
+   "rule_v3_rules": [
+    "no_evidence"
+   ],
+   "pilot_llm": [
+    "賈珍"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [
+    "賈珍"
+   ],
+   "production_rules": [
+    "llm_fix"
+   ],
+   "pre_annotation_truth": [
+    "賈珍"
+   ],
+   "v2": "尤二姐",
+   "match": {
+    "production_v3": true,
+    "rule_v3": false,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R060",
+   "sample_id": "S159",
+   "category": "contest",
+   "event_type": "對話",
+   "choice": "agree",
+   "custom": "",
+   "human_recipients": [
+    "賈璉"
+   ],
+   "needs_llm_shown": false,
+   "rule_v3": [
+    "賈璉"
+   ],
+   "rule_v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [
+    "賈璉"
+   ],
+   "pilot_llm_verdict": "keep",
+   "production_v3": [
+    "賈璉"
+   ],
+   "production_rules": [
+    "turn_prev_speaker"
+   ],
+   "pre_annotation_truth": [
+    "賈璉"
+   ],
+   "v2": "尤氏",
+   "match": {
+    "production_v3": true,
+    "rule_v3": true,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R061",
+   "sample_id": "S161",
+   "category": "contest",
+   "event_type": "衝突",
+   "choice": "agree",
+   "custom": "",
+   "human_recipients": [
+    "興兒"
+   ],
+   "needs_llm_shown": false,
+   "rule_v3": [
+    "興兒"
+   ],
+   "rule_v3_rules": [
+    "self_reference"
+   ],
+   "pilot_llm": [
+    "興兒"
+   ],
+   "pilot_llm_verdict": "keep",
+   "production_v3": [
+    "興兒"
+   ],
+   "production_rules": [
+    "self_reference"
+   ],
+   "pre_annotation_truth": [],
+   "v2": "王熙鳳",
+   "match": {
+    "production_v3": true,
+    "rule_v3": true,
+    "pilot_llm": true,
+    "pre_annotation_truth": false,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R062",
+   "sample_id": "S163",
+   "category": "contest",
+   "event_type": "對話",
+   "choice": "agree",
+   "custom": "",
+   "human_recipients": [
+    "王熙鳳"
+   ],
+   "needs_llm_shown": false,
+   "rule_v3": [
+    "王熙鳳"
+   ],
+   "rule_v3_rules": [
+    "turn_inherit",
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [
+    "王熙鳳"
+   ],
+   "pilot_llm_verdict": "keep",
+   "production_v3": [
+    "王熙鳳"
+   ],
+   "production_rules": [
+    "turn_inherit",
+    "turn_prev_speaker"
+   ],
+   "pre_annotation_truth": [
+    "王熙鳳"
+   ],
+   "v2": "平兒",
+   "match": {
+    "production_v3": true,
+    "rule_v3": true,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R063",
+   "sample_id": "S168",
+   "category": "contest",
+   "event_type": "衝突",
+   "choice": "llm",
+   "custom": "",
+   "human_recipients": [
+    "尤氏"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [],
+   "rule_v3_rules": [
+    "target_absent"
+   ],
+   "pilot_llm": [
+    "尤氏"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [
+    "尤氏"
+   ],
+   "production_rules": [
+    "llm_fix"
+   ],
+   "pre_annotation_truth": [
+    "尤氏"
+   ],
+   "v2": "王熙鳳",
+   "match": {
+    "production_v3": true,
+    "rule_v3": false,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R064",
+   "sample_id": "S170",
+   "category": "contest",
+   "event_type": "衝突",
+   "choice": "llm",
+   "custom": "",
+   "human_recipients": [
+    "賈蓉"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [],
+   "rule_v3_rules": [
+    "target_absent"
+   ],
+   "pilot_llm": [
+    "賈蓉"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [
+    "張華"
+   ],
+   "production_rules": [
+    "llm_fix"
+   ],
+   "pre_annotation_truth": [
+    "張華"
+   ],
+   "v2": "賈蓉",
+   "match": {
+    "production_v3": false,
+    "rule_v3": false,
+    "pilot_llm": true,
+    "pre_annotation_truth": false,
+    "v2": true
+   }
+  },
+  {
+   "rid": "R065",
+   "sample_id": "S171",
+   "category": "contest",
+   "event_type": "贈予/傳話",
+   "choice": "llm",
+   "custom": "",
+   "human_recipients": [
+    "賈珍"
+   ],
+   "needs_llm_shown": false,
+   "rule_v3": [],
+   "rule_v3_rules": [],
+   "pilot_llm": [
+    "賈珍"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [],
+   "production_rules": [],
+   "pre_annotation_truth": [
+    "賈珍"
+   ],
+   "v2": "賈璉",
+   "match": {
+    "production_v3": false,
+    "rule_v3": false,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R066",
+   "sample_id": "S173",
+   "category": "contest",
+   "event_type": "對話",
+   "choice": "agree",
+   "custom": "",
+   "human_recipients": [
+    "眾人"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [
+    "眾人"
+   ],
+   "rule_v3_rules": [
+    "group_pronoun"
+   ],
+   "pilot_llm": [
+    "眾人"
+   ],
+   "pilot_llm_verdict": "keep",
+   "production_v3": [
+    "眾人"
+   ],
+   "production_rules": [
+    "group_pronoun"
+   ],
+   "pre_annotation_truth": [
+    "林黛玉"
+   ],
+   "v2": "賈探春",
+   "match": {
+    "production_v3": true,
+    "rule_v3": true,
+    "pilot_llm": true,
+    "pre_annotation_truth": false,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R067",
+   "sample_id": "S175",
+   "category": "contest",
+   "event_type": "贈予/傳話",
+   "choice": "llm",
+   "custom": "",
+   "human_recipients": [
+    "尤氏"
+   ],
+   "needs_llm_shown": false,
+   "rule_v3": [],
+   "rule_v3_rules": [],
+   "pilot_llm": [
+    "尤氏"
+   ],
+   "pilot_llm_verdict": "keep",
+   "production_v3": [],
+   "production_rules": [],
+   "pre_annotation_truth": [],
+   "v2": "林之孝家的",
+   "match": {
+    "production_v3": false,
+    "rule_v3": false,
+    "pilot_llm": true,
+    "pre_annotation_truth": false,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R068",
+   "sample_id": "S176",
+   "category": "contest",
+   "event_type": "衝突",
+   "choice": "llm",
+   "custom": "",
+   "human_recipients": [
+    "眾人"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [
+    "王夫人"
+   ],
+   "rule_v3_rules": [
+    "turn_inherit"
+   ],
+   "pilot_llm": [
+    "眾人"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [
+    "眾人"
+   ],
+   "production_rules": [
+    "llm_fix"
+   ],
+   "pre_annotation_truth": [],
+   "v2": "王夫人",
+   "match": {
+    "production_v3": true,
+    "rule_v3": false,
+    "pilot_llm": true,
+    "pre_annotation_truth": false,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R069",
+   "sample_id": "S179",
+   "category": "contest",
+   "event_type": "幫助/合作",
+   "choice": "llm",
+   "custom": "",
+   "human_recipients": [
+    "賈迎春"
+   ],
+   "needs_llm_shown": false,
+   "rule_v3": [],
+   "rule_v3_rules": [],
+   "pilot_llm": [
+    "賈迎春"
+   ],
+   "pilot_llm_verdict": "keep",
+   "production_v3": [],
+   "production_rules": [],
+   "pre_annotation_truth": [
+    "賈迎春"
+   ],
+   "v2": "賈探春",
+   "match": {
+    "production_v3": false,
+    "rule_v3": false,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R070",
+   "sample_id": "S184",
+   "category": "contest",
+   "event_type": "對話",
+   "choice": "llm",
+   "custom": "",
+   "human_recipients": [
+    "王善保家的"
+   ],
+   "needs_llm_shown": false,
+   "rule_v3": [
+    "賈探春"
+   ],
+   "rule_v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [
+    "王善保家的"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [
+    "賈探春"
+   ],
+   "production_rules": [
+    "turn_prev_speaker"
+   ],
+   "pre_annotation_truth": [
+    "王善保家的"
+   ],
+   "v2": "賈探春",
+   "match": {
+    "production_v3": false,
+    "rule_v3": false,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R071",
+   "sample_id": "S190",
+   "category": "contest",
+   "event_type": "贈予/傳話",
+   "choice": "agree",
+   "custom": "",
+   "human_recipients": [
+    "賈母"
+   ],
+   "needs_llm_shown": false,
+   "rule_v3": [
+    "賈母"
+   ],
+   "rule_v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [
+    "賈母"
+   ],
+   "pilot_llm_verdict": "keep",
+   "production_v3": [
+    "賈母"
+   ],
+   "production_rules": [
+    "turn_prev_speaker"
+   ],
+   "pre_annotation_truth": [
+    "賈母"
+   ],
+   "v2": "王夫人",
+   "match": {
+    "production_v3": true,
+    "rule_v3": true,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R072",
+   "sample_id": "S191",
+   "category": "contest",
+   "event_type": "幫助/合作",
+   "choice": "llm",
+   "custom": "",
+   "human_recipients": [
+    "ext:邢大舅"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [],
+   "rule_v3_rules": [
+    "target_absent"
+   ],
+   "pilot_llm": [
+    "ext:邢大舅"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [
+    "眾人"
+   ],
+   "production_rules": [
+    "llm_fix"
+   ],
+   "pre_annotation_truth": [],
+   "v2": "邢夫人",
+   "match": {
+    "production_v3": false,
+    "rule_v3": false,
+    "pilot_llm": true,
+    "pre_annotation_truth": false,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R073",
+   "sample_id": "S192",
+   "category": "contest",
+   "event_type": "贈予/傳話",
+   "choice": "llm",
+   "custom": "",
+   "human_recipients": [
+    "尤氏"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [],
+   "rule_v3_rules": [
+    "target_absent"
+   ],
+   "pilot_llm": [
+    "尤氏"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [],
+   "production_rules": [
+    "llm_unclear"
+   ],
+   "pre_annotation_truth": [],
+   "v2": "賈珍",
+   "match": {
+    "production_v3": false,
+    "rule_v3": false,
+    "pilot_llm": true,
+    "pre_annotation_truth": false,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R074",
+   "sample_id": "S001",
+   "category": "spot",
+   "event_type": "對話",
+   "choice": "agree",
+   "custom": "",
+   "human_recipients": [
+    "王熙鳳"
+   ],
+   "needs_llm_shown": false,
+   "rule_v3": [
+    "王熙鳳"
+   ],
+   "rule_v3_rules": [
+    "turn_inherit",
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [
+    "王熙鳳"
+   ],
+   "pilot_llm_verdict": "keep",
+   "production_v3": [
+    "王熙鳳"
+   ],
+   "production_rules": [
+    "turn_inherit",
+    "turn_prev_speaker"
+   ],
+   "pre_annotation_truth": [
+    "王熙鳳"
+   ],
+   "v2": "王熙鳳",
+   "match": {
+    "production_v3": true,
+    "rule_v3": true,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": true
+   }
+  },
+  {
+   "rid": "R075",
+   "sample_id": "S014",
+   "category": "spot",
+   "event_type": "對話",
+   "choice": "agree",
+   "custom": "",
+   "human_recipients": [
+    "賈珍"
+   ],
+   "needs_llm_shown": false,
+   "rule_v3": [
+    "賈珍"
+   ],
+   "rule_v3_rules": [
+    "explicit_address"
+   ],
+   "pilot_llm": [
+    "賈珍"
+   ],
+   "pilot_llm_verdict": "keep",
+   "production_v3": [
+    "賈珍"
+   ],
+   "production_rules": [
+    "explicit_address"
+   ],
+   "pre_annotation_truth": [
+    "賈珍"
+   ],
+   "v2": "賈珍",
+   "match": {
+    "production_v3": true,
+    "rule_v3": true,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": true
+   }
+  },
+  {
+   "rid": "R076",
+   "sample_id": "S019",
+   "category": "spot",
+   "event_type": "贈予/傳話",
+   "choice": "agree",
+   "custom": "",
+   "human_recipients": [
+    "王熙鳳"
+   ],
+   "needs_llm_shown": false,
+   "rule_v3": [
+    "王熙鳳"
+   ],
+   "rule_v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [
+    "王熙鳳"
+   ],
+   "pilot_llm_verdict": "keep",
+   "production_v3": [
+    "王熙鳳"
+   ],
+   "production_rules": [
+    "turn_prev_speaker"
+   ],
+   "pre_annotation_truth": [
+    "王熙鳳"
+   ],
+   "v2": "王熙鳳",
+   "match": {
+    "production_v3": true,
+    "rule_v3": true,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": true
+   }
+  },
+  {
+   "rid": "R077",
+   "sample_id": "S028",
+   "category": "spot",
+   "event_type": "衝突",
+   "choice": "agree",
+   "custom": "",
+   "human_recipients": [
+    "賈寶玉"
+   ],
+   "needs_llm_shown": false,
+   "rule_v3": [
+    "賈寶玉"
+   ],
+   "rule_v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [
+    "賈寶玉"
+   ],
+   "pilot_llm_verdict": "keep",
+   "production_v3": [
+    "賈寶玉"
+   ],
+   "production_rules": [
+    "turn_prev_speaker"
+   ],
+   "pre_annotation_truth": [
+    "賈寶玉"
+   ],
+   "v2": "賈寶玉",
+   "match": {
+    "production_v3": true,
+    "rule_v3": true,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": true
+   }
+  },
+  {
+   "rid": "R078",
+   "sample_id": "S035",
+   "category": "spot",
+   "event_type": "對話",
+   "choice": "agree",
+   "custom": "",
+   "human_recipients": [
+    "史湘雲"
+   ],
+   "needs_llm_shown": false,
+   "rule_v3": [
+    "史湘雲"
+   ],
+   "rule_v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [
+    "史湘雲"
+   ],
+   "pilot_llm_verdict": "keep",
+   "production_v3": [
+    "史湘雲"
+   ],
+   "production_rules": [
+    "turn_prev_speaker"
+   ],
+   "pre_annotation_truth": [
+    "史湘雲"
+   ],
+   "v2": "史湘雲",
+   "match": {
+    "production_v3": true,
+    "rule_v3": true,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": true
+   }
+  },
+  {
+   "rid": "R079",
+   "sample_id": "S036",
+   "category": "spot",
+   "event_type": "衝突",
+   "choice": "agree",
+   "custom": "",
+   "human_recipients": [
+    "賈寶玉"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [
+    "賈寶玉"
+   ],
+   "rule_v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [
+    "賈寶玉"
+   ],
+   "pilot_llm_verdict": "keep",
+   "production_v3": [
+    "賈寶玉"
+   ],
+   "production_rules": [
+    "turn_prev_speaker"
+   ],
+   "pre_annotation_truth": [
+    "賈寶玉"
+   ],
+   "v2": "賈寶玉",
+   "match": {
+    "production_v3": true,
+    "rule_v3": true,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": true
+   }
+  },
+  {
+   "rid": "R080",
+   "sample_id": "S057",
+   "category": "spot",
+   "event_type": "對話",
+   "choice": "agree",
+   "custom": "",
+   "human_recipients": [
+    "襲人"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [
+    "襲人"
+   ],
+   "rule_v3_rules": [
+    "unique_partner"
+   ],
+   "pilot_llm": [
+    "襲人"
+   ],
+   "pilot_llm_verdict": "keep",
+   "production_v3": [
+    "襲人"
+   ],
+   "production_rules": [
+    "unique_partner"
+   ],
+   "pre_annotation_truth": [
+    "襲人"
+   ],
+   "v2": "襲人",
+   "match": {
+    "production_v3": true,
+    "rule_v3": true,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": true
+   }
+  },
+  {
+   "rid": "R081",
+   "sample_id": "S065",
+   "category": "spot",
+   "event_type": "衝突",
+   "choice": "agree",
+   "custom": "",
+   "human_recipients": [
+    "賈寶玉"
+   ],
+   "needs_llm_shown": false,
+   "rule_v3": [
+    "賈寶玉"
+   ],
+   "rule_v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [
+    "賈寶玉"
+   ],
+   "pilot_llm_verdict": "keep",
+   "production_v3": [
+    "賈寶玉"
+   ],
+   "production_rules": [
+    "turn_prev_speaker"
+   ],
+   "pre_annotation_truth": [
+    "賈寶玉"
+   ],
+   "v2": "賈寶玉",
+   "match": {
+    "production_v3": true,
+    "rule_v3": true,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": true
+   }
+  },
+  {
+   "rid": "R082",
+   "sample_id": "S069",
+   "category": "spot",
+   "event_type": "贈予/傳話",
+   "choice": "agree",
+   "custom": "",
+   "human_recipients": [
+    "晴雯"
+   ],
+   "needs_llm_shown": false,
+   "rule_v3": [
+    "晴雯"
+   ],
+   "rule_v3_rules": [
+    "target_explicit"
+   ],
+   "pilot_llm": [
+    "晴雯"
+   ],
+   "pilot_llm_verdict": "keep",
+   "production_v3": [
+    "晴雯"
+   ],
+   "production_rules": [
+    "target_explicit"
+   ],
+   "pre_annotation_truth": [
+    "晴雯"
+   ],
+   "v2": "晴雯",
+   "match": {
+    "production_v3": true,
+    "rule_v3": true,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": true
+   }
+  },
+  {
+   "rid": "R083",
+   "sample_id": "S077",
+   "category": "spot",
+   "event_type": "幫助/合作",
+   "choice": "agree",
+   "custom": "",
+   "human_recipients": [
+    "王熙鳳"
+   ],
+   "needs_llm_shown": false,
+   "rule_v3": [
+    "王熙鳳"
+   ],
+   "rule_v3_rules": [
+    "target_explicit"
+   ],
+   "pilot_llm": [
+    "王熙鳳"
+   ],
+   "pilot_llm_verdict": "keep",
+   "production_v3": [
+    "王熙鳳"
+   ],
+   "production_rules": [
+    "target_explicit"
+   ],
+   "pre_annotation_truth": [
+    "王熙鳳"
+   ],
+   "v2": "王熙鳳",
+   "match": {
+    "production_v3": true,
+    "rule_v3": true,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": true
+   }
+  },
+  {
+   "rid": "R084",
+   "sample_id": "S079",
+   "category": "spot",
+   "event_type": "對話",
+   "choice": "agree",
+   "custom": "",
+   "human_recipients": [
+    "玉釧兒"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [
+    "玉釧兒"
+   ],
+   "rule_v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [
+    "玉釧兒"
+   ],
+   "pilot_llm_verdict": "keep",
+   "production_v3": [
+    "玉釧兒"
+   ],
+   "production_rules": [
+    "turn_prev_speaker"
+   ],
+   "pre_annotation_truth": [
+    "玉釧兒"
+   ],
+   "v2": "玉釧兒",
+   "match": {
+    "production_v3": true,
+    "rule_v3": true,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": true
+   }
+  },
+  {
+   "rid": "R085",
+   "sample_id": "S097",
+   "category": "spot",
+   "event_type": "對話",
+   "choice": "agree",
+   "custom": "",
+   "human_recipients": [
+    "鴛鴦"
+   ],
+   "needs_llm_shown": false,
+   "rule_v3": [
+    "鴛鴦"
+   ],
+   "rule_v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [
+    "鴛鴦"
+   ],
+   "pilot_llm_verdict": "keep",
+   "production_v3": [
+    "鴛鴦"
+   ],
+   "production_rules": [
+    "turn_prev_speaker"
+   ],
+   "pre_annotation_truth": [
+    "鴛鴦"
+   ],
+   "v2": "鴛鴦",
+   "match": {
+    "production_v3": true,
+    "rule_v3": true,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": true
+   }
+  },
+  {
+   "rid": "R086",
+   "sample_id": "S099",
+   "category": "spot",
+   "event_type": "衝突",
+   "choice": "agree",
+   "custom": "",
+   "human_recipients": [
+    "林黛玉"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [
+    "林黛玉"
+   ],
+   "rule_v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [
+    "林黛玉"
+   ],
+   "pilot_llm_verdict": "keep",
+   "production_v3": [
+    "林黛玉"
+   ],
+   "production_rules": [
+    "turn_prev_speaker"
+   ],
+   "pre_annotation_truth": [
+    "林黛玉"
+   ],
+   "v2": "林黛玉",
+   "match": {
+    "production_v3": true,
+    "rule_v3": true,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": true
+   }
+  },
+  {
+   "rid": "R087",
+   "sample_id": "S123",
+   "category": "spot",
+   "event_type": "對話",
+   "choice": "agree",
+   "custom": "",
+   "human_recipients": [
+    "史湘雲"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [
+    "史湘雲"
+   ],
+   "rule_v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [
+    "史湘雲"
+   ],
+   "pilot_llm_verdict": "keep",
+   "production_v3": [
+    "史湘雲"
+   ],
+   "production_rules": [
+    "turn_prev_speaker"
+   ],
+   "pre_annotation_truth": [
+    "史湘雲"
+   ],
+   "v2": "史湘雲",
+   "match": {
+    "production_v3": true,
+    "rule_v3": true,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": true
+   }
+  },
+  {
+   "rid": "R088",
+   "sample_id": "S142",
+   "category": "spot",
+   "event_type": "對話",
+   "choice": "agree",
+   "custom": "",
+   "human_recipients": [
+    "薛寶釵"
+   ],
+   "needs_llm_shown": false,
+   "rule_v3": [
+    "薛寶釵"
+   ],
+   "rule_v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [
+    "薛寶釵"
+   ],
+   "pilot_llm_verdict": "keep",
+   "production_v3": [
+    "薛寶釵"
+   ],
+   "production_rules": [
+    "turn_prev_speaker"
+   ],
+   "pre_annotation_truth": [
+    "薛寶釵"
+   ],
+   "v2": "薛寶釵",
+   "match": {
+    "production_v3": true,
+    "rule_v3": true,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": true
+   }
+  },
+  {
+   "rid": "R089",
+   "sample_id": "S149",
+   "category": "spot",
+   "event_type": "幫助/合作",
+   "choice": "llm",
+   "custom": "",
+   "human_recipients": [
+    "趙姨娘"
+   ],
+   "needs_llm_shown": false,
+   "rule_v3": [
+    "芳官"
+   ],
+   "rule_v3_rules": [
+    "target_explicit"
+   ],
+   "pilot_llm": [
+    "趙姨娘"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [
+    "芳官"
+   ],
+   "production_rules": [
+    "target_explicit"
+   ],
+   "pre_annotation_truth": [
+    "芳官"
+   ],
+   "v2": "芳官",
+   "match": {
+    "production_v3": false,
+    "rule_v3": false,
+    "pilot_llm": true,
+    "pre_annotation_truth": false,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R090",
+   "sample_id": "S160",
+   "category": "spot",
+   "event_type": "贈予/傳話",
+   "choice": "llm",
+   "custom": "",
+   "human_recipients": [
+    "賈母",
+    "王夫人"
+   ],
+   "needs_llm_shown": false,
+   "rule_v3": [
+    "賈母"
+   ],
+   "rule_v3_rules": [
+    "target_explicit"
+   ],
+   "pilot_llm": [
+    "賈母",
+    "王夫人"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [
+    "賈母"
+   ],
+   "production_rules": [
+    "target_explicit"
+   ],
+   "pre_annotation_truth": [
+    "賈母"
+   ],
+   "v2": "賈母",
+   "match": {
+    "production_v3": false,
+    "rule_v3": false,
+    "pilot_llm": true,
+    "pre_annotation_truth": false,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R091",
+   "sample_id": "S172",
+   "category": "spot",
+   "event_type": "衝突",
+   "choice": "agree",
+   "custom": "",
+   "human_recipients": [
+    "王熙鳳"
+   ],
+   "needs_llm_shown": false,
+   "rule_v3": [
+    "王熙鳳"
+   ],
+   "rule_v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [
+    "王熙鳳"
+   ],
+   "pilot_llm_verdict": "keep",
+   "production_v3": [
+    "王熙鳳"
+   ],
+   "production_rules": [
+    "turn_prev_speaker"
+   ],
+   "pre_annotation_truth": [
+    "王熙鳳"
+   ],
+   "v2": "王熙鳳",
+   "match": {
+    "production_v3": true,
+    "rule_v3": true,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": true
+   }
+  },
+  {
+   "rid": "R092",
+   "sample_id": "S174",
+   "category": "spot",
+   "event_type": "對話",
+   "choice": "agree",
+   "custom": "",
+   "human_recipients": [
+    "賈探春"
+   ],
+   "needs_llm_shown": false,
+   "rule_v3": [
+    "賈探春"
+   ],
+   "rule_v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [
+    "賈探春"
+   ],
+   "pilot_llm_verdict": "keep",
+   "production_v3": [
+    "賈探春"
+   ],
+   "production_rules": [
+    "turn_prev_speaker"
+   ],
+   "pre_annotation_truth": [
+    "賈探春"
+   ],
+   "v2": "賈探春",
+   "match": {
+    "production_v3": true,
+    "rule_v3": true,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": true
+   }
+  },
+  {
+   "rid": "R093",
+   "sample_id": "S183",
+   "category": "spot",
+   "event_type": "對話",
+   "choice": "v3",
+   "custom": "",
+   "human_recipients": [
+    "賈璉",
+    "平兒"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [
+    "賈璉",
+    "平兒"
+   ],
+   "rule_v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [
+    "賈璉"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [
+    "賈璉"
+   ],
+   "production_rules": [
+    "llm_fix",
+    "turn_prev_speaker"
+   ],
+   "pre_annotation_truth": [
+    "賈璉"
+   ],
+   "v2": "賈璉",
+   "match": {
+    "production_v3": false,
+    "rule_v3": true,
+    "pilot_llm": false,
+    "pre_annotation_truth": false,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R094",
+   "sample_id": "S006",
+   "category": "edge",
+   "event_type": "衝突",
+   "choice": "llm",
+   "custom": "",
+   "human_recipients": [
+    "賈寶玉"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [],
+   "rule_v3_rules": [
+    "no_evidence"
+   ],
+   "pilot_llm": [
+    "賈寶玉"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [
+    "賈寶玉"
+   ],
+   "production_rules": [
+    "llm_fix"
+   ],
+   "pre_annotation_truth": [
+    "賈寶玉"
+   ],
+   "v2": "賈寶玉",
+   "match": {
+    "production_v3": true,
+    "rule_v3": false,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": true
+   }
+  },
+  {
+   "rid": "R095",
+   "sample_id": "S007",
+   "category": "edge",
+   "event_type": "對話",
+   "choice": "v3",
+   "custom": "",
+   "human_recipients": [
+    "賈寶玉",
+    "鶯兒"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [
+    "賈寶玉",
+    "鶯兒"
+   ],
+   "rule_v3_rules": [
+    "explicit_address",
+    "no_evidence",
+    "turn_inherit",
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [],
+   "pilot_llm_verdict": "unclear",
+   "production_v3": [
+    "賈寶玉",
+    "鶯兒"
+   ],
+   "production_rules": [
+    "explicit_address",
+    "llm_unclear",
+    "turn_inherit",
+    "turn_prev_speaker"
+   ],
+   "pre_annotation_truth": [
+    "鶯兒"
+   ],
+   "v2": "鶯兒",
+   "match": {
+    "production_v3": true,
+    "rule_v3": true,
+    "pilot_llm": false,
+    "pre_annotation_truth": false,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R096",
+   "sample_id": "S017",
+   "category": "edge",
+   "event_type": "對話",
+   "choice": "llm",
+   "custom": "",
+   "human_recipients": [
+    "賈寶玉",
+    "秦鍾"
+   ],
+   "needs_llm_shown": false,
+   "rule_v3": [
+    "賈寶玉"
+   ],
+   "rule_v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [
+    "賈寶玉",
+    "秦鍾"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [
+    "賈寶玉"
+   ],
+   "production_rules": [
+    "turn_prev_speaker"
+   ],
+   "pre_annotation_truth": [
+    "賈寶玉"
+   ],
+   "v2": "賈寶玉",
+   "match": {
+    "production_v3": false,
+    "rule_v3": false,
+    "pilot_llm": true,
+    "pre_annotation_truth": false,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R097",
+   "sample_id": "S021",
+   "category": "edge",
+   "event_type": "幫助/合作",
+   "choice": "llm",
+   "custom": "",
+   "human_recipients": [
+    "賈寶玉"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [],
+   "rule_v3_rules": [
+    "target_absent"
+   ],
+   "pilot_llm": [
+    "賈寶玉"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [
+    "賈寶玉"
+   ],
+   "production_rules": [
+    "llm_fix"
+   ],
+   "pre_annotation_truth": [
+    "賈寶玉"
+   ],
+   "v2": "賈寶玉",
+   "match": {
+    "production_v3": true,
+    "rule_v3": false,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": true
+   }
+  },
+  {
+   "rid": "R098",
+   "sample_id": "S027",
+   "category": "edge",
+   "event_type": "對話",
+   "choice": "agree",
+   "custom": "",
+   "human_recipients": [
+    "襲人"
+   ],
+   "needs_llm_shown": false,
+   "rule_v3": [
+    "襲人"
+   ],
+   "rule_v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [
+    "襲人"
+   ],
+   "pilot_llm_verdict": "keep",
+   "production_v3": [
+    "襲人"
+   ],
+   "production_rules": [
+    "turn_prev_speaker"
+   ],
+   "pre_annotation_truth": [
+    "襲人"
+   ],
+   "v2": "襲人",
+   "match": {
+    "production_v3": true,
+    "rule_v3": true,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": true
+   }
+  },
+  {
+   "rid": "R099",
+   "sample_id": "S037",
+   "category": "edge",
+   "event_type": "幫助/合作",
+   "choice": "llm",
+   "custom": "",
+   "human_recipients": [
+    "賈寶玉"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [],
+   "rule_v3_rules": [
+    "target_absent"
+   ],
+   "pilot_llm": [
+    "賈寶玉"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [
+    "襲人"
+   ],
+   "production_rules": [
+    "llm_fix"
+   ],
+   "pre_annotation_truth": [],
+   "v2": "賈寶玉",
+   "match": {
+    "production_v3": false,
+    "rule_v3": false,
+    "pilot_llm": true,
+    "pre_annotation_truth": false,
+    "v2": true
+   }
+  },
+  {
+   "rid": "R100",
+   "sample_id": "S048",
+   "category": "edge",
+   "event_type": "衝突",
+   "choice": "other",
+   "custom": "贾宝玉",
+   "human_recipients": [
+    "賈寶玉"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [],
+   "rule_v3_rules": [
+    "target_absent"
+   ],
+   "pilot_llm": [
+    "賈政"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [
+    "賈寶玉"
+   ],
+   "production_rules": [
+    "llm_fix"
+   ],
+   "pre_annotation_truth": [],
+   "v2": "襲人",
+   "match": {
+    "production_v3": true,
+    "rule_v3": false,
+    "pilot_llm": false,
+    "pre_annotation_truth": false,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R101",
+   "sample_id": "S053",
+   "category": "edge",
+   "event_type": "對話",
+   "choice": "agree",
+   "custom": "",
+   "human_recipients": [
+    "王熙鳳"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [
+    "王熙鳳"
+   ],
+   "rule_v3_rules": [
+    "no_evidence",
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [
+    "王熙鳳"
+   ],
+   "pilot_llm_verdict": "keep",
+   "production_v3": [
+    "王熙鳳"
+   ],
+   "production_rules": [
+    "llm_fix",
+    "turn_prev_speaker"
+   ],
+   "pre_annotation_truth": [
+    "王熙鳳"
+   ],
+   "v2": "王熙鳳",
+   "match": {
+    "production_v3": true,
+    "rule_v3": true,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": true
+   }
+  },
+  {
+   "rid": "R102",
+   "sample_id": "S055",
+   "category": "edge",
+   "event_type": "對話",
+   "choice": "agree",
+   "custom": "",
+   "human_recipients": [
+    "林黛玉"
+   ],
+   "needs_llm_shown": false,
+   "rule_v3": [
+    "林黛玉"
+   ],
+   "rule_v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [
+    "林黛玉"
+   ],
+   "pilot_llm_verdict": "keep",
+   "production_v3": [
+    "林黛玉"
+   ],
+   "production_rules": [
+    "turn_prev_speaker"
+   ],
+   "pre_annotation_truth": [
+    "林黛玉"
+   ],
+   "v2": "林黛玉",
+   "match": {
+    "production_v3": true,
+    "rule_v3": true,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": true
+   }
+  },
+  {
+   "rid": "R103",
+   "sample_id": "S071",
+   "category": "edge",
+   "event_type": "對話",
+   "choice": "v3",
+   "custom": "",
+   "human_recipients": [
+    "史湘雲",
+    "襲人"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [
+    "史湘雲",
+    "襲人"
+   ],
+   "rule_v3_rules": [
+    "explicit_address",
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [
+    "史湘雲"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [
+    "史湘雲",
+    "襲人"
+   ],
+   "production_rules": [
+    "explicit_address",
+    "turn_prev_speaker"
+   ],
+   "pre_annotation_truth": [
+    "襲人"
+   ],
+   "v2": "襲人",
+   "match": {
+    "production_v3": true,
+    "rule_v3": true,
+    "pilot_llm": false,
+    "pre_annotation_truth": false,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R104",
+   "sample_id": "S085",
+   "category": "edge",
+   "event_type": "對話",
+   "choice": "llm",
+   "custom": "",
+   "human_recipients": [
+    "眾人"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [],
+   "rule_v3_rules": [
+    "no_evidence"
+   ],
+   "pilot_llm": [
+    "眾人"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [
+    "眾人",
+    "賈寶玉"
+   ],
+   "production_rules": [
+    "llm_fix"
+   ],
+   "pre_annotation_truth": [
+    "齡官"
+   ],
+   "v2": "齡官",
+   "match": {
+    "production_v3": false,
+    "rule_v3": false,
+    "pilot_llm": true,
+    "pre_annotation_truth": false,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R105",
+   "sample_id": "S088",
+   "category": "edge",
+   "event_type": "對話",
+   "choice": "agree",
+   "custom": "",
+   "human_recipients": [
+    "薛寶釵"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [
+    "薛寶釵"
+   ],
+   "rule_v3_rules": [
+    "explicit_address",
+    "turn_inherit",
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [
+    "薛寶釵"
+   ],
+   "pilot_llm_verdict": "keep",
+   "production_v3": [
+    "薛寶釵"
+   ],
+   "production_rules": [
+    "explicit_address",
+    "turn_inherit",
+    "turn_prev_speaker"
+   ],
+   "pre_annotation_truth": [
+    "薛寶釵"
+   ],
+   "v2": "薛寶釵",
+   "match": {
+    "production_v3": true,
+    "rule_v3": true,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": true
+   }
+  },
+  {
+   "rid": "R106",
+   "sample_id": "S093",
+   "category": "edge",
+   "event_type": "對話",
+   "choice": "v3",
+   "custom": "",
+   "human_recipients": [
+    "薛姨媽"
+   ],
+   "needs_llm_shown": false,
+   "rule_v3": [
+    "薛姨媽"
+   ],
+   "rule_v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [
+    "王熙鳳"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [
+    "薛姨媽"
+   ],
+   "production_rules": [
+    "turn_prev_speaker"
+   ],
+   "pre_annotation_truth": [
+    "王熙鳳"
+   ],
+   "v2": "王熙鳳",
+   "match": {
+    "production_v3": true,
+    "rule_v3": true,
+    "pilot_llm": false,
+    "pre_annotation_truth": false,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R107",
+   "sample_id": "S104",
+   "category": "edge",
+   "event_type": "幫助/合作",
+   "choice": "agree",
+   "custom": "",
+   "human_recipients": [
+    "平兒"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [
+    "平兒"
+   ],
+   "rule_v3_rules": [
+    "target_pronoun"
+   ],
+   "pilot_llm": [
+    "平兒"
+   ],
+   "pilot_llm_verdict": "keep",
+   "production_v3": [
+    "平兒"
+   ],
+   "production_rules": [
+    "target_pronoun"
+   ],
+   "pre_annotation_truth": [
+    "平兒"
+   ],
+   "v2": "平兒",
+   "match": {
+    "production_v3": true,
+    "rule_v3": true,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": true
+   }
+  },
+  {
+   "rid": "R108",
+   "sample_id": "S115",
+   "category": "edge",
+   "event_type": "對話",
+   "choice": "llm",
+   "custom": "",
+   "human_recipients": [
+    "王熙鳳"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [
+    "王熙鳳",
+    "薛姨媽"
+   ],
+   "rule_v3_rules": [
+    "explicit_address",
+    "turn_inherit",
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [
+    "王熙鳳"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [
+    "王熙鳳",
+    "薛姨媽",
+    "鴛鴦"
+   ],
+   "production_rules": [
+    "explicit_address",
+    "llm_fix",
+    "turn_inherit",
+    "turn_prev_speaker"
+   ],
+   "pre_annotation_truth": [
+    "鴛鴦"
+   ],
+   "v2": "鴛鴦",
+   "match": {
+    "production_v3": false,
+    "rule_v3": false,
+    "pilot_llm": true,
+    "pre_annotation_truth": false,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R109",
+   "sample_id": "S118",
+   "category": "edge",
+   "event_type": "對話",
+   "choice": "agree",
+   "custom": "",
+   "human_recipients": [
+    "賈璉"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [
+    "賈璉"
+   ],
+   "rule_v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [
+    "賈璉"
+   ],
+   "pilot_llm_verdict": "keep",
+   "production_v3": [
+    "賈璉"
+   ],
+   "production_rules": [
+    "turn_prev_speaker"
+   ],
+   "pre_annotation_truth": [
+    "賈璉"
+   ],
+   "v2": "賈璉",
+   "match": {
+    "production_v3": true,
+    "rule_v3": true,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": true
+   }
+  },
+  {
+   "rid": "R110",
+   "sample_id": "S129",
+   "category": "edge",
+   "event_type": "對話",
+   "choice": "agree",
+   "custom": "",
+   "human_recipients": [
+    "李紈"
+   ],
+   "needs_llm_shown": false,
+   "rule_v3": [
+    "李紈"
+   ],
+   "rule_v3_rules": [
+    "turn_inherit",
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [
+    "李紈"
+   ],
+   "pilot_llm_verdict": "keep",
+   "production_v3": [
+    "李紈"
+   ],
+   "production_rules": [
+    "turn_inherit",
+    "turn_prev_speaker"
+   ],
+   "pre_annotation_truth": [
+    "李紈"
+   ],
+   "v2": "李紈",
+   "match": {
+    "production_v3": true,
+    "rule_v3": true,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": true
+   }
+  },
+  {
+   "rid": "R111",
+   "sample_id": "S140",
+   "category": "edge",
+   "event_type": "對話",
+   "choice": "llm",
+   "custom": "",
+   "human_recipients": [
+    "賈寶玉"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [
+    "眾人"
+   ],
+   "rule_v3_rules": [
+    "group_pronoun",
+    "no_evidence"
+   ],
+   "pilot_llm": [
+    "賈寶玉"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [
+    "眾人",
+    "賈寶玉"
+   ],
+   "production_rules": [
+    "group_pronoun",
+    "llm_fix"
+   ],
+   "pre_annotation_truth": [
+    "紫鵑"
+   ],
+   "v2": "紫鵑",
+   "match": {
+    "production_v3": false,
+    "rule_v3": false,
+    "pilot_llm": true,
+    "pre_annotation_truth": false,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R112",
+   "sample_id": "S141",
+   "category": "edge",
+   "event_type": "衝突",
+   "choice": "agree",
+   "custom": "",
+   "human_recipients": [
+    "紫鵑"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [
+    "紫鵑"
+   ],
+   "rule_v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [
+    "紫鵑"
+   ],
+   "pilot_llm_verdict": "keep",
+   "production_v3": [
+    "紫鵑"
+   ],
+   "production_rules": [
+    "turn_prev_speaker"
+   ],
+   "pre_annotation_truth": [
+    "紫鵑"
+   ],
+   "v2": "紫鵑",
+   "match": {
+    "production_v3": true,
+    "rule_v3": true,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": true
+   }
+  },
+  {
+   "rid": "R113",
+   "sample_id": "S152",
+   "category": "edge",
+   "event_type": "對話",
+   "choice": "llm",
+   "custom": "",
+   "human_recipients": [
+    "眾人"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [
+    "賈寶玉",
+    "襲人"
+   ],
+   "rule_v3_rules": [
+    "no_evidence",
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [
+    "眾人"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [
+    "眾人",
+    "襲人",
+    "賈寶玉",
+    "香菱"
+   ],
+   "production_rules": [
+    "llm_fix",
+    "turn_prev_speaker"
+   ],
+   "pre_annotation_truth": [
+    "賈寶玉"
+   ],
+   "v2": "賈寶玉",
+   "match": {
+    "production_v3": false,
+    "rule_v3": false,
+    "pilot_llm": true,
+    "pre_annotation_truth": false,
+    "v2": false
+   }
+  },
+  {
+   "rid": "R114",
+   "sample_id": "S178",
+   "category": "edge",
+   "event_type": "對話",
+   "choice": "agree",
+   "custom": "",
+   "human_recipients": [
+    "賈政"
+   ],
+   "needs_llm_shown": false,
+   "rule_v3": [
+    "賈政"
+   ],
+   "rule_v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [
+    "賈政"
+   ],
+   "pilot_llm_verdict": "keep",
+   "production_v3": [
+    "賈政"
+   ],
+   "production_rules": [
+    "turn_prev_speaker"
+   ],
+   "pre_annotation_truth": [
+    "賈政"
+   ],
+   "v2": "賈政",
+   "match": {
+    "production_v3": true,
+    "rule_v3": true,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": true
+   }
+  },
+  {
+   "rid": "R115",
+   "sample_id": "S180",
+   "category": "edge",
+   "event_type": "對話",
+   "choice": "llm",
+   "custom": "",
+   "human_recipients": [
+    "賈迎春"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [
+    "眾人",
+    "司棋",
+    "賈迎春"
+   ],
+   "rule_v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [
+    "賈迎春"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [
+    "眾人",
+    "賈迎春"
+   ],
+   "production_rules": [
+    "llm_fix",
+    "turn_prev_speaker"
+   ],
+   "pre_annotation_truth": [
+    "賈迎春"
+   ],
+   "v2": "賈迎春",
+   "match": {
+    "production_v3": false,
+    "rule_v3": false,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": true
+   }
+  },
+  {
+   "rid": "R116",
+   "sample_id": "S187",
+   "category": "edge",
+   "event_type": "衝突",
+   "choice": "llm",
+   "custom": "",
+   "human_recipients": [
+    "尤氏"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [
+    "眾人"
+   ],
+   "rule_v3_rules": [
+    "group_pronoun"
+   ],
+   "pilot_llm": [
+    "尤氏"
+   ],
+   "pilot_llm_verdict": "fix",
+   "production_v3": [
+    "眾人"
+   ],
+   "production_rules": [
+    "group_pronoun"
+   ],
+   "pre_annotation_truth": [
+    "尤氏"
+   ],
+   "v2": "尤氏",
+   "match": {
+    "production_v3": false,
+    "rule_v3": false,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": true
+   }
+  },
+  {
+   "rid": "R117",
+   "sample_id": "S195",
+   "category": "edge",
+   "event_type": "對話",
+   "choice": "agree",
+   "custom": "",
+   "human_recipients": [
+    "妙玉"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [
+    "妙玉"
+   ],
+   "rule_v3_rules": [
+    "no_evidence",
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [
+    "妙玉"
+   ],
+   "pilot_llm_verdict": "keep",
+   "production_v3": [
+    "妙玉"
+   ],
+   "production_rules": [
+    "llm_fix",
+    "turn_prev_speaker"
+   ],
+   "pre_annotation_truth": [
+    "妙玉"
+   ],
+   "v2": "妙玉",
+   "match": {
+    "production_v3": true,
+    "rule_v3": true,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": true
+   }
+  },
+  {
+   "rid": "R118",
+   "sample_id": "S198",
+   "category": "edge",
+   "event_type": "對話",
+   "choice": "agree",
+   "custom": "",
+   "human_recipients": [
+    "賈寶玉"
+   ],
+   "needs_llm_shown": true,
+   "rule_v3": [
+    "賈寶玉"
+   ],
+   "rule_v3_rules": [
+    "turn_prev_speaker"
+   ],
+   "pilot_llm": [
+    "賈寶玉"
+   ],
+   "pilot_llm_verdict": "keep",
+   "production_v3": [
+    "賈寶玉"
+   ],
+   "production_rules": [
+    "llm_unclear",
+    "turn_prev_speaker"
+   ],
+   "pre_annotation_truth": [
+    "賈寶玉"
+   ],
+   "v2": "賈寶玉",
+   "match": {
+    "production_v3": true,
+    "rule_v3": true,
+    "pilot_llm": true,
+    "pre_annotation_truth": true,
+    "v2": true
+   }
+  }
+ ]
+}

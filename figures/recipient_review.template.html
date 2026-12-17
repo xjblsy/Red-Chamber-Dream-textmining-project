@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>红楼梦受话人复核 · v3 + LLM 终审</title>
+<style>
+:root{
+  --paper:#F8F1E1; --paper2:#FFFDF8; --ink:#211E18; --ink2:#4F493E; --muted:#6B6354;
+  --line:#E2D6BF; --line2:#D8CBB2; --gold:#B98E2F; --red:#A3453A; --blue:#365E7D;
+  --green:#3F7F5A; --amber:#A9741F; --shadow:0 1px 2px rgba(60,45,20,.05),0 8px 24px rgba(60,45,20,.06);
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;height:100%}
+body{
+  background:
+    radial-gradient(1200px 500px at 15% -10%, rgba(185,142,47,.10), transparent 60%),
+    radial-gradient(900px 400px at 95% 0%, rgba(163,69,58,.06), transparent 55%),
+    var(--paper);
+  color:var(--ink); font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;
+  font-size:14px; line-height:1.65;
+}
+h1,h2,h3{font-family:"Songti SC","Noto Serif CJK SC","SimSun",serif;margin:0;font-weight:600;letter-spacing:.02em}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+.top{
+  position:sticky; top:0; z-index:30; display:flex; align-items:center; justify-content:space-between;
+  gap:14px; padding:10px 18px; background:rgba(248,241,225,.94); backdrop-filter:blur(6px);
+  border-bottom:1px solid var(--line);
+}
+.top .brand{display:flex; align-items:baseline; gap:12px; min-width:0}
+.top h1{font-size:19px}
+.top .sub{color:var(--muted); font-size:12px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.top .actions{display:flex; align-items:center; gap:8px; flex-shrink:0}
+.btn{
+  border:1px solid var(--line2); background:var(--paper2); border-radius:8px; padding:6px 12px;
+  box-shadow:var(--shadow); transition:border-color .15s, transform .05s;
+}
+.btn:hover{border-color:var(--gold)}
+.btn:active{transform:translateY(1px)}
+.btn.primary{background:var(--gold); border-color:var(--gold); color:#fff}
+.btn.ghost{background:transparent; box-shadow:none}
+.progress{display:flex; align-items:center; gap:8px; color:var(--ink2); font-size:12px; white-space:nowrap}
+.progress .bar{width:150px; height:7px; border-radius:5px; background:#E9DFC9; overflow:hidden}
+.progress .bar i{display:block; height:100%; width:0; background:linear-gradient(90deg,#B98E2F,#D9B45C); transition:width .2s}
+.layout{display:grid; grid-template-columns:300px minmax(0,1fr); gap:0; height:calc(100% - 58px)}
+.side{border-right:1px solid var(--line); background:rgba(255,253,248,.55); overflow:auto; padding:10px 8px 40px}
+.tabs{display:flex; flex-wrap:wrap; gap:6px; padding:4px 6px 10px}
+.tab{border:1px solid var(--line); background:var(--paper2); border-radius:999px; padding:3px 10px; font-size:12px; color:var(--ink2)}
+.tab.on{background:var(--ink); color:#F5EAD1; border-color:var(--ink)}
+.tab .n{opacity:.65; margin-left:4px}
+.filter{margin:0 6px 8px; display:flex; gap:6px; align-items:center; color:var(--muted); font-size:12px}
+.filter select{border:1px solid var(--line); border-radius:6px; background:var(--paper2); padding:2px 6px}
+.list{display:flex; flex-direction:column; gap:4px}
+.item{
+  display:flex; gap:8px; align-items:center; border:1px solid transparent; border-radius:8px;
+  padding:6px 8px; cursor:pointer; color:var(--ink2);
+}
+.item:hover{background:rgba(185,142,47,.08)}
+.item.active{background:var(--paper2); border-color:var(--line2); box-shadow:var(--shadow)}
+.item .tag{font-size:10px; padding:0 5px; border-radius:4px; border:1px solid var(--line2); color:var(--muted); flex-shrink:0}
+.item .tag.c1{color:var(--red); border-color:#E3C2BC}
+.item .tag.c2{color:var(--blue); border-color:#C4D2DD}
+.item .tag.c3{color:var(--green); border-color:#C6D9CD}
+.item .sid{font-family:Consolas,monospace; font-size:11px; color:var(--muted); flex-shrink:0}
+.item .txt{white-space:nowrap; overflow:hidden; text-overflow:ellipsis; font-size:12px}
+.item .dot{width:8px; height:8px; border-radius:50%; background:#E0D5BD; flex-shrink:0}
+.item .dot.done{background:var(--green)}
+.item .dot.skip{background:var(--amber)}
+.main{overflow:auto; padding:20px 26px 80px}
+.card{max-width:980px; margin:0 auto; display:flex; flex-direction:column; gap:14px}
+.cardhead{display:flex; align-items:center; gap:10px; flex-wrap:wrap}
+.chip{font-size:11px; border-radius:999px; padding:2px 9px; border:1px solid var(--line2); color:var(--ink2); background:var(--paper2)}
+.chip.red{color:var(--red); border-color:#E3C2BC}
+.chip.blue{color:var(--blue); border-color:#C4D2DD}
+.chip.green{color:var(--green); border-color:#C6D9CD}
+.chip.amber{color:var(--amber); border-color:#E5D2AC}
+.cardhead .grow{flex:1}
+.meta{color:var(--muted); font-size:12px}
+.sentence{
+  background:var(--paper2); border:1px solid var(--line); border-radius:10px; padding:14px 16px;
+  font-family:"Songti SC","Noto Serif CJK SC","SimSun",serif; font-size:16px; line-height:1.95; box-shadow:var(--shadow);
+}
+.sentence .q{color:var(--blue); background:rgba(54,94,125,.08); border-radius:3px; padding:0 2px}
+.sentence .src{display:block; margin-bottom:8px; font-family:inherit; font-size:11px; color:var(--muted)}
+details.ctx{background:rgba(255,253,248,.7); border:1px dashed var(--line2); border-radius:8px; padding:8px 12px; color:var(--ink2); font-size:13px}
+details.ctx summary{cursor:pointer; color:var(--muted); font-size:12px}
+.grid3{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px}
+.jbox{border:1px solid var(--line); border-radius:10px; padding:10px 12px; background:var(--paper2); min-height:104px}
+.jbox h4{margin:0 0 6px; font-size:12px; color:var(--muted); font-weight:600; letter-spacing:.05em}
+.jbox .who{font-size:15px; font-weight:600}
+.jbox .who .arrow{color:var(--gold); margin:0 6px}
+.jbox .names{font-size:15px; color:var(--ink); font-weight:600}
+.jbox .why{margin-top:6px; font-size:12px; color:var(--ink2)}
+.tagline{display:flex; flex-wrap:wrap; gap:4px; margin-top:6px}
+.tagline .chip{padding:0 7px; font-size:10px}
+.jbox.v3{border-top:3px solid var(--blue)}
+.jbox.v2{border-top:3px solid var(--line2)}
+.jbox.llm{border-top:3px solid var(--red)}
+.jbox .empty{color:var(--muted)}
+.choices{background:var(--paper2); border:1px solid var(--line); border-radius:10px; padding:12px 14px; box-shadow:var(--shadow)}
+.choices h4{margin:0 0 8px; font-size:13px}
+.opt{display:flex; align-items:flex-start; gap:10px; padding:9px 10px; border:1px solid var(--line); border-radius:8px; margin-bottom:8px; cursor:pointer; transition:border-color .12s, background .12s}
+.opt:hover{border-color:var(--gold); background:rgba(185,142,47,.05)}
+.opt input{margin-top:3px}
+.opt .k{font-family:Consolas,monospace; font-size:11px; color:var(--muted); border:1px solid var(--line2); border-radius:4px; padding:0 5px; margin-top:1px}
+.opt .lab{flex:1}
+.opt .lab b{font-weight:600}
+.opt.custom input[type=text]{width:100%; margin-top:6px; border:1px solid var(--line2); border-radius:6px; padding:6px 8px; background:#fff}
+.opt.on{border-color:var(--gold); background:rgba(185,142,47,.10)}
+.note{margin-top:4px}
+.note textarea{width:100%; min-height:52px; border:1px solid var(--line2); border-radius:8px; padding:8px 10px; background:#fff; resize:vertical}
+.nav{display:flex; justify-content:space-between; align-items:center; gap:10px}
+.nav .hint{color:var(--muted); font-size:12px}
+.agree{border-left:3px solid var(--green); padding:8px 12px; background:rgba(63,127,90,.07); border-radius:6px; font-size:13px; display:none}
+.agree.show{display:block}
+.expected{display:none; margin-top:8px; font-size:12px; color:var(--amber)}
+.expected.show{display:block}
+.footer{color:var(--muted); font-size:11px; text-align:center; padding-top:6px}
+@media (max-width: 980px){
+  .layout{grid-template-columns:1fr; height:auto}
+  .side{max-height:260px; border-right:none; border-bottom:1px solid var(--line)}
+  .grid3{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="brand">
+    <h1>受话人复核</h1>
+    <span class="sub" id="subtitle">《红楼梦》前八十回 · v3 规则 + LLM 终审 · 第三方人工裁决</span>
+  </div>
+  <div class="actions">
+    <div class="progress"><span id="progText">0/0</span><span class="bar"><i id="progBar"></i></span></div>
+    <button class="btn ghost" id="btnImport">导入</button>
+    <input type="file" id="fileImport" accept=".json" style="display:none">
+    <button class="btn primary" id="btnExport">导出复核 JSON</button>
+  </div>
+</div>
+<div class="layout">
+  <aside class="side">
+    <div class="tabs" id="tabs"></div>
+    <div class="filter">
+      <label><input type="checkbox" id="onlyTodo"> 只看未复核</label>
+      <span class="grow"></span>
+      <select id="jump" title="跳转"></select>
+    </div>
+    <div class="list" id="list"></div>
+  </aside>
+  <main class="main">
+    <div class="card" id="card"></div>
+  </main>
+</div>
+<script>
+const DATA = __REVIEW_DATA__;
+const ITEMS = DATA.items;
+const NAMES = DATA.names || [];
+const LSKEY = "hlm_recipient_review_v1";
+let store = loadStore();
+let cur = 0;
+let filterCat = "all";
+let onlyTodo = false;
+
+function loadStore(){
+  try{
+    const raw = localStorage.getItem(LSKEY);
+    if(raw) return JSON.parse(raw);
+  }catch(err){}
+  return {annotator:"", answers:{}, ts:null};
+}
+function saveStore(){
+  store.ts = new Date().toISOString();
+  try{ localStorage.setItem(LSKEY, JSON.stringify(store)); }catch(err){}
+}
+function ans(rid){ return store.answers[rid]; }
+function isDone(it){ const a=ans(it.rid); return !!(a && a.choice); }
+
+function categoryLabel(c){
+  return c==="contest" ? "受话争议" : c==="spot" ? "抽检" : "边界样例";
+}
+function categoryClass(c){
+  return c==="contest" ? "c1" : c==="spot" ? "c2" : "c3";
+}
+
+function visibleItems(){
+  return ITEMS.filter(it=>{
+    if(filterCat!=="all" && it.category!==filterCat) return false;
+    if(onlyTodo && isDone(it)) return false;
+    return true;
+  });
+}
+
+function renderTabs(){
+  const cats=[["all","全部",ITEMS.length],
+    ["contest","受话争议",ITEMS.filter(x=>x.category==="contest").length],
+    ["spot","抽检",ITEMS.filter(x=>x.category==="spot").length],
+    ["edge","边界样例",ITEMS.filter(x=>x.category==="edge").length]];
+  document.getElementById("tabs").innerHTML = cats.map(([k,l,n])=>
+    `<button class="tab ${filterCat===k?"on":""}" data-cat="${k}">${l}<span class="n">${n}</span></button>`).join("");
+  document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{ filterCat=b.dataset.cat; cur=0; render(); });
+}
+
+function renderList(){
+  const vis = visibleItems();
+  const jump = document.getElementById("jump");
+  jump.innerHTML = vis.map((it,i)=>`<option value="${ITEMS.indexOf(it)}">${it.rid} ${it.sample_id||""}</option>`).join("");
+  const list = document.getElementById("list");
+  list.innerHTML = vis.map(it=>{
+    const idx = ITEMS.indexOf(it);
+    const a = ans(it.rid);
+    const dot = a?.choice==="unclear" ? "skip" : (a?.choice ? "done" : "");
+    return `<div class="item ${idx===cur?"active":""}" data-idx="${idx}">
+      <span class="dot ${dot}"></span>
+      <span class="tag ${categoryClass(it.category)}">${categoryLabel(it.category)}</span>
+      <span class="sid">${it.rid}</span>
+      <span class="txt">${it.sample_id||""} ${escapeHtml((it.sentence||"").slice(0,26))}</span>
+    </div>`;
+  }).join("");
+  list.querySelectorAll(".item").forEach(el=>el.onclick=()=>{
+    cur = Number(el.dataset.idx); location.hash = "i"+cur; render();
+  });
+}
+
+function fmtNames(names){
+  if(!names || !names.length) return '<span class="empty">（未给出）</span>';
+  return names.join("、");
+}
+function escapeHtml(s){
+  return String(s||"").replace(/[&<>"']/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+}
+function hiQuote(text){
+  return escapeHtml(text).replace(/「[^」]*」/g, m=>`<span class="q">${m}</span>`)
+    .replace(/“[^”]*”/g, m=>`<span class="q">${m}</span>`);
+}
+
+function renderCard(){
+  const it = ITEMS[cur];
+  if(!it){ document.getElementById("card").innerHTML = "<p>没有可显示的条目。</p>"; return; }
+  const a = ans(it.rid) || {};
+  const v3 = it.v3 || {}, v2 = it.v2 || {}, llm = it.llm || {};
+  const same = JSON.stringify((v3.recipients||[]).slice().sort()) ===
+               JSON.stringify((llm.recipients||[]).slice().sort()) && llm.verdict !== "unclear";
+  const v3Label = fmtNames(v3.recipients);
+  const llmLabel = fmtNames(llm.recipients);
+  const opts = [];
+  if(v3.recipients && v3.recipients.length && same){
+    opts.push({key:"agree", label:`一致判定：<b>${v3Label}</b> 正确`, desc:"v3 规则与 LLM 终审给出同一受话人"});
+  } else {
+    if(v3.recipients && v3.recipients.length)
+      opts.push({key:"v3", label:`v3 规则：<b>${v3Label}</b>`, desc:`规则 ${ (v3.rules||[]).join(" / ") || "—" }${v3.needs_llm?" · 标为待复核":""}`});
+    if(llm.verdict === "fix" && llm.recipients && llm.recipients.length)
+      opts.push({key:"llm", label:`LLM 终审：<b>${llmLabel}</b>`, desc: llm.note || ""});
+    if(llm.verdict === "keep" && (!v3.recipients || !v3.recipients.length))
+      opts.push({key:"llm", label:`LLM 判定：<b>${llmLabel}</b>（维持）`, desc: llm.note || ""});
+  }
+  opts.push({key:"other", label:"其他（以我填写的为准）", desc:"在名册中填写正确受话人；多人用「、」分隔；群体写「眾人」"});
+  opts.push({key:"unclear", label:"无法判定", desc:"上下文不足，本条不进入边权计算"});
+
+  const chosen = a.choice || "";
+  const optHtml = opts.map((o,i)=>`
+    <label class="opt ${o.key==="other"?"custom":""} ${chosen===o.key?"on":""}" data-key="${o.key}">
+      <input type="radio" name="choice" value="${o.key}" ${chosen===o.key?"checked":""}>
+      <span class="k">${i+1}</span>
+      <span class="lab"><b>${o.label}</b><br><span style="color:var(--muted);font-size:12px">${o.desc}</span>
+        ${o.key==="other"?`<input type="text" id="customInput" list="nameList" placeholder="例如：賈寶玉、林黛玉 或 眾人" value="${escapeHtml(a.custom||"")}">`:""}
+      </span>
+    </label>`).join("");
+
+  const context = it.context ? `<details class="ctx"><summary>段落上下文</summary>${hiQuote(it.context)}</details>` : "";
+  const meta = `第 ${it.chapter} 回 · ${it.unit_id||""} · 句 ${it.sentence_idx??""} · ${it.event_type||""}${it.subtype?" / "+it.subtype:""}`;
+
+  document.getElementById("card").innerHTML = `
+    <div class="cardhead">
+      <span class="chip ${categoryClass(it.category)}">${categoryLabel(it.category)}</span>
+      <span class="chip">${it.rid}</span>
+      <span class="chip">${it.sample_id||""}</span>
+      <span class="meta">${meta}</span>
+      ${it.reason?`<span class="chip amber">${escapeHtml(it.reason)}</span>`:""}
+      <span class="grow"></span>
+      <span class="meta">${cur+1} / ${ITEMS.length}</span>
+    </div>
+    <div class="sentence">
+      <span class="src">原文（引语以蓝色标出；判定依据主要是引语及其前面的叙述）</span>
+      ${hiQuote(it.sentence||"")}
+    </div>
+    ${context}
+    <div class="grid3">
+      <div class="jbox v2"><h4>v2 原口径</h4>
+        <div class="who">${escapeHtml(v2.actor_name||"")}<span class="arrow">→</span>${escapeHtml(v2.recipient_name||"")}</div>
+        <div class="why">冻结基线，仅作对照</div>
+      </div>
+      <div class="jbox v3"><h4>v3 规则判定</h4>
+        <div class="names">${v3Label}</div>
+        <div class="tagline">
+          ${(v3.rules||[]).map(r=>`<span class="chip">${r}</span>`).join("")}
+          ${(v3.confidence||[]).map(c=>`<span class="chip amber">${c}</span>`).join("")}
+          ${v3.needs_llm?`<span class="chip red">needs_llm</span>`:""}
+        </div>
+        <div class="why">施动者：${escapeHtml(v3.actor_name||"")}</div>
+      </div>
+      <div class="jbox llm"><h4>LLM 终审</h4>
+        <div class="names">${llm.verdict==="unclear"?'<span class="empty">无法判定</span>':llmLabel}</div>
+        <div class="why">${escapeHtml(llm.note||"（无说明）")}</div>
+        ${llm.refused?`<div class="why">建议复核：${escapeHtml(llm.refused)}</div>`:""}
+      </div>
+    </div>
+    <div class="choices">
+      <h4>你的复核结论 <span style="color:var(--muted);font-weight:400">（快捷键 1–4；Enter 保存并进入下一条）</span></h4>
+      ${optHtml}
+      <div class="note"><textarea id="noteInput" placeholder="备注（可选）：说明依据，如「应答上一句為賈母」">${escapeHtml(a.note||"")}</textarea></div>
+      <div class="agree ${a.choice==="agree"||a.choice==="v3"||a.choice==="llm"?"show":""}" id="agreeBox">
+        已记录：<b>${a.choice==="other"?escapeHtml(a.custom||""):(a.choice==="agree"?v3Label:a.choice==="v3"?v3Label:(a.choice==="llm"?llmLabel:"无法判定"))}</b>
+      </div>
+    </div>
+    <div class="nav">
+      <button class="btn" id="btnPrev">← 上一条</button>
+      <span class="hint">进度自动保存在本机浏览器；换机器请先导出 JSON</span>
+      <button class="btn primary" id="btnNext">保存并下一条 →</button>
+    </div>
+    <div class="footer">数据来源：events_annot_200（冻结样本）· recipient_eval_v3 · recipient_pilot_report · 生成时间 __GEN_TIME__</div>
+    <datalist id="nameList">${NAMES.map(n=>`<option value="${escapeHtml(n)}">`).join("")}</datalist>
+  `;
+  const ta = document.getElementById("noteInput");
+  ta.oninput = ()=>{ const aa=ans(it.rid)||(store.answers[it.rid]={}); aa.note=ta.value; saveStore(); };
+  const ci = document.getElementById("customInput");
+  if(ci){
+    ci.oninput = ()=>{ const aa=ans(it.rid)||(store.answers[it.rid]={}); aa.custom=ci.value; saveStore(); };
+    if(chosen==="other"){ ci.focus(); }
+  }
+  document.querySelectorAll(".opt").forEach(el=>{
+    el.onclick = (ev)=>{
+      if(ev.target.tagName==="INPUT" && ev.target.type==="text") return;
+      const key = el.dataset.key;
+      const aa = ans(it.rid) || (store.answers[it.rid] = {});
+      aa.choice = key;
+      aa.rid = it.rid; aa.sample_id = it.sample_id; aa.category = it.category;
+      aa.v3_names = v3.recipients||[]; aa.llm_names = llm.recipients||[];
+      aa.ts = new Date().toISOString();
+      saveStore(); render();
+    };
+  });
+  document.getElementById("btnPrev").onclick = ()=>{ if(cur>0){cur--; render();} };
+  document.getElementById("btnNext").onclick = ()=>{
+    if(!ans(it.rid)?.choice){ flash("请先选择复核结论"); return; }
+    const vis = visibleItems();
+    const pos = vis.indexOf(it);
+    if(pos>=0 && pos<vis.length-1){ cur = ITEMS.indexOf(vis[pos+1]); render(); }
+    else { flash("已是当前筛选下的最后一条"); }
+  };
+}
+
+function flash(msg){
+  let el = document.getElementById("flashMsg");
+  if(!el){
+    el = document.createElement("div"); el.id="flashMsg";
+    el.style.cssText="position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#211E18;color:#F5EAD1;padding:8px 16px;border-radius:8px;font-size:13px;z-index:99;opacity:.95";
+    document.body.appendChild(el);
+  }
+  el.textContent = msg; el.style.display="block";
+  clearTimeout(el._t); el._t = setTimeout(()=>el.style.display="none", 1800);
+}
+
+function updateProgress(){
+  const done = ITEMS.filter(isDone).length;
+  document.getElementById("progText").textContent = `${done}/${ITEMS.length} 已复核`;
+  document.getElementById("progBar").style.width = (ITEMS.length? done/ITEMS.length*100:0)+"%";
+}
+
+function render(){
+  if(cur<0) cur=0; if(cur>=ITEMS.length) cur=ITEMS.length-1;
+  renderTabs(); renderList(); renderCard(); updateProgress();
+  const jump = document.getElementById("jump");
+  jump.value = String(cur);
+  jump.onchange = ()=>{ cur = Number(jump.value); render(); };
+}
+
+document.getElementById("onlyTodo").onchange = (e)=>{ onlyTodo=e.target.checked; render(); };
+
+document.getElementById("btnExport").onclick = ()=>{
+  const answers = Object.values(store.answers).filter(a=>a && a.choice);
+  const payload = {
+    schema: "hlm-recipient-review/1",
+    exported_at: new Date().toISOString(),
+    total_items: ITEMS.length,
+    answered: answers.length,
+    answers
+  };
+  download(`recipient_review_${stamp()}.json`, JSON.stringify(payload, null, 1));
+};
+
+function download(name, text){
+  const blob = new Blob([text], {type:"application/json;charset=utf-8"});
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob); a.download = name;
+  document.body.appendChild(a); a.click(); document.body.removeChild(a);
+}
+function stamp(){
+  const d=new Date(); const p=n=>String(n).padStart(2,"0");
+  return `${d.getFullYear()}${p(d.getMonth()+1)}${p(d.getDate())}_${p(d.getHours())}${p(d.getMinutes())}`;
+}
+
+document.getElementById("btnImport").onclick = ()=>document.getElementById("fileImport").click();
+document.getElementById("fileImport").onchange = (e)=>{
+  const f = e.target.files[0]; if(!f) return;
+  const r = new FileReader();
+  r.onload = ()=>{
+    try{
+      const d = JSON.parse(r.result);
+      const arr = d.answers || [];
+      arr.forEach(a=>{ if(a && a.rid) store.answers[a.rid]=a; });
+      saveStore(); render(); flash(`已导入 ${arr.length} 条`);
+    }catch(err){ flash("导入失败：JSON 格式错误"); }
+  };
+  r.readAsText(f, "utf-8");
+  e.target.value="";
+};
+
+document.addEventListener("keydown", (e)=>{
+  if(e.target.tagName==="TEXTAREA" || e.target.tagName==="INPUT") return;
+  if(e.key==="ArrowLeft" && cur>0){ cur--; render(); }
+  if(e.key==="ArrowRight"){ cur = Math.min(ITEMS.length-1, cur+1); render(); }
+  if(/^[1-4]$/.test(e.key)){
+    const opts = document.querySelectorAll(".opt");
+    const el = opts[Number(e.key)-1]; if(el) el.click();
+  }
+  if(e.key==="Enter"){ document.getElementById("btnNext")?.click(); }
+});
+
+const m = location.hash.match(/^#i(\d+)$/);
+cur = m ? Math.min(ITEMS.length-1, Number(m[1])) : 0;
+const initJump = document.getElementById("jump");
+if(initJump) initJump.dataset.ready = "1";
+render();
+</script>
+</body>
+</html>

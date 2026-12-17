@@ -1,0 +1,15 @@
+{
+ "n_pairs": 112,
+ "n_judged": 112,
+ "n_missing": 0,
+ "missing_ids": [],
+ "n_duplicates": 0,
+ "n_extra": 0,
+ "bad_files": [],
+ "polarity_counts": {
+  "友好": 53,
+  "敌对": 23,
+  "中性": 11,
+  "复杂": 25
+ }
+}

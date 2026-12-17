@@ -1,0 +1,161 @@
+{
+  "n_chapters": 80,
+  "n_text_units": 1828,
+  "n_text_chars": 586870,
+  "n_comment_units": 4054,
+  "n_corrigenda_excluded": 1,
+  "comment_versions": {
+    "多本共有": 18,
+    "甲戌本": 1493,
+    "蒙府本": 559,
+    "庚辰本": 1920,
+    "庚辰本(无前缀)": 46,
+    "己卯本": 14,
+    "脂批(通称)": 2,
+    "戚序本": 2
+  },
+  "comment_positions": {
+    "回前总批": 133,
+    "侧批": 2055,
+    "眉批": 257,
+    "双行批": 30,
+    "双行夹批": 1397,
+    "夹批": 30,
+    "未标类型": 152
+  },
+  "n_comments_with_anchor": 3800,
+  "n_anchor_located": 2872,
+  "n_comments_with_mentions": 960,
+  "n_incidence_edges": 1326,
+  "characters_in_narrative": {
+    "baoyu": {
+      "units": 693,
+      "chapters": 78
+    },
+    "daiyu": {
+      "units": 380,
+      "chapters": 65
+    },
+    "baochai": {
+      "units": 291,
+      "chapters": 64
+    },
+    "xifeng": {
+      "units": 406,
+      "chapters": 70
+    },
+    "jiamu": {
+      "units": 461,
+      "chapters": 78
+    },
+    "wangfuren": {
+      "units": 395,
+      "chapters": 75
+    },
+    "xiren": {
+      "units": 221,
+      "chapters": 57
+    },
+    "qingwen": {
+      "units": 102,
+      "chapters": 34
+    },
+    "pinger": {
+      "units": 157,
+      "chapters": 47
+    },
+    "xiangyun": {
+      "units": 167,
+      "chapters": 34
+    },
+    "tanchun": {
+      "units": 163,
+      "chapters": 44
+    },
+    "yingchun": {
+      "units": 80,
+      "chapters": 44
+    },
+    "xichun": {
+      "units": 58,
+      "chapters": 35
+    },
+    "liwan": {
+      "units": 154,
+      "chapters": 44
+    },
+    "miaoyu": {
+      "units": 12,
+      "chapters": 6
+    },
+    "yuanyang": {
+      "units": 71,
+      "chapters": 35
+    },
+    "jialian": {
+      "units": 134,
+      "chapters": 44
+    },
+    "jiazheng": {
+      "units": 133,
+      "chapters": 32
+    },
+    "jiazhen": {
+      "units": 136,
+      "chapters": 39
+    },
+    "youshi": {
+      "units": 114,
+      "chapters": 33
+    },
+    "xiangling": {
+      "units": 69,
+      "chapters": 24
+    },
+    "xuepan": {
+      "units": 66,
+      "chapters": 23
+    },
+    "xueyima": {
+      "units": 131,
+      "chapters": 43
+    },
+    "xingfuren": {
+      "units": 86,
+      "chapters": 32
+    },
+    "zhaoyiniang": {
+      "units": 40,
+      "chapters": 19
+    },
+    "jiahuan": {
+      "units": 51,
+      "chapters": 23
+    },
+    "qiaojie": {
+      "units": 3,
+      "chapters": 3
+    },
+    "laolao": {
+      "units": 53,
+      "chapters": 6
+    },
+    "zijuan": {
+      "units": 52,
+      "chapters": 23
+    },
+    "qinkeqing": {
+      "units": 37,
+      "chapters": 9
+    }
+  },
+  "llm_agreement_30chars": {
+    "compared_comments": 4039,
+    "both_empty": 1494,
+    "exact_match": 685,
+    "micro_jaccard": 0.3468,
+    "llm_only_mentions": 2431,
+    "rule_only_mentions": 23
+  },
+  "seed": 20261212
+}

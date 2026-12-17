@@ -1,0 +1,4 @@
+out_2.json {"id": "ev-c05-0016", "valid": "clear", "actor": "眾人", "actor_external": [], "recipients": [], "external": ["警幻仙姑"], "verdict": "fix", "note": "眾仙子怨謗警幻，非寶玉"}
+out_4.json {"id": "ev-c08-0068", "valid": "clear", "actor": "眾人", "actor_external": [], "recipients": ["賈母"], "external": [], "verdict": "fix", "note": "眾人回賈母"}
+out_6.json {"id": "ev-c14-0002", "valid": "clear", "actor": "眾人", "actor_external": [], "recipients": [], "external": ["來升"], "verdict": "fix", "note": "眾人齊聲稱是"}
+out_8.json {"id": "ev-c17-0005", "valid": "clear", "actor": "眾人", "actor_external": [], "recipients": ["眾人"], "external": [], "verdict": "fix", "note": "原文「賈政等…都道」群體發聲"}

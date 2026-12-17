@@ -1,0 +1,416 @@
+[
+ {
+  "event_id": "ev-c06-0015",
+  "event_type": "對話",
+  "human": "reject",
+  "llm": "wrong",
+  "llm_error_type": "受话人错",
+  "llm_note": "周瑞家的对劉姥姥说话，賈母只是被打听的对象",
+  "human_note": "受话人为刘姥姥，非贾母"
+ },
+ {
+  "event_id": "ev-c15-0035",
+  "event_type": "對話",
+  "human": "accept",
+  "llm": "wrong",
+  "llm_error_type": "受话人错",
+  "llm_note": "秦鐘对寶玉说，智能兒是句中第三人",
+  "human_note": "秦钟与智能儿调笑对话，成立"
+ },
+ {
+  "event_id": "ev-c15-0068",
+  "event_type": "贈予/傳話",
+  "human": "reject",
+  "llm": "wrong",
+  "llm_error_type": "非互动事件",
+  "llm_note": "「送了滿情」是鳳姐内心盘算，非实际互动",
+  "human_note": "“送满情”指凤姐给贾珍人情，非贾珍→宝玉赠予"
+ },
+ {
+  "event_id": "ev-c16-0001",
+  "event_type": "贈予/傳話",
+  "human": "accept",
+  "llm": "correct",
+  "llm_error_type": "",
+  "llm_note": "賴大向賈母回禀大小姐封妃消息",
+  "human_note": "赖大向贾母禀报元春封妃喜信，传话成立"
+ },
+ {
+  "event_id": "ev-c17-0050",
+  "event_type": "對話",
+  "human": "accept",
+  "llm": "wrong",
+  "llm_error_type": "事件类型错",
+  "llm_note": "「無知的蠢物」属责骂训斥，非中性交谈",
+  "human_note": "贾政斥宝玉题额之答，对话成立"
+ },
+ {
+  "event_id": "ev-c19-0134",
+  "event_type": "衝突",
+  "human": "reject",
+  "llm": "wrong",
+  "llm_error_type": "说话人+受话人都错",
+  "llm_note": "句中为寶釵对黛玉说话，寶玉未发言",
+  "human_note": "段末“吵闹”指宝玉房中，非宝玉—黛玉冲突"
+ },
+ {
+  "event_id": "ev-c20-0076",
+  "event_type": "對話",
+  "human": "accept",
+  "llm": "correct",
+  "llm_error_type": "",
+  "llm_note": "黛玉负气抢白寶玉，对象语气成立",
+  "human_note": "黛玉诘问宝玉，对话成立"
+ },
+ {
+  "event_id": "ev-c23-0051",
+  "event_type": "對話",
+  "human": "accept",
+  "llm": "correct",
+  "llm_error_type": "",
+  "llm_note": "黛玉向寶玉索書，交谈成立",
+  "human_note": "黛玉笑宝玉藏《西厢》，对话成立"
+ },
+ {
+  "event_id": "ev-c25-0103",
+  "event_type": "幫助/合作",
+  "human": "reject",
+  "llm": "wrong",
+  "llm_error_type": "说话人+受话人都错",
+  "llm_note": "解勸者是賈政，对象为賈母；趙姨娘被喝退",
+  "human_note": "本段为贾政劝贾赦，赵姨娘不在场"
+ },
+ {
+  "event_id": "ev-c28-0164",
+  "event_type": "幫助/合作",
+  "human": "accept",
+  "llm": "correct",
+  "llm_error_type": "",
+  "llm_note": "寶玉劝慰襲人，受劝者正确",
+  "human_note": "宝玉夜换汗巾后委婉解劝袭人，“劝了”成立"
+ },
+ {
+  "event_id": "ev-c29-0053",
+  "event_type": "對話",
+  "human": "accept",
+  "llm": "correct",
+  "llm_error_type": "",
+  "llm_note": "賈母劝張道士省事，对话成立",
+  "human_note": "贾母与张道士论通灵玉，对话成立"
+ },
+ {
+  "event_id": "ev-c31-0018",
+  "event_type": "衝突",
+  "human": "accept",
+  "llm": "correct",
+  "llm_error_type": "",
+  "llm_note": "晴雯冷笑顶撞襲人，争吵成立",
+  "human_note": "晴雯冷笑讥袭人，冲突成立"
+ },
+ {
+  "event_id": "ev-c32-0058",
+  "event_type": "對話",
+  "human": "accept",
+  "llm": "correct",
+  "llm_error_type": "",
+  "llm_note": "寶玉答湘雲问，对象正确",
+  "human_note": "宝玉与湘云就扇套、仕途经济对话，成立"
+ },
+ {
+  "event_id": "ev-c32-0073",
+  "event_type": "幫助/合作",
+  "human": "accept",
+  "llm": "correct",
+  "llm_error_type": "",
+  "llm_note": "寶玉替黛玉拭淚，属照应",
+  "human_note": "宝玉替黛玉拭泪，属关切/帮助（边界）"
+ },
+ {
+  "event_id": "ev-c34-0030",
+  "event_type": "對話",
+  "human": "reject",
+  "llm": "wrong",
+  "llm_error_type": "说话人错",
+  "llm_note": "悄悄告诉众人者是襲人；晴雯为受话群体首位",
+  "human_note": "说话者为袭人，非秋纹"
+ },
+ {
+  "event_id": "ev-c35-0006",
+  "event_type": "幫助/合作",
+  "human": "reject",
+  "llm": "wrong",
+  "llm_error_type": "说话人+受话人都错",
+  "llm_note": "紫鵑搀扶黛玉，黛玉是受助者",
+  "human_note": "“扶着”指贾母搭凤姐手，非黛玉扶紫鹃"
+ },
+ {
+  "event_id": "ev-c35-0097",
+  "event_type": "對話",
+  "human": "accept",
+  "llm": "correct",
+  "llm_error_type": "",
+  "llm_note": "玉釧兒答寶玉之问，对象正确",
+  "human_note": "玉钏儿应答宝玉，对话成立"
+ },
+ {
+  "event_id": "ev-c35-0178",
+  "event_type": "衝突",
+  "human": "reject",
+  "llm": "wrong",
+  "llm_error_type": "受话人错",
+  "llm_note": "打趣对象是襲人；王夫人未在场，语气属打趣",
+  "human_note": "宝钗打趣对象为袭人，非王夫人"
+ },
+ {
+  "event_id": "ev-c39-0074",
+  "event_type": "對話",
+  "human": "accept",
+  "llm": "correct",
+  "llm_error_type": "",
+  "llm_note": "劉姥姥答賈母问，对象正确",
+  "human_note": "刘姥姥向贾母请安，对话成立"
+ },
+ {
+  "event_id": "ev-c40-0092",
+  "event_type": "幫助/合作",
+  "human": "reject",
+  "llm": "wrong",
+  "llm_error_type": "非互动事件",
+  "llm_note": "替他換衣裳者是无名仆人，非鴛鴦对鳳姐",
+  "human_note": "无鸳鸯帮助凤姐事件，关键词“替他”误触发"
+ },
+ {
+  "event_id": "ev-c42-0042",
+  "event_type": "衝突",
+  "human": "accept",
+  "llm": "correct",
+  "llm_error_type": "",
+  "llm_note": "寶釵冷笑着责问黛玉，衝突成立",
+  "human_note": "宝钗冷笑“审”黛玉，冲突成立"
+ },
+ {
+  "event_id": "ev-c46-0018",
+  "event_type": "衝突",
+  "human": "accept",
+  "llm": "correct",
+  "llm_error_type": "",
+  "llm_note": "同段鴛鴦怒斥平兒，衝突成立",
+  "human_note": "鸳鸯嗔怪平儿“串通算计”，冲突成立"
+ },
+ {
+  "event_id": "ev-c46-0034",
+  "event_type": "衝突",
+  "human": "reject",
+  "llm": "correct",
+  "llm_error_type": "",
+  "llm_note": "对平兒襲人冷笑发狠，衝突成立",
+  "human_note": "无鸳鸯—袭人冲突，系平儿、鸳鸯商议对策"
+ },
+ {
+  "event_id": "ev-c47-0005",
+  "event_type": "對話",
+  "human": "reject",
+  "llm": "wrong",
+  "llm_error_type": "受话人错",
+  "llm_note": "賈母明称「姨太太」，对象是薛姨媽",
+  "human_note": "贾母此语对象为薛姨妈，非王夫人"
+ },
+ {
+  "event_id": "ev-c48-0028",
+  "event_type": "衝突",
+  "human": "reject",
+  "llm": "wrong",
+  "llm_error_type": "受话人错",
+  "llm_note": "平兒向寶釵诉苦并骂賈雨村；鶯兒不在场",
+  "human_note": "平儿骂语指向贾雨村，受话对象为宝钗，非莺儿"
+ },
+ {
+  "event_id": "ev-c48-0080",
+  "event_type": "對話",
+  "human": "accept",
+  "llm": "correct",
+  "llm_error_type": "",
+  "llm_note": "寶釵向寶玉说香菱痴态，成立",
+  "human_note": "宝钗笑评香菱学诗，对话成立"
+ },
+ {
+  "event_id": "ev-c52-0069",
+  "event_type": "對話",
+  "human": "accept",
+  "llm": "correct",
+  "llm_error_type": "",
+  "llm_note": "寶玉答黛玉问，对象正确",
+  "human_note": "宝玉问黛玉咳嗽，对话成立"
+ },
+ {
+  "event_id": "ev-c57-0046",
+  "event_type": "衝突",
+  "human": "reject",
+  "llm": "wrong",
+  "llm_error_type": "受话人错",
+  "llm_note": "罵的是紫鵑「你這小蹄子」，寶玉未挨骂",
+  "human_note": "贾母所骂为紫鹃，非宝玉"
+ },
+ {
+  "event_id": "ev-c57-0107",
+  "event_type": "幫助/合作",
+  "human": "reject",
+  "llm": "wrong",
+  "llm_error_type": "受话人错",
+  "llm_note": "暗中接济的是岫煙，且瞒着邢夫人",
+  "human_note": "受接济者为邢岫烟，非邢夫人"
+ },
+ {
+  "event_id": "ev-c59-0007",
+  "event_type": "對話",
+  "human": "reject",
+  "llm": "wrong",
+  "llm_error_type": "受话人错",
+  "llm_note": "鶯兒对蕊官说，林姑娘是句中第三人",
+  "human_note": "对话双方为莺儿、蕊官，非黛玉"
+ },
+ {
+  "event_id": "ev-c62-0034",
+  "event_type": "對話",
+  "human": "accept",
+  "llm": "correct",
+  "llm_error_type": "",
+  "llm_note": "平兒答探春，对象正确",
+  "human_note": "平儿与探春论生日拜寿（段内后部），成立"
+ },
+ {
+  "event_id": "ev-c62-0101",
+  "event_type": "對話",
+  "human": "accept",
+  "llm": "correct",
+  "llm_error_type": "",
+  "llm_note": "探春对平兒应允定夺，成立",
+  "human_note": "探春与平儿议撵丫头，对话成立"
+ },
+ {
+  "event_id": "ev-c62-0116",
+  "event_type": "對話",
+  "human": "reject",
+  "llm": "wrong",
+  "llm_error_type": "受话人错",
+  "llm_note": "寶玉问襲人芳官下落，芳官未在场",
+  "human_note": "宝玉问袭人“芳官在哪里”，非与芳官对话"
+ },
+ {
+  "event_id": "ev-c64-0052",
+  "event_type": "幫助/合作",
+  "human": "reject",
+  "llm": "wrong",
+  "llm_error_type": "非互动事件",
+  "llm_note": "「替賈珍料理」是賈璉勾搭二姐的借口",
+  "human_note": "叙述背景，无贾珍“料理”二姐事件"
+ },
+ {
+  "event_id": "ev-c64-0054",
+  "event_type": "贈予/傳話",
+  "human": "reject",
+  "llm": "correct",
+  "llm_error_type": "",
+  "llm_note": "賈珍向賈蓉吩咐取銀給俞祿",
+  "human_note": "回话者为俞禄，非贾蓉"
+ },
+ {
+  "event_id": "ev-c66-0009",
+  "event_type": "對話",
+  "human": "reject",
+  "llm": "correct",
+  "llm_error_type": "",
+  "llm_note": "尤二姐笑问三姐，对象正确",
+  "human_note": "说话者为尤三姐问兴儿，非二姐→三姐"
+ },
+ {
+  "event_id": "ev-c66-0067",
+  "event_type": "贈予/傳話",
+  "human": "reject",
+  "llm": "wrong",
+  "llm_error_type": "说话人错",
+  "llm_note": "送劍还定礼者是尤三姐，非賈璉",
+  "human_note": "无贾琏送柳湘莲事件，系湘莲与宝玉叙谈"
+ },
+ {
+  "event_id": "ev-c69-0041",
+  "event_type": "贈予/傳話",
+  "human": "accept",
+  "llm": "correct",
+  "llm_error_type": "",
+  "llm_note": "鳳姐着人送湯水與二姐，成立",
+  "human_note": "凤姐着人送汤水与二姐，赠予/传话成立"
+ },
+ {
+  "event_id": "ev-c70-0026",
+  "event_type": "幫助/合作",
+  "human": "reject",
+  "llm": "correct",
+  "llm_error_type": "",
+  "llm_note": "襲人劝寶玉收心理書，成立",
+  "human_note": "无袭人劝宝玉事件，关键词“劝他”误触发"
+ },
+ {
+  "event_id": "ev-c70-0034",
+  "event_type": "贈予/傳話",
+  "human": "accept",
+  "llm": "correct",
+  "llm_error_type": "",
+  "llm_note": "紫鵑送字帖與寶玉，成立",
+  "human_note": "紫鹃送临帖与宝玉，赠予成立"
+ },
+ {
+  "event_id": "ev-c72-0015",
+  "event_type": "對話",
+  "human": "accept",
+  "llm": "wrong",
+  "llm_error_type": "受话人错",
+  "llm_note": "平兒答鴛鴦之问；賈璉方进门未交谈",
+  "human_note": "平儿向贾琏回佛手旧账，对话成立"
+ },
+ {
+  "event_id": "ev-c74-0039",
+  "event_type": "衝突",
+  "human": "accept",
+  "llm": "correct",
+  "llm_error_type": "",
+  "llm_note": "王夫人冷笑斥晴雯，对象正确",
+  "human_note": "王夫人冷笑斥晴雯，冲突成立"
+ },
+ {
+  "event_id": "ev-c76-0015",
+  "event_type": "對話",
+  "human": "reject",
+  "llm": "wrong",
+  "llm_error_type": "受话人错",
+  "llm_note": "賈赦不在场，賈母对王夫人尤氏感叹",
+  "human_note": "贾母语对象为赏桂众人，非贾赦"
+ },
+ {
+  "event_id": "ev-c77-0009",
+  "event_type": "贈予/傳話",
+  "human": "reject",
+  "llm": "wrong",
+  "llm_error_type": "受话人错",
+  "llm_note": "藥由小廝送與醫生，王夫人是交付者",
+  "human_note": "周瑞家的不在场，系王夫人寻人参、彩云回话"
+ },
+ {
+  "event_id": "ev-c78-0001",
+  "event_type": "贈予/傳話",
+  "human": "accept",
+  "llm": "correct",
+  "llm_error_type": "",
+  "llm_note": "王夫人向賈母回禀攆晴雯等事",
+  "human_note": "王夫人回贾母晴雯、芳官等事，传话成立"
+ },
+ {
+  "event_id": "ev-c80-0021",
+  "event_type": "衝突",
+  "human": "accept",
+  "llm": "correct",
+  "llm_error_type": "",
+  "llm_note": "金桂讥讽薛蟠寶蟾，薛蟠为主要对象",
+  "human_note": "金桂冷笑斥薛蟠、宝蟾，冲突成立"
+ }
+]

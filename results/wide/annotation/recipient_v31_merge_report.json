@@ -1,0 +1,18 @@
+{
+ "n_rule_events": 6694,
+ "n_judged": 6694,
+ "n_missing": 0,
+ "missing_ids": [],
+ "n_duplicates": 0,
+ "n_extra": 0,
+ "bad_files": [],
+ "verdict_counts": {
+  "fix": 3096,
+  "keep": 3572,
+  "unclear": 26
+ },
+ "has_external": 600,
+ "multi_recipient_events": 128,
+ "group_recipient_events": 623,
+ "fix_empty": 23
+}

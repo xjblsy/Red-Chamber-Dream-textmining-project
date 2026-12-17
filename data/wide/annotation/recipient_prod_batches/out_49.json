@@ -1,0 +1,11 @@
+[
+{"id":"ev-c57-0108","recipients":["薛姨媽"],"verdict":"fix","note":"呼語媽即薛姨媽，母女相見問話"},
+{"id":"ev-c57-0111","recipients":["林黛玉","薛寶釵"],"verdict":"fix","note":"你們女孩家、你姐妹兩個兼指黛玉寶釵"},
+{"id":"ev-c57-0114","recipients":["薛姨媽"],"verdict":"fix","note":"黛玉向薛姨媽說寶釵撒嬌，他指寶釵"},
+{"id":"ev-c57-0119","recipients":["林黛玉"],"verdict":"fix","note":"此語實為薛姨媽摩娑黛玉所言"},
+{"id":"ev-c57-0121","recipients":["林黛玉"],"verdict":"keep","note":"答黛玉認娘之語，稱你不厭我"},
+{"id":"ev-c57-0124","recipients":["林黛玉"],"verdict":"keep","note":"承黛玉怎麼認不得而問，我且問你"},
+{"id":"ev-c57-0126","recipients":["林黛玉"],"verdict":"keep","note":"承黛玉屬相之答而駁，你細想去"},
+{"id":"ev-c57-0128","recipients":["林黛玉"],"verdict":"keep","note":"摟黛玉安慰，你姐姐指寶釵"},
+{"id":"ev-c57-0130","recipients":["薛寶釵"],"verdict":"keep","note":"承寶釵求親頑話而抓打笑罵"}
+]

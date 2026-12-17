@@ -1,0 +1,73 @@
+{
+  "chapter_density_mean": 0.0329,
+  "chapter_density_max": 0.0828,
+  "chapter_edges_mean": 14.32,
+  "granularity_spearman_mean": 0.7478,
+  "granularity_spearman_min": 0.541,
+  "adjacent_window_spearman_mean": 0.3501,
+  "dialog_vs_non_dialog_rank_spearman": 0.8523,
+  "n_blind_spot_chars": 19,
+  "blind_spot_top": [
+    {
+      "character": "尤氏",
+      "book_rank": 12,
+      "n_chapters_top5": 13,
+      "example_chapters": "7|10|11|43|44|53|54|58"
+    },
+    {
+      "character": "李紈",
+      "book_rank": 11,
+      "n_chapters_top5": 12,
+      "example_chapters": "27|37|42|43|45|49|50|55"
+    },
+    {
+      "character": "賈璉",
+      "book_rank": 16,
+      "n_chapters_top5": 12,
+      "example_chapters": "12|16|17|21|23|24|44|64"
+    },
+    {
+      "character": "賈政",
+      "book_rank": 17,
+      "n_chapters_top5": 12,
+      "example_chapters": "2|4|9|14|15|17|22|23"
+    },
+    {
+      "character": "賈珍",
+      "book_rank": 20,
+      "n_chapters_top5": 10,
+      "example_chapters": "10|13|14|17|19|29|53|64"
+    }
+  ],
+  "type_network_stats": [
+    {
+      "event_type": "對話",
+      "n_edges": 228,
+      "total_weight": 5398,
+      "n_chars_with_degree": 30,
+      "top5": "賈寶玉|王熙鳳|林黛玉|賈母|薛寶釵"
+    },
+    {
+      "event_type": "衝突",
+      "n_edges": 69,
+      "total_weight": 157,
+      "n_chars_with_degree": 29,
+      "top5": "賈寶玉|王熙鳳|林黛玉|襲人|平兒"
+    },
+    {
+      "event_type": "幫助/合作",
+      "n_edges": 37,
+      "total_weight": 52,
+      "n_chars_with_degree": 23,
+      "top5": "賈寶玉|王熙鳳|王夫人|賈母|襲人"
+    },
+    {
+      "event_type": "贈予/傳話",
+      "n_edges": 73,
+      "total_weight": 142,
+      "n_chars_with_degree": 29,
+      "top5": "賈寶玉|賈母|王熙鳳|王夫人|林黛玉"
+    }
+  ],
+  "seed": 20261212
+}

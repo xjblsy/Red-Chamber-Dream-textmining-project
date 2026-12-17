@@ -1,0 +1,3568 @@
+{
+ "summary": {
+  "n": 200,
+  "verdict_counts": {
+   "keep": 97,
+   "fix": 98,
+   "unclear": 5
+  },
+  "status_counts": {
+   "correct": 145,
+   "abstain": 2,
+   "ambiguous": 17,
+   "wrong": 36
+  },
+  "evaluable_n": 178,
+  "rules_only": {
+   "strict": 0.6292,
+   "selective": 0.7568
+  },
+  "rules_plus_llm": {
+   "strict": 0.8146,
+   "selective": 0.8239
+  },
+  "v2_same": 0.6461,
+  "changed_n": 100,
+  "changed_correct": 60,
+  "changed_wrong": 28,
+  "status_counts_rules": {
+   "correct": 112,
+   "abstain": 30,
+   "wrong": 36
+  },
+  "by_type": {
+   "對話": {
+    "n": 97,
+    "rules_strict": 0.7938,
+    "llm_strict": 0.7938,
+    "llm_selective": 0.8021
+   },
+   "幫助/合作": {
+    "n": 16,
+    "rules_strict": 0.75,
+    "llm_strict": 0.75,
+    "llm_selective": 0.75
+   },
+   "衝突": {
+    "n": 36,
+    "rules_strict": 0.8333,
+    "llm_strict": 0.8333,
+    "llm_selective": 0.8571
+   },
+   "贈予/傳話": {
+    "n": 29,
+    "rules_strict": 0.8966,
+    "llm_strict": 0.8966,
+    "llm_selective": 0.8966
+   }
+  }
+ },
+ "rows": [
+  {
+   "sample_id": "S001",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "xifeng"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "王夫人接熙鳳回話，答緞子有無",
+   "final": [
+    "xifeng"
+   ],
+   "truth": [
+    "xifeng"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S002",
+   "event_type": "贈予/傳話",
+   "v2_correct": false,
+   "v3": [],
+   "llm_verdict": "fix",
+   "llm_note": "呼語「老祖宗」，向賈母回話",
+   "final": [
+    "jiamu"
+   ],
+   "truth": [
+    "jiamu"
+   ],
+   "truth_kind": "fix",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S003",
+   "event_type": "對話",
+   "v2_correct": false,
+   "v3": [
+    "wangfuren"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "「你」指方欲退出之周瑞家的",
+   "final": [
+    "zhouruijia"
+   ],
+   "truth": [
+    "zhouruijia"
+   ],
+   "truth_kind": "fix",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S004",
+   "event_type": "對話",
+   "v2_correct": false,
+   "v3": [
+    "daiyu"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "呼語「林姑娘」，送花與黛玉",
+   "final": [
+    "daiyu"
+   ],
+   "truth": [
+    "daiyu"
+   ],
+   "truth_kind": "fix",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S005",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "baoyu"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "黛玉問送花之事，周瑞家的作答",
+   "final": [
+    "zhouruijia"
+   ],
+   "truth": [
+    "zhouruijia"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S006",
+   "event_type": "衝突",
+   "v2_correct": true,
+   "v3": [],
+   "llm_verdict": "fix",
+   "llm_note": "寶玉問「爬灰」，鳳姐斷喝回答",
+   "final": [
+    "baoyu"
+   ],
+   "truth": [
+    "baoyu"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S007",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "baoyu",
+    "yinger"
+   ],
+   "llm_verdict": "unclear",
+   "llm_note": "「口內念道」誦玉石銘文，無受話人證據",
+   "final": [],
+   "truth": [
+    "yinger"
+   ],
+   "truth_kind": "orig",
+   "status": "abstain"
+  },
+  {
+   "sample_id": "S008",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "xueyima"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "黛玉答薛姨媽，呼「姨媽」",
+   "final": [
+    "xueyima"
+   ],
+   "truth": [
+    "xueyima"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S009",
+   "event_type": "衝突",
+   "v2_correct": false,
+   "v3": [],
+   "llm_verdict": "fix",
+   "llm_note": "寶玉與金榮爭執，金榮賠禮方止",
+   "final": [
+    "ext:金榮"
+   ],
+   "truth": [],
+   "truth_kind": "ambiguous",
+   "status": "ambiguous"
+  },
+  {
+   "sample_id": "S010",
+   "event_type": "贈予/傳話",
+   "v2_correct": true,
+   "v3": [],
+   "llm_verdict": "fix",
+   "llm_note": "藥方脈案與醫囑回稟賈珍、尤氏",
+   "final": [
+    "jiazhen",
+    "youshi"
+   ],
+   "truth": [
+    "jiazhen"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S011",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "jiarui"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "向賈瑞假意含笑而言",
+   "final": [
+    "jiarui"
+   ],
+   "truth": [
+    "jiarui"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S012",
+   "event_type": "贈予/傳話",
+   "v2_correct": false,
+   "v3": [
+    "__GROUP__"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "婆子答鳳姐戲目之問（說話人疑誤）",
+   "final": [
+    "xifeng"
+   ],
+   "truth": [],
+   "truth_kind": "ambiguous",
+   "status": "ambiguous"
+  },
+  {
+   "sample_id": "S013",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "jiarui"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "賈薔舉燈喝問屋內之人，對象賈瑞",
+   "final": [
+    "jiarui"
+   ],
+   "truth": [
+    "jiarui"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S014",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "jiazhen"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "「你若要」直接對賈珍說",
+   "final": [
+    "jiazhen"
+   ],
+   "truth": [
+    "jiazhen"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S015",
+   "event_type": "幫助/合作",
+   "v2_correct": false,
+   "v3": [],
+   "llm_verdict": "unclear",
+   "llm_note": "尤氏患病不能理事，無動作對象",
+   "final": [],
+   "truth": [],
+   "truth_kind": "ambiguous",
+   "status": "ambiguous"
+  },
+  {
+   "sample_id": "S016",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "wangfuren"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "便向王夫人道，呼「太太」",
+   "final": [
+    "wangfuren"
+   ],
+   "truth": [
+    "wangfuren"
+   ],
+   "truth_kind": "assumed_orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S017",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "baoyu"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "鳳姐見寶玉秦鍾同來，喚二人上來",
+   "final": [
+    "baoyu",
+    "qinzhong"
+   ],
+   "truth": [
+    "baoyu"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S018",
+   "event_type": "贈予/傳話",
+   "v2_correct": false,
+   "v3": [
+    "xifeng"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "平兒應答鳳姐「是誰」之問",
+   "final": [
+    "xifeng"
+   ],
+   "truth": [
+    "xifeng"
+   ],
+   "truth_kind": "fix",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S019",
+   "event_type": "贈予/傳話",
+   "v2_correct": true,
+   "v3": [
+    "xifeng"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "平兒應答鳳姐「是誰」之問",
+   "final": [
+    "xifeng"
+   ],
+   "truth": [
+    "xifeng"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S020",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "xifeng"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "賈薔應鳳姐之言，稱「嬸嬸」",
+   "final": [
+    "xifeng"
+   ],
+   "truth": [
+    "xifeng"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S021",
+   "event_type": "幫助/合作",
+   "v2_correct": true,
+   "v3": [],
+   "llm_verdict": "fix",
+   "llm_note": "李貴等勸解痛哭之寶玉",
+   "final": [
+    "baoyu"
+   ],
+   "truth": [
+    "baoyu"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S022",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "jiazheng"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "呼語「老世翁」指賈政（說話人疑誤）",
+   "final": [
+    "jiazheng"
+   ],
+   "truth": [
+    "jiazheng"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S023",
+   "event_type": "贈予/傳話",
+   "v2_correct": true,
+   "v3": [
+    "jiazheng"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "寶玉回賈政，稱「老爺」",
+   "final": [
+    "jiazheng"
+   ],
+   "truth": [
+    "jiazheng"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S024",
+   "event_type": "衝突",
+   "v2_correct": false,
+   "v3": [
+    "jiazheng"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "賈政見寶玉在旁，因喝問之",
+   "final": [
+    "baoyu"
+   ],
+   "truth": [
+    "baoyu"
+   ],
+   "truth_kind": "fix",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S025",
+   "event_type": "衝突",
+   "v2_correct": true,
+   "v3": [
+    "__GROUP__"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "賈政喝令寶玉快進去，寶玉方退",
+   "final": [
+    "baoyu"
+   ],
+   "truth": [
+    "baoyu"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S026",
+   "event_type": "贈予/傳話",
+   "v2_correct": false,
+   "v3": [
+    "wangfuren"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "林之孝家的回道，答王夫人接妙玉之議",
+   "final": [
+    "wangfuren"
+   ],
+   "truth": [
+    "wangfuren"
+   ],
+   "truth_kind": "fix",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S027",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "xiren"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "接襲人勸誡之語而連聲應改",
+   "final": [
+    "xiren"
+   ],
+   "truth": [
+    "xiren"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S028",
+   "event_type": "衝突",
+   "v2_correct": true,
+   "v3": [
+    "baoyu"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "回應寶玉「八人轎」之語",
+   "final": [
+    "baoyu"
+   ],
+   "truth": [
+    "baoyu"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S029",
+   "event_type": "對話",
+   "v2_correct": false,
+   "v3": [],
+   "llm_verdict": "fix",
+   "llm_note": "入室笑問誰說故典，在場惟寶黛二人",
+   "final": [
+    "baoyu",
+    "daiyu"
+   ],
+   "truth": [
+    "daiyu"
+   ],
+   "truth_kind": "fix",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S030",
+   "event_type": "對話",
+   "v2_correct": false,
+   "v3": [
+    "limama"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "呼語「媽媽」指李嬤嬤",
+   "final": [
+    "limama"
+   ],
+   "truth": [
+    "limama"
+   ],
+   "truth_kind": "fix",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S031",
+   "event_type": "幫助/合作",
+   "v2_correct": true,
+   "v3": [],
+   "llm_verdict": "fix",
+   "llm_note": "寶玉替襲人去了簪環看她躺下",
+   "final": [
+    "xiren"
+   ],
+   "truth": [
+    "xiren"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S032",
+   "event_type": "幫助/合作",
+   "v2_correct": true,
+   "v3": [],
+   "llm_verdict": "fix",
+   "llm_note": "寶玉對麝月言並為其梳篦",
+   "final": [
+    "sheyue"
+   ],
+   "truth": [
+    "sheyue"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S033",
+   "event_type": "衝突",
+   "v2_correct": false,
+   "v3": [
+    "jiahuan"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "啐罵賈環，接其訴說",
+   "final": [
+    "jiahuan"
+   ],
+   "truth": [
+    "jiahuan"
+   ],
+   "truth_kind": "fix",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S034",
+   "event_type": "衝突",
+   "v2_correct": true,
+   "v3": [
+    "jiahuan"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "趙姨娘啐罵賈環，回合承接",
+   "final": [
+    "jiahuan"
+   ],
+   "truth": [
+    "jiahuan"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S035",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "xiangyun"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "答湘雲「怎麼少了一顆」之問",
+   "final": [
+    "xiangyun"
+   ],
+   "truth": [
+    "xiangyun"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S036",
+   "event_type": "衝突",
+   "v2_correct": true,
+   "v3": [
+    "baoyu"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "對裝睡寶玉冷笑，「你」指寶玉",
+   "final": [
+    "baoyu"
+   ],
+   "truth": [
+    "baoyu"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S037",
+   "event_type": "幫助/合作",
+   "v2_correct": false,
+   "v3": [],
+   "llm_verdict": "fix",
+   "llm_note": "襲人柔情以警寶玉，對象為寶玉",
+   "final": [
+    "baoyu"
+   ],
+   "truth": [],
+   "truth_kind": "ambiguous",
+   "status": "ambiguous"
+  },
+  {
+   "sample_id": "S038",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "xiren"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "拉襲人之手問「你到底怎麼了」",
+   "final": [
+    "xiren"
+   ],
+   "truth": [
+    "xiren"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S039",
+   "event_type": "對話",
+   "v2_correct": false,
+   "v3": [],
+   "llm_verdict": "unclear",
+   "llm_note": "心內沉思未出口，無對話受話人",
+   "final": [],
+   "truth": [],
+   "truth_kind": "ambiguous",
+   "status": "ambiguous"
+  },
+  {
+   "sample_id": "S040",
+   "event_type": "衝突",
+   "v2_correct": false,
+   "v3": [
+    "caiyun"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "金釧拉住寶玉悄語，「你」指寶玉",
+   "final": [
+    "baoyu"
+   ],
+   "truth": [],
+   "truth_kind": "ambiguous",
+   "status": "ambiguous"
+  },
+  {
+   "sample_id": "S041",
+   "event_type": "對話",
+   "v2_correct": false,
+   "v3": [
+    "mingyan"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "答丫頭（小紅）勸歸之語",
+   "final": [
+    "xiaohong"
+   ],
+   "truth": [
+    "xiaohong"
+   ],
+   "truth_kind": "fix",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S042",
+   "event_type": "衝突",
+   "v2_correct": false,
+   "v3": [
+    "__GROUP__"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "引語實為王夫人叫過趙姨娘來罵",
+   "final": [
+    "zhaoyiniang"
+   ],
+   "truth": [
+    "zhaoyiniang"
+   ],
+   "truth_kind": "fix",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S043",
+   "event_type": "贈予/傳話",
+   "v2_correct": false,
+   "v3": [
+    "baoyu"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "王夫人命人送寶玉回房",
+   "final": [
+    "baoyu"
+   ],
+   "truth": [],
+   "truth_kind": "ambiguous",
+   "status": "ambiguous"
+  },
+  {
+   "sample_id": "S044",
+   "event_type": "對話",
+   "v2_correct": false,
+   "v3": [
+    "__GROUP__",
+    "daiyu"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "「你們」指在場李紈鳳姐釵黛等人",
+   "final": [
+    "__GROUP__"
+   ],
+   "truth": [
+    "daiyu"
+   ],
+   "truth_kind": "fix",
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S045",
+   "event_type": "對話",
+   "v2_correct": false,
+   "v3": [
+    "xichun"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "答惜春「笑什麼」之問",
+   "final": [
+    "xichun"
+   ],
+   "truth": [
+    "xichun"
+   ],
+   "truth_kind": "fix",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S046",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "baoyu"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "答寶玉「你只管坐著」之語",
+   "final": [
+    "baoyu"
+   ],
+   "truth": [
+    "baoyu"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S047",
+   "event_type": "對話",
+   "v2_correct": false,
+   "v3": [
+    "xiaohong"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "對墜兒私問，小紅僅為話題",
+   "final": [
+    "ext:墜兒"
+   ],
+   "truth": [],
+   "truth_kind": "external",
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S048",
+   "event_type": "衝突",
+   "v2_correct": false,
+   "v3": [],
+   "llm_verdict": "fix",
+   "llm_note": "聞賈政傳喚驚惶，衝突對象為賈政",
+   "final": [
+    "jiazheng"
+   ],
+   "truth": [],
+   "truth_kind": "ambiguous",
+   "status": "ambiguous"
+  },
+  {
+   "sample_id": "S049",
+   "event_type": "對話",
+   "v2_correct": false,
+   "v3": [
+    "baoyu"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "見馮紫英面有青傷而笑問",
+   "final": [
+    "fengziying"
+   ],
+   "truth": [
+    "fengziying"
+   ],
+   "truth_kind": "fix",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S050",
+   "event_type": "幫助/合作",
+   "v2_correct": false,
+   "v3": [],
+   "llm_verdict": "fix",
+   "llm_note": "黛玉替寶玉憂慮，對象為寶玉",
+   "final": [
+    "baoyu"
+   ],
+   "truth": [],
+   "truth_kind": "ambiguous",
+   "status": "ambiguous"
+  },
+  {
+   "sample_id": "S051",
+   "event_type": "贈予/傳話",
+   "v2_correct": false,
+   "v3": [],
+   "llm_verdict": "fix",
+   "llm_note": "寶玉襲人等送出薛寶釵，送別對象是寶釵",
+   "final": [
+    "baochai"
+   ],
+   "truth": [
+    "baochai"
+   ],
+   "truth_kind": "fix",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S052",
+   "event_type": "衝突",
+   "v2_correct": true,
+   "v3": [
+    "xiaohong"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "晴雯譏諷紅玉攀高枝，承紅玉辯白之後",
+   "final": [
+    "xiaohong"
+   ],
+   "truth": [
+    "xiaohong"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S053",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "xifeng"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "紅玉向鳳姐回話，稱奶奶即鳳姐",
+   "final": [
+    "xifeng"
+   ],
+   "truth": [
+    "xifeng"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S054",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "baoyu"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "石榴樹下探春問寶玉老爺可曾叫他",
+   "final": [
+    "baoyu"
+   ],
+   "truth": [
+    "baoyu"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S055",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "daiyu"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "回應黛玉'為何不叫丫頭開門'之問",
+   "final": [
+    "daiyu"
+   ],
+   "truth": [
+    "daiyu"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S056",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [],
+   "llm_verdict": "fix",
+   "llm_note": "進門見黛玉裁剪而問，黛玉不理",
+   "final": [
+    "daiyu"
+   ],
+   "truth": [
+    "daiyu"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S057",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "xiren"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "答襲人'墜兒往那裡去了'之問",
+   "final": [
+    "xiren"
+   ],
+   "truth": [
+    "xiren"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S058",
+   "event_type": "贈予/傳話",
+   "v2_correct": true,
+   "v3": [
+    "xueyima"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "打發人請薛姨媽，又順路傳話王夫人",
+   "final": [
+    "wangfuren",
+    "xueyima"
+   ],
+   "truth": [
+    "xueyima"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S059",
+   "event_type": "衝突",
+   "v2_correct": true,
+   "v3": [
+    "tanchun"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "接探春贊寶釵之語而冷笑反駁",
+   "final": [
+    "tanchun"
+   ],
+   "truth": [
+    "baochai"
+   ],
+   "truth_kind": "orig",
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S060",
+   "event_type": "衝突",
+   "v2_correct": false,
+   "v3": [
+    "zhangdaoshi"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "鳳姐勸賈母再去逛逛，回應賈母後悔語",
+   "final": [
+    "jiamu"
+   ],
+   "truth": [],
+   "truth_kind": "ambiguous",
+   "status": "ambiguous"
+  },
+  {
+   "sample_id": "S061",
+   "event_type": "幫助/合作",
+   "v2_correct": false,
+   "v3": [],
+   "llm_verdict": "fix",
+   "llm_note": "黛玉哭勸寶玉，'你'指寶玉",
+   "final": [
+    "baoyu"
+   ],
+   "truth": [
+    "baoyu",
+    "daiyu"
+   ],
+   "truth_kind": "fix",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S062",
+   "event_type": "衝突",
+   "v2_correct": true,
+   "v3": [
+    "zijuan"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "回應紫鵑勸語，啐紫鵑反駁",
+   "final": [
+    "zijuan"
+   ],
+   "truth": [
+    "zijuan"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S063",
+   "event_type": "衝突",
+   "v2_correct": false,
+   "v3": [],
+   "llm_verdict": "fix",
+   "llm_note": "拉黛玉手笑說同往老太太跟前",
+   "final": [
+    "daiyu"
+   ],
+   "truth": [
+    "baoyu"
+   ],
+   "truth_kind": "fix",
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S064",
+   "event_type": "衝突",
+   "v2_correct": false,
+   "v3": [
+    "baoyu"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "王夫人打金釧兒嘴巴並指著罵",
+   "final": [
+    "jinchuan"
+   ],
+   "truth": [
+    "jinchuan"
+   ],
+   "truth_kind": "fix",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S065",
+   "event_type": "衝突",
+   "v2_correct": true,
+   "v3": [
+    "baoyu"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "晴雯稱'二爺'，回應寶玉責罵",
+   "final": [
+    "baoyu"
+   ],
+   "truth": [
+    "baoyu"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S066",
+   "event_type": "衝突",
+   "v2_correct": false,
+   "v3": [
+    "baoyu"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "呼'姐姐'，針對襲人'我們'之說",
+   "final": [
+    "xiren"
+   ],
+   "truth": [
+    "xiren"
+   ],
+   "truth_kind": "fix",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S067",
+   "event_type": "衝突",
+   "v2_correct": false,
+   "v3": [],
+   "llm_verdict": "fix",
+   "llm_note": "眾丫鬟跪求寶玉勿回太太",
+   "final": [
+    "baoyu"
+   ],
+   "truth": [],
+   "truth_kind": "ambiguous",
+   "status": "ambiguous"
+  },
+  {
+   "sample_id": "S068",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "__GROUP__",
+    "baoyu",
+    "daiyu"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "拍襲人肩呼'好嫂子'，'你'指襲人",
+   "final": [
+    "xiren"
+   ],
+   "truth": [
+    "daiyu"
+   ],
+   "truth_kind": "orig",
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S069",
+   "event_type": "贈予/傳話",
+   "v2_correct": true,
+   "v3": [
+    "qingwen"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "晴雯撕扇，寶玉旁慫恿'再撕響些'",
+   "final": [
+    "qingwen"
+   ],
+   "truth": [
+    "qingwen"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S070",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "xiangyun",
+    "xiren"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "'你該早來'對湘雲，問襲人在其後",
+   "final": [
+    "xiangyun"
+   ],
+   "truth": [
+    "xiren"
+   ],
+   "truth_kind": "orig",
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S071",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "xiangyun",
+    "xiren"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "'你該早來'對湘雲，問襲人在其後",
+   "final": [
+    "xiangyun"
+   ],
+   "truth": [
+    "xiren"
+   ],
+   "truth_kind": "orig",
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S072",
+   "event_type": "對話",
+   "v2_correct": false,
+   "v3": [
+    "__GROUP__",
+    "xiangyun"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "接湘雲傷感之語勸止，對湘雲說",
+   "final": [
+    "xiangyun"
+   ],
+   "truth": [
+    "xiangyun"
+   ],
+   "truth_kind": "fix",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S073",
+   "event_type": "贈予/傳話",
+   "v2_correct": false,
+   "v3": [
+    "daiyu"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "襲人拿扇赶來送與寶玉，'他'指寶玉",
+   "final": [
+    "baoyu"
+   ],
+   "truth": [
+    "baoyu"
+   ],
+   "truth_kind": "fix",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S074",
+   "event_type": "衝突",
+   "v2_correct": false,
+   "v3": [
+    "baoyu"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "寶玉被王夫人數落教訓",
+   "final": [
+    "baoyu"
+   ],
+   "truth": [
+    "baoyu"
+   ],
+   "truth_kind": "fix",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S075",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "qingwen"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "黛玉問來人，晴雯答'晴雯'",
+   "final": [
+    "qingwen"
+   ],
+   "truth": [
+    "qingwen"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S076",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "jiamu"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "寶玉承接賈母話頭反問，回合結構明確",
+   "final": [
+    "jiamu"
+   ],
+   "truth": [
+    "jiamu"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S077",
+   "event_type": "幫助/合作",
+   "v2_correct": true,
+   "v3": [
+    "xifeng"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "句中「扶著鳳姐兒」，動作對象為鳳姐",
+   "final": [
+    "xifeng"
+   ],
+   "truth": [
+    "xifeng"
+   ],
+   "truth_kind": "assumed_orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S078",
+   "event_type": "幫助/合作",
+   "v2_correct": true,
+   "v3": [
+    "xifeng"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "「扶著鳳姐兒進來」，對象為鳳姐",
+   "final": [
+    "xifeng"
+   ],
+   "truth": [
+    "xifeng"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S079",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "yuchuan"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "回應玉釧兒「不會喂人」，回合結構",
+   "final": [
+    "yuchuan"
+   ],
+   "truth": [
+    "yuchuan"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S080",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "yinger"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "「笑向鶯兒道」提示明確",
+   "final": [
+    "yinger"
+   ],
+   "truth": [
+    "yinger"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S081",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "baoyu",
+    "xiren"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "鶯兒回應寶玉打絡子之請，襲人非受話人",
+   "final": [
+    "baoyu"
+   ],
+   "truth": [
+    "baoyu"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S082",
+   "event_type": "贈予/傳話",
+   "v2_correct": false,
+   "v3": [
+    "xifeng"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "僕人常來孝敬他些東西，受者為鳳姐",
+   "final": [
+    "xifeng"
+   ],
+   "truth": [],
+   "truth_kind": "ambiguous",
+   "status": "ambiguous"
+  },
+  {
+   "sample_id": "S083",
+   "event_type": "衝突",
+   "v2_correct": false,
+   "v3": [
+    "__GROUP__"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "「又告訴眾人道」後續，對象執事媳婦們",
+   "final": [
+    "__GROUP__"
+   ],
+   "truth": [
+    "__GROUP__"
+   ],
+   "truth_kind": "group",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S084",
+   "event_type": "幫助/合作",
+   "v2_correct": false,
+   "v3": [],
+   "llm_verdict": "fix",
+   "llm_note": "「替他代刺」的他指襲人，受益者襲人",
+   "final": [
+    "xiren"
+   ],
+   "truth": [
+    "xiren"
+   ],
+   "truth_kind": "fix",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S085",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [],
+   "llm_verdict": "fix",
+   "llm_note": "「眾人都告訴他」，在場眾人回答",
+   "final": [
+    "__GROUP__"
+   ],
+   "truth": [
+    "lingguan"
+   ],
+   "truth_kind": "orig",
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S086",
+   "event_type": "贈予/傳話",
+   "v2_correct": false,
+   "v3": [
+    "__GROUP__"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "詩社眾人商議，面向大家",
+   "final": [
+    "__GROUP__"
+   ],
+   "truth": [
+    "__GROUP__"
+   ],
+   "truth_kind": "group",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S087",
+   "event_type": "對話",
+   "v2_correct": false,
+   "v3": [
+    "__GROUP__",
+    "tanchun"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "評詩面向詩社眾人，非專對探春",
+   "final": [
+    "__GROUP__",
+    "tanchun"
+   ],
+   "truth": [
+    "__GROUP__"
+   ],
+   "truth_kind": "group",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S088",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "baochai"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "回應寶釵「編出次序」，二人對談",
+   "final": [
+    "baochai"
+   ],
+   "truth": [
+    "baochai"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S089",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "__GROUP__",
+    "yuanyang"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "平兒送來黃子，鳳姐吩咐其多倒薑醋",
+   "final": [
+    "pinger"
+   ],
+   "truth": [
+    "pinger"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S090",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "__GROUP__",
+    "yuanyang"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "平兒送來黃子，鳳姐吩咐其多倒薑醋",
+   "final": [
+    "pinger"
+   ],
+   "truth": [
+    "yuanyang"
+   ],
+   "truth_kind": "orig",
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S091",
+   "event_type": "贈予/傳話",
+   "v2_correct": false,
+   "v3": [],
+   "llm_verdict": "fix",
+   "llm_note": "鳳姐打發劉姥姥過來，受者為賈母",
+   "final": [
+    "jiamu"
+   ],
+   "truth": [
+    "jiamu"
+   ],
+   "truth_kind": "fix",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S092",
+   "event_type": "衝突",
+   "v2_correct": true,
+   "v3": [
+    "mingyan"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "茗煙方回話，寶玉當面責罵",
+   "final": [
+    "mingyan"
+   ],
+   "truth": [
+    "mingyan"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S093",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "xueyima"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "鳳姐取紗解說並答應，受話人為鳳姐",
+   "final": [
+    "xifeng"
+   ],
+   "truth": [
+    "xifeng"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S094",
+   "event_type": "贈予/傳話",
+   "v2_correct": false,
+   "v3": [
+    "jiamu"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "「笑回道」回應賈母問話",
+   "final": [
+    "jiamu"
+   ],
+   "truth": [
+    "jiamu"
+   ],
+   "truth_kind": "fix",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S095",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "xueyima"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "「向薛姨媽笑道」提示明確",
+   "final": [
+    "xueyima"
+   ],
+   "truth": [
+    "xueyima"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S096",
+   "event_type": "對話",
+   "v2_correct": false,
+   "v3": [
+    "tanchun"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "承探春謙辭而贊，當面誇三丫頭",
+   "final": [
+    "tanchun"
+   ],
+   "truth": [
+    "xueyima"
+   ],
+   "truth_kind": "fix",
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S097",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "yuanyang"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "鴛鴦行令發問，賈母應答",
+   "final": [
+    "yuanyang"
+   ],
+   "truth": [
+    "yuanyang"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S098",
+   "event_type": "對話",
+   "v2_correct": false,
+   "v3": [
+    "laolao"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "鴛鴦行令，向劉姥姥出題",
+   "final": [
+    "laolao"
+   ],
+   "truth": [
+    "laolao"
+   ],
+   "truth_kind": "fix",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S099",
+   "event_type": "衝突",
+   "v2_correct": true,
+   "v3": [
+    "daiyu"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "黛玉問水，妙玉直接回應",
+   "final": [
+    "daiyu"
+   ],
+   "truth": [
+    "daiyu"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S100",
+   "event_type": "衝突",
+   "v2_correct": false,
+   "v3": [
+    "__GROUP__"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "「我說你不中用」第二人稱指寶玉",
+   "final": [
+    "baoyu"
+   ],
+   "truth": [
+    "baoyu"
+   ],
+   "truth_kind": "fix",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S101",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "tanchun"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "探春催寶釵擰黛玉嘴，寶釵答探春",
+   "final": [
+    "tanchun"
+   ],
+   "truth": [
+    "tanchun"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S102",
+   "event_type": "對話",
+   "v2_correct": false,
+   "v3": [
+    "jiamu"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "王夫人請問賈母病情，賈母接答",
+   "final": [
+    "jiamu"
+   ],
+   "truth": [
+    "jiamu"
+   ],
+   "truth_kind": "fix",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S103",
+   "event_type": "贈予/傳話",
+   "v2_correct": true,
+   "v3": [],
+   "llm_verdict": "fix",
+   "llm_note": "賈母打發人來請，稻香村眾人皆往前頭",
+   "final": [
+    "__GROUP__"
+   ],
+   "truth": [
+    "liwan"
+   ],
+   "truth_kind": "orig",
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S104",
+   "event_type": "幫助/合作",
+   "v2_correct": true,
+   "v3": [
+    "pinger"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "鳳姐酒沉，扶著平兒同行",
+   "final": [
+    "pinger"
+   ],
+   "truth": [
+    "pinger"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S105",
+   "event_type": "衝突",
+   "v2_correct": true,
+   "v3": [],
+   "llm_verdict": "fix",
+   "llm_note": "賈璉跪地領罪，賈母啐罵他",
+   "final": [
+    "jialian"
+   ],
+   "truth": [
+    "jialian"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S106",
+   "event_type": "幫助/合作",
+   "v2_correct": false,
+   "v3": [
+    "jiamu"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "賈母命鳳姐安慰平兒，受助者為平兒",
+   "final": [
+    "pinger"
+   ],
+   "truth": [
+    "pinger"
+   ],
+   "truth_kind": "fix",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S107",
+   "event_type": "衝突",
+   "v2_correct": false,
+   "v3": [],
+   "llm_verdict": "unclear",
+   "llm_note": "喝斥回話媳婦，此人不在名冊",
+   "final": [],
+   "truth": [],
+   "truth_kind": "ambiguous",
+   "status": "ambiguous"
+  },
+  {
+   "sample_id": "S108",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "baoyu"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "黛玉問寶玉雨中穿戴，寶玉接話",
+   "final": [
+    "baoyu"
+   ],
+   "truth": [
+    "baoyu"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S109",
+   "event_type": "對話",
+   "v2_correct": false,
+   "v3": [],
+   "llm_verdict": "fix",
+   "llm_note": "鴛鴦找琥珀，囑其代答賈母",
+   "final": [
+    "ext:琥珀"
+   ],
+   "truth": [],
+   "truth_kind": "external",
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S110",
+   "event_type": "衝突",
+   "v2_correct": true,
+   "v3": [
+    "pinger"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "鴛鴦啐平兒，你主子指鳳姐",
+   "final": [
+    "pinger"
+   ],
+   "truth": [
+    "pinger"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S111",
+   "event_type": "對話",
+   "v2_correct": false,
+   "v3": [
+    "pinger",
+    "xiren"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "襲人先問，寶玉答話，你指襲人",
+   "final": [
+    "xiren"
+   ],
+   "truth": [
+    "xiren"
+   ],
+   "truth_kind": "fix",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S112",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "__GROUP__",
+    "baoyu",
+    "xifeng"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "引語點名鳳姐，鳳姐應聲接話",
+   "final": [
+    "xifeng"
+   ],
+   "truth": [
+    "xifeng"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S113",
+   "event_type": "對話",
+   "v2_correct": false,
+   "v3": [
+    "xifeng"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "鳳姐向探春說話，探春回應",
+   "final": [
+    "xifeng"
+   ],
+   "truth": [
+    "xifeng"
+   ],
+   "truth_kind": "fix",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S114",
+   "event_type": "贈予/傳話",
+   "v2_correct": true,
+   "v3": [
+    "xifeng"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "遞暗號與鳳姐兒，受者明文",
+   "final": [
+    "xifeng"
+   ],
+   "truth": [
+    "xifeng"
+   ],
+   "truth_kind": "assumed_orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S115",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "xifeng",
+    "xueyima"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "你自己承鳳姐語，下句才向薛姨媽",
+   "final": [
+    "xifeng"
+   ],
+   "truth": [
+    "yuanyang"
+   ],
+   "truth_kind": "orig",
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S116",
+   "event_type": "對話",
+   "v2_correct": false,
+   "v3": [
+    "__GROUP__",
+    "jiamu",
+    "xifeng",
+    "xueyima"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "鳳姐送牌給薛姨媽，姨媽向鳳姐答話",
+   "final": [
+    "xifeng"
+   ],
+   "truth": [
+    "jiamu"
+   ],
+   "truth_kind": "fix",
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S117",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [],
+   "llm_verdict": "fix",
+   "llm_note": "向場中發問外頭是誰，鳳姐應答",
+   "final": [
+    "__GROUP__"
+   ],
+   "truth": [
+    "xifeng"
+   ],
+   "truth_kind": "orig",
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S118",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "jialian"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "賈璉陪笑回話，賈母接其語",
+   "final": [
+    "jialian"
+   ],
+   "truth": [
+    "jialian"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S119",
+   "event_type": "贈予/傳話",
+   "v2_correct": false,
+   "v3": [
+    "xingfuren"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "邢夫人轉述方才的話，聽者為賈赦",
+   "final": [
+    "jiashe"
+   ],
+   "truth": [
+    "jiamu"
+   ],
+   "truth_kind": "fix",
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S120",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "xiren"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "明文向襲人道",
+   "final": [
+    "xiren"
+   ],
+   "truth": [
+    "xiren"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S121",
+   "event_type": "贈予/傳話",
+   "v2_correct": false,
+   "v3": [
+    "yingchun"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "籌算送岫煙到迎春處安置",
+   "final": [
+    "yingchun"
+   ],
+   "truth": [],
+   "truth_kind": "ambiguous",
+   "status": "ambiguous"
+  },
+  {
+   "sample_id": "S122",
+   "event_type": "對話",
+   "v2_correct": false,
+   "v3": [
+    "xiangyun"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "你指湘雲，湘雲接問",
+   "final": [
+    "xiangyun"
+   ],
+   "truth": [
+    "xiangyun"
+   ],
+   "truth_kind": "fix",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S123",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "xiangyun"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "你天天說要我作親姐姐指湘雲",
+   "final": [
+    "xiangyun"
+   ],
+   "truth": [
+    "xiangyun"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S124",
+   "event_type": "對話",
+   "v2_correct": false,
+   "v3": [
+    "__GROUP__"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "李紈對聯句眾人說你們",
+   "final": [
+    "__GROUP__"
+   ],
+   "truth": [
+    "__GROUP__"
+   ],
+   "truth_kind": "group",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S125",
+   "event_type": "贈予/傳話",
+   "v2_correct": false,
+   "v3": [],
+   "llm_verdict": "fix",
+   "llm_note": "湘雲黛玉勸寶玉吃熱酒再取梅",
+   "final": [
+    "baoyu"
+   ],
+   "truth": [
+    "baoyu"
+   ],
+   "truth_kind": "fix",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S126",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "__GROUP__",
+    "daiyu",
+    "xiangyun"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "應答湘雲「我先作一首」，「你」即湘雲",
+   "final": [
+    "xiangyun"
+   ],
+   "truth": [
+    "liwan"
+   ],
+   "truth_kind": "orig",
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S127",
+   "event_type": "幫助/合作",
+   "v2_correct": false,
+   "v3": [],
+   "llm_verdict": "fix",
+   "llm_note": "命李紈等止步，隨後笑語亦對迎候眾人",
+   "final": [
+    "__GROUP__"
+   ],
+   "truth": [
+    "jiamu"
+   ],
+   "truth_kind": "fix",
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S128",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "jiamu"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "「望候老太太」「老太太倒不高興」直呼賈母",
+   "final": [
+    "jiamu"
+   ],
+   "truth": [
+    "jiamu"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S129",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "liwan"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "應答李紈謎面及「再想」，回合相接",
+   "final": [
+    "liwan"
+   ],
+   "truth": [
+    "liwan"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S130",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "pinger",
+    "xiren"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "「你提著」承平兒囑襲人取襖；平兒是話題",
+   "final": [
+    "xiren"
+   ],
+   "truth": [
+    "xiren"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S131",
+   "event_type": "贈予/傳話",
+   "v2_correct": false,
+   "v3": [],
+   "llm_verdict": "fix",
+   "llm_note": "打點東西送去給在外守喪的襲人",
+   "final": [
+    "xiren"
+   ],
+   "truth": [
+    "xiren"
+   ],
+   "truth_kind": "fix",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S132",
+   "event_type": "贈予/傳話",
+   "v2_correct": false,
+   "v3": [],
+   "llm_verdict": "fix",
+   "llm_note": "囑麝月披襖再出去，第二人稱指麝月",
+   "final": [
+    "sheyue"
+   ],
+   "truth": [
+    "baoyu"
+   ],
+   "truth_kind": "fix",
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S133",
+   "event_type": "幫助/合作",
+   "v2_correct": true,
+   "v3": [],
+   "llm_verdict": "fix",
+   "llm_note": "遣嬤嬤探望襲人並勸其少哭，受者襲人",
+   "final": [
+    "xiren"
+   ],
+   "truth": [
+    "sheyue"
+   ],
+   "truth_kind": "fix",
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S134",
+   "event_type": "贈予/傳話",
+   "v2_correct": true,
+   "v3": [
+    "baoyu"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "麝月取鼻煙盒遞與寶玉，受者寶玉",
+   "final": [
+    "baoyu"
+   ],
+   "truth": [
+    "baoyu"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S135",
+   "event_type": "衝突",
+   "v2_correct": false,
+   "v3": [
+    "__GROUP__"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "此語實為墜兒之母對晴雯等姑娘們說",
+   "final": [
+    "__GROUP__"
+   ],
+   "truth": [],
+   "truth_kind": "external",
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S136",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "jiamu",
+    "xiangyun"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "元宵夜宴講笑話，滿席眾人皆為聽者",
+   "final": [
+    "__GROUP__"
+   ],
+   "truth": [
+    "xiangyun"
+   ],
+   "truth_kind": "orig",
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S137",
+   "event_type": "贈予/傳話",
+   "v2_correct": false,
+   "v3": [
+    "youshi"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "吩咐在場人放煙火，「咱們」含聽者",
+   "final": [
+    "__GROUP__"
+   ],
+   "truth": [
+    "__GROUP__"
+   ],
+   "truth_kind": "group",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S138",
+   "event_type": "衝突",
+   "v2_correct": false,
+   "v3": [
+    "__GROUP__"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "向門外眾媳婦說，「你們」指眾媳婦",
+   "final": [
+    "__GROUP__"
+   ],
+   "truth": [
+    "__GROUP__"
+   ],
+   "truth_kind": "group",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S139",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "pinger",
+    "tanchun"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "「你奶奶」指鳳姐，聽話人為平兒",
+   "final": [
+    "pinger"
+   ],
+   "truth": [
+    "pinger"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S140",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "__GROUP__"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "引語實為紫鵑對寶玉說，「你」指寶玉",
+   "final": [
+    "baoyu"
+   ],
+   "truth": [
+    "zijuan"
+   ],
+   "truth_kind": "orig",
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S141",
+   "event_type": "衝突",
+   "v2_correct": true,
+   "v3": [
+    "zijuan"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "黛玉啐紫鵑，第二人稱指紫鵑",
+   "final": [
+    "zijuan"
+   ],
+   "truth": [
+    "zijuan"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S142",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "baochai"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "答寶釵「這是誰給你的」之問",
+   "final": [
+    "baochai"
+   ],
+   "truth": [
+    "baochai"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S143",
+   "event_type": "對話",
+   "v2_correct": false,
+   "v3": [
+    "xueyima"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "承薛姨媽講明原故後發問，呼「姨媽」",
+   "final": [
+    "xueyima"
+   ],
+   "truth": [
+    "__GROUP__"
+   ],
+   "truth_kind": "group",
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S144",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "xiangyun"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "寶釵拉住湘雲勸坐，「你」指湘雲",
+   "final": [
+    "xiangyun"
+   ],
+   "truth": [
+    "xiangyun"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S145",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "baoyu",
+    "qingwen"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "傳話喝止芳官與乾娘吵嚷；乾娘不在名冊",
+   "final": [
+    "fangguan"
+   ],
+   "truth": [
+    "qingwen"
+   ],
+   "truth_kind": "orig",
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S146",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "baoyu",
+    "qingwen"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "傳話喝止芳官與乾娘吵嚷；乾娘不在名冊",
+   "final": [
+    "fangguan"
+   ],
+   "truth": [
+    "fangguan"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S147",
+   "event_type": "衝突",
+   "v2_correct": false,
+   "v3": [
+    "ouguan"
+   ],
+   "llm_verdict": "unclear",
+   "llm_note": "受話人為春燕姑媽某婆子，名冊無此人",
+   "final": [],
+   "truth": [
+    "__GROUP__"
+   ],
+   "truth_kind": "group",
+   "status": "abstain"
+  },
+  {
+   "sample_id": "S148",
+   "event_type": "衝突",
+   "v2_correct": false,
+   "v3": [],
+   "llm_verdict": "fix",
+   "llm_note": "芳官被趙姨娘毆打後潑哭，對象趙姨娘",
+   "final": [
+    "zhaoyiniang"
+   ],
+   "truth": [
+    "zhaoyiniang"
+   ],
+   "truth_kind": "fix",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S149",
+   "event_type": "幫助/合作",
+   "v2_correct": true,
+   "v3": [
+    "fangguan"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "「探春勸了他去」的「他」指趙姨娘",
+   "final": [
+    "zhaoyiniang"
+   ],
+   "truth": [
+    "fangguan"
+   ],
+   "truth_kind": "assumed_orig",
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S150",
+   "event_type": "贈予/傳話",
+   "v2_correct": false,
+   "v3": [
+    "yuchuan"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "下文賈環摔出彩雲私贈之物，受者賈環",
+   "final": [
+    "jiahuan"
+   ],
+   "truth": [
+    "jiahuan"
+   ],
+   "truth_kind": "fix",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S151",
+   "event_type": "對話",
+   "v2_correct": false,
+   "v3": [
+    "xiangling"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "探春為令官，隨即接話反駁『如何又毀』",
+   "final": [
+    "tanchun"
+   ],
+   "truth": [
+    "__GROUP__"
+   ],
+   "truth_kind": "group",
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S152",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "baoyu",
+    "xiren"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "斗草報花名，向在場諸女公開說話",
+   "final": [
+    "__GROUP__"
+   ],
+   "truth": [
+    "baoyu"
+   ],
+   "truth_kind": "orig",
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S153",
+   "event_type": "對話",
+   "v2_correct": false,
+   "v3": [],
+   "llm_verdict": "fix",
+   "llm_note": "行令抽籤時的公開自語，眾人為聽者",
+   "final": [
+    "__GROUP__"
+   ],
+   "truth": [
+    "__GROUP__"
+   ],
+   "truth_kind": "group",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S154",
+   "event_type": "幫助/合作",
+   "v2_correct": false,
+   "v3": [],
+   "llm_verdict": "fix",
+   "llm_note": "鳳姐抱病相幫尤氏料理，受助者尤氏",
+   "final": [
+    "youshi"
+   ],
+   "truth": [
+    "youshi"
+   ],
+   "truth_kind": "fix",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S155",
+   "event_type": "衝突",
+   "v2_correct": false,
+   "v3": [
+    "baoyu"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "晴雯追赶喝罵芳官，『你這小蹄子』指芳官",
+   "final": [
+    "fangguan"
+   ],
+   "truth": [
+    "fangguan"
+   ],
+   "truth_kind": "fix",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S156",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "xiren"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "引語前明寫『向襲人道』",
+   "final": [
+    "xiren"
+   ],
+   "truth": [
+    "baoyu"
+   ],
+   "truth_kind": "orig",
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S157",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "youerjie"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "賈璉進房只見尤二姐，由其答話",
+   "final": [
+    "youerjie"
+   ],
+   "truth": [
+    "youerjie"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S158",
+   "event_type": "贈予/傳話",
+   "v2_correct": false,
+   "v3": [],
+   "llm_verdict": "fix",
+   "llm_note": "引語前明寫『見了賈珍回道』",
+   "final": [
+    "jiazhen"
+   ],
+   "truth": [
+    "jiazhen"
+   ],
+   "truth_kind": "fix",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S159",
+   "event_type": "對話",
+   "v2_correct": false,
+   "v3": [
+    "jialian"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "回應賈璉問話，回合結構明確",
+   "final": [
+    "jialian"
+   ],
+   "truth": [
+    "jialian"
+   ],
+   "truth_kind": "fix",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S160",
+   "event_type": "贈予/傳話",
+   "v2_correct": true,
+   "v3": [
+    "jiamu"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "『送給賈母并王夫人等處』，受贈二人",
+   "final": [
+    "jiamu",
+    "wangfuren"
+   ],
+   "truth": [
+    "jiamu"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S161",
+   "event_type": "衝突",
+   "v2_correct": false,
+   "v3": [
+    "xinger"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "自己打嘴巴，受動者即興兒本人",
+   "final": [
+    "xinger"
+   ],
+   "truth": [],
+   "truth_kind": "ambiguous",
+   "status": "ambiguous"
+  },
+  {
+   "sample_id": "S162",
+   "event_type": "贈予/傳話",
+   "v2_correct": true,
+   "v3": [
+    "xifeng"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "答鳳姐『打那里娶過來』之問",
+   "final": [
+    "xifeng"
+   ],
+   "truth": [
+    "xifeng"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S163",
+   "event_type": "對話",
+   "v2_correct": false,
+   "v3": [
+    "xifeng"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "向鳳姐回話，話未說完",
+   "final": [
+    "xifeng"
+   ],
+   "truth": [
+    "xifeng"
+   ],
+   "truth_kind": "fix",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S164",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "__GROUP__",
+    "pinger",
+    "xinger"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "鳳姐催興兒續說，接其半截話",
+   "final": [
+    "xinger"
+   ],
+   "truth": [
+    "xinger"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S165",
+   "event_type": "贈予/傳話",
+   "v2_correct": true,
+   "v3": [
+    "xifeng"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "『奴才不敢』回應鳳姐吩咐",
+   "final": [
+    "xifeng"
+   ],
+   "truth": [
+    "xifeng"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S166",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "youshi"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "對話者為尤二姐，稱鳳姐『姐姐』",
+   "final": [
+    "youerjie"
+   ],
+   "truth": [
+    "youerjie"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S167",
+   "event_type": "衝突",
+   "v2_correct": true,
+   "v3": [
+    "__GROUP__"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "鳳姐照臉啐罵尤氏，『你尤家』指尤氏",
+   "final": [
+    "youshi"
+   ],
+   "truth": [
+    "jiarong"
+   ],
+   "truth_kind": "orig",
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S168",
+   "event_type": "衝突",
+   "v2_correct": false,
+   "v3": [],
+   "llm_verdict": "fix",
+   "llm_note": "鳳姐滾入尤氏懷中哭訴，對象尤氏",
+   "final": [
+    "youshi"
+   ],
+   "truth": [
+    "youshi"
+   ],
+   "truth_kind": "fix",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S169",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "xifeng"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "鳳姐搬尤氏臉質問，對象尤氏",
+   "final": [
+    "youshi"
+   ],
+   "truth": [
+    "youshi"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S170",
+   "event_type": "衝突",
+   "v2_correct": false,
+   "v3": [],
+   "llm_verdict": "fix",
+   "llm_note": "張華告賈家，賈蓉為對頭一方",
+   "final": [
+    "jiarong"
+   ],
+   "truth": [
+    "zhanghua"
+   ],
+   "truth_kind": "fix",
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S171",
+   "event_type": "贈予/傳話",
+   "v2_correct": false,
+   "v3": [],
+   "llm_verdict": "fix",
+   "llm_note": "賈璉賈蓉送賈珍遠行三日",
+   "final": [
+    "jiazhen"
+   ],
+   "truth": [
+    "jiazhen"
+   ],
+   "truth_kind": "fix",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S172",
+   "event_type": "衝突",
+   "v2_correct": true,
+   "v3": [
+    "xifeng"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "秋桐向鳳姐哭罵，稱其『奶奶』",
+   "final": [
+    "xifeng"
+   ],
+   "truth": [
+    "xifeng"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S173",
+   "event_type": "對話",
+   "v2_correct": false,
+   "v3": [
+    "__GROUP__"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "『你們的』指在場作詞諸人",
+   "final": [
+    "__GROUP__"
+   ],
+   "truth": [
+    "daiyu"
+   ],
+   "truth_kind": "fix",
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S174",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "tanchun"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "『蕉丫頭』即探春，促其寫出",
+   "final": [
+    "tanchun"
+   ],
+   "truth": [
+    "tanchun"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S175",
+   "event_type": "贈予/傳話",
+   "v2_correct": false,
+   "v3": [
+    "youshi"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "經佩鳳轉奉尤氏，最終受者尤氏",
+   "final": [
+    "youshi"
+   ],
+   "truth": [],
+   "truth_kind": "external",
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S176",
+   "event_type": "衝突",
+   "v2_correct": false,
+   "v3": [
+    "wangfuren"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "啐罵哭求的小丫頭們，非王夫人",
+   "final": [
+    "__GROUP__"
+   ],
+   "truth": [],
+   "truth_kind": "ambiguous",
+   "status": "ambiguous"
+  },
+  {
+   "sample_id": "S177",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "yuanyang"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "平兒答鴛鴦問鳳姐病況",
+   "final": [
+    "yuanyang"
+   ],
+   "truth": [
+    "yuanyang"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S178",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "jiazheng"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "趙姨娘答賈政，呼老爺",
+   "final": [
+    "jiazheng"
+   ],
+   "truth": [
+    "jiazheng"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S179",
+   "event_type": "幫助/合作",
+   "v2_correct": false,
+   "v3": [
+    "yingchun"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "約來安慰迎春，他指迎春",
+   "final": [
+    "yingchun"
+   ],
+   "truth": [
+    "yingchun"
+   ],
+   "truth_kind": "fix",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S180",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "__GROUP__",
+    "siqi",
+    "yingchun"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "探春坐下即問迎春，迎春作答",
+   "final": [
+    "yingchun"
+   ],
+   "truth": [
+    "yingchun"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S181",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "baochai",
+    "pinger"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "才請你來問，你指平兒",
+   "final": [
+    "pinger"
+   ],
+   "truth": [
+    "pinger"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S182",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "tanchun"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "平兒答探春，稱姑娘",
+   "final": [
+    "tanchun"
+   ],
+   "truth": [
+    "tanchun"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S183",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "jialian",
+    "pinger"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "宁可咱們短些，賈璉接話",
+   "final": [
+    "jialian"
+   ],
+   "truth": [
+    "jialian"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S184",
+   "event_type": "對話",
+   "v2_correct": false,
+   "v3": [
+    "tanchun"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "呼媽媽令走開，指王善保家的",
+   "final": [
+    "wangshanbao"
+   ],
+   "truth": [
+    "wangshanbao"
+   ],
+   "truth_kind": "fix",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S185",
+   "event_type": "衝突",
+   "v2_correct": true,
+   "v3": [
+    "xifeng"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "答鳳姐有其主必有其仆之讚",
+   "final": [
+    "xifeng"
+   ],
+   "truth": [
+    "pinger"
+   ],
+   "truth_kind": "orig",
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S186",
+   "event_type": "幫助/合作",
+   "v2_correct": true,
+   "v3": [
+    "xichun"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "安慰他，他指惜春",
+   "final": [
+    "xichun"
+   ],
+   "truth": [
+    "xichun"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S187",
+   "event_type": "衝突",
+   "v2_correct": true,
+   "v3": [
+    "__GROUP__"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "答尤氏問話，你指尤氏",
+   "final": [
+    "youshi"
+   ],
+   "truth": [
+    "youshi"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S188",
+   "event_type": "衝突",
+   "v2_correct": true,
+   "v3": [
+    "youshi"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "接尤氏攆親戚之問",
+   "final": [
+    "youshi"
+   ],
+   "truth": [
+    "youshi"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S189",
+   "event_type": "衝突",
+   "v2_correct": true,
+   "v3": [
+    "liwan"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "實為探春語，對尤氏李紈說",
+   "final": [
+    "liwan",
+    "youshi"
+   ],
+   "truth": [
+    "youshi"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S190",
+   "event_type": "贈予/傳話",
+   "v2_correct": false,
+   "v3": [
+    "jiamu"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "尤氏等回賈母問病",
+   "final": [
+    "jiamu"
+   ],
+   "truth": [
+    "jiamu"
+   ],
+   "truth_kind": "fix",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S191",
+   "event_type": "幫助/合作",
+   "v2_correct": false,
+   "v3": [],
+   "llm_verdict": "fix",
+   "llm_note": "勸道對象老舅邢大舅",
+   "final": [
+    "ext:邢大舅"
+   ],
+   "truth": [],
+   "truth_kind": "external",
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S192",
+   "event_type": "贈予/傳話",
+   "v2_correct": false,
+   "v3": [],
+   "llm_verdict": "fix",
+   "llm_note": "吩咐經佩鳳轉達尤氏去分派",
+   "final": [
+    "youshi"
+   ],
+   "truth": [],
+   "truth_kind": "ambiguous",
+   "status": "ambiguous"
+  },
+  {
+   "sample_id": "S193",
+   "event_type": "幫助/合作",
+   "v2_correct": true,
+   "v3": [
+    "baoyu"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "你送來月餅，你指賈珍",
+   "final": [
+    "jiazhen"
+   ],
+   "truth": [
+    "baoyu"
+   ],
+   "truth_kind": "orig",
+   "status": "wrong"
+  },
+  {
+   "sample_id": "S194",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "jiazheng"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "賈母答賈政說笑話",
+   "final": [
+    "jiazheng"
+   ],
+   "truth": [
+    "jiazheng"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S195",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "miaoyu"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "請教妙玉，你指妙玉",
+   "final": [
+    "miaoyu"
+   ],
+   "truth": [
+    "miaoyu"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S196",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "baoyu",
+    "siqi"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "不干你事，你指寶玉",
+   "final": [
+    "baoyu"
+   ],
+   "truth": [
+    "baoyu"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S197",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "__GROUP__",
+    "xiren"
+   ],
+   "llm_verdict": "fix",
+   "llm_note": "襲人勸解，寶玉答襲人",
+   "final": [
+    "xiren"
+   ],
+   "truth": [
+    "xiren"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S198",
+   "event_type": "對話",
+   "v2_correct": true,
+   "v3": [
+    "baoyu"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "你太婆婆媽媽，指寶玉",
+   "final": [
+    "baoyu"
+   ],
+   "truth": [
+    "baoyu"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S199",
+   "event_type": "贈予/傳話",
+   "v2_correct": true,
+   "v3": [],
+   "llm_verdict": "fix",
+   "llm_note": "賴嬤嬤孝敬賈母使喚",
+   "final": [
+    "jiamu"
+   ],
+   "truth": [
+    "jiamu"
+   ],
+   "truth_kind": "assumed_orig",
+   "status": "correct"
+  },
+  {
+   "sample_id": "S200",
+   "event_type": "衝突",
+   "v2_correct": true,
+   "v3": [
+    "xiangling"
+   ],
+   "llm_verdict": "keep",
+   "llm_note": "替你耽心，你指香菱",
+   "final": [
+    "xiangling"
+   ],
+   "truth": [
+    "xiangling"
+   ],
+   "truth_kind": "orig",
+   "status": "correct"
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+[
+{"id":"ev-c80-0043","recipients":[],"verdict":"unclear","note":"茗煙對王一貼說，其不在名冊"},
+{"id":"ev-c80-0044","recipients":["茗煙"],"verdict":"fix","note":"原句為王一貼對茗煙說，非茗煙語"},
+{"id":"ev-c80-0051","recipients":[],"verdict":"unclear","note":"茗煙喝斥王一貼，其不在名冊"},
+{"id":"ev-c80-0052","recipients":["茗煙"],"verdict":"fix","note":"原句為寶玉問茗煙，非茗煙語"},
+{"id":"ev-c80-0053","recipients":["賈寶玉"],"verdict":"keep","note":"茗煙答寶玉所問，屬回應"},
+{"id":"ev-c80-0063","recipients":["賈迎春"],"verdict":"fix","note":"王夫人勸解迎春，『我的兒』指迎春"},
+{"id":"ev-c80-0065","recipients":["賈迎春"],"verdict":"keep","note":"王夫人解勸安慰的對象是迎春"},
+{"id":"ev-c80-0068","recipients":["賈迎春"],"verdict":"fix","note":"王夫人薛姨媽等安慰勸釋的對象是迎春"}
+]

@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>《红楼梦》人物网络 · 多维分析台</title>
+<style>
+:root{
+  --paper:#F6F1E5; --paper2:#EFE7D4; --card:#FCF8EE; --ink:#211E18; --muted:#6F6759;
+  --line:#D9CEB6; --gold:#B98E2F; --gold-soft:#E7D3A4; --n:#365E7D; --c:#A3453A;
+  --green:#5E7D5A; --shadow:0 10px 30px rgba(63,48,22,.07);
+  --serif:"Noto Serif SC","Source Han Serif SC","Songti SC",STSong,SimSun,serif;
+  --sans:"Noto Sans SC","Source Han Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.65;
+  background:
+    radial-gradient(1100px 560px at 12% -8%, #FFFBF0 0, transparent 62%),
+    radial-gradient(900px 480px at 102% 0, #F1E7CF 0, transparent 56%),
+    var(--paper);
+}
+body::before{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.5;
+  background-image:repeating-linear-gradient(0deg,rgba(120,95,50,.018) 0 1px,transparent 1px 4px);
+}
+a{color:var(--n);text-decoration:none;border-bottom:1px solid rgba(54,94,125,.28)}
+a:hover{color:var(--c);border-bottom-color:rgba(163,69,58,.45)}
+.masthead{position:relative;z-index:1;max-width:1240px;margin:0 auto;padding:52px 28px 22px}
+.kicker{font-size:11px;letter-spacing:.34em;color:var(--gold);font-weight:700;margin-bottom:14px}
+.masthead h1{font-family:var(--serif);font-weight:600;font-size:clamp(30px,4.2vw,48px);line-height:1.15;margin:0 0 12px;letter-spacing:.02em}
+.lede{margin:0;font-size:16px;color:var(--muted);max-width:780px}
+.meta{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:18px;font-size:12px;color:var(--muted)}
+.meta span{position:relative;padding-left:14px}
+.meta span::before{content:"";position:absolute;left:0;top:.58em;width:5px;height:5px;background:var(--gold);border-radius:50%}
+.tabs{
+  position:sticky;top:0;z-index:30;background:rgba(246,241,229,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.tabs-inner{max-width:1240px;margin:0 auto;padding:0 28px;display:flex;gap:4px;overflow:auto}
+.tab{
+  appearance:none;border:0;background:transparent;color:var(--muted);cursor:pointer;
+  font-family:var(--sans);font-size:14px;font-weight:600;padding:15px 18px 13px;
+  border-bottom:2px solid transparent;white-space:nowrap;
+}
+.tab:hover{color:var(--ink)}
+.tab.active{color:var(--ink);border-bottom-color:var(--gold)}
+main{position:relative;z-index:1;max-width:1240px;margin:0 auto;padding:8px 28px 90px}
+.panel{display:none;animation:fade .28s ease}
+.panel.active{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+.section-head{margin:34px 0 16px}
+.section-head:first-child{margin-top:22px}
+.eyebrow{font-size:10.5px;letter-spacing:.28em;color:var(--gold);font-weight:700}
+.section-head h2{font-family:var(--serif);font-size:clamp(22px,2.5vw,31px);font-weight:600;margin:6px 0 6px}
+.section-head h3{font-family:var(--serif);font-size:20px;font-weight:600;margin:0 0 4px}
+.section-head p{margin:0;color:var(--muted);font-size:13.5px;max-width:900px}
+.section-head.sub{margin-top:32px}
+.grid{display:grid;gap:12px}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:980px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.g4,.g3,.g2{grid-template-columns:1fr}.masthead,.tabs-inner,main{padding-left:18px;padding-right:18px}}
+.kpi{
+  background:linear-gradient(160deg,var(--card),#F7F0DE);border:1px solid var(--line);
+  border-radius:14px;padding:16px 18px 14px;box-shadow:var(--shadow);min-height:110px;
+}
+.kpi .k{font-size:10.5px;letter-spacing:.1em;color:var(--muted);text-transform:uppercase}
+.kpi .v{font-family:var(--serif);font-size:31px;line-height:1.2;margin:7px 0 2px;font-variant-numeric:tabular-nums}
+.kpi .s{font-size:11.5px;color:var(--muted);line-height:1.45}
+.kpi.tone-n .v{color:var(--n)} .kpi.tone-c .v{color:var(--c)}
+.kpi.tone-gold .v{color:var(--gold)} .kpi.tone-green .v{color:var(--green)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;box-shadow:var(--shadow)}
+.card h3,.card h4{font-family:var(--serif);margin:0 0 8px}
+.formula{margin-top:14px;font-size:13px;line-height:1.8;background:linear-gradient(150deg,#FBF5E6,#F4EBD6)}
+.formula code{font-family:"SFMono-Regular",Consolas,monospace;font-size:12.5px;background:rgba(185,142,47,.12);padding:1px 5px;border-radius:4px;color:#6B4E12}
+.formula .note{color:var(--muted);font-size:12px;margin-top:8px}
+.comm-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media(max-width:980px){.comm-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.comm-grid{grid-template-columns:1fr}}
+.comm{border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:12px;background:var(--card);padding:14px 16px}
+.comm-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.comm-head h4{font-family:var(--serif);font-size:16px;margin:0;flex:1}
+.comm .idx{font-size:10px;letter-spacing:.12em;color:var(--gold);font-weight:700}
+.chip{display:inline-block;font-size:10.5px;color:#6B4E12;background:rgba(185,142,47,.13);border:1px solid rgba(185,142,47,.28);border-radius:999px;padding:1px 8px;white-space:nowrap}
+.comm p{margin:8px 0 0;font-size:12.5px;color:var(--muted);line-height:1.7}
+.toolbar{display:flex;align-items:center;gap:10px;margin:12px 0 8px;flex-wrap:wrap}
+.toolbar label{font-size:12px;color:var(--muted)}
+input[type=search]{
+  font-family:var(--sans);font-size:13px;padding:7px 11px;border:1px solid var(--line);
+  border-radius:9px;background:#FBF7EC;color:var(--ink);min-width:220px;outline:none;
+}
+input[type=search]:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(185,142,47,.12)}
+.table-wrap{max-height:64vh;overflow:auto;border:1px solid var(--line);border-radius:12px;background:var(--card);box-shadow:var(--shadow)}
+table{width:100%;border-collapse:collapse;font-size:12.5px}
+thead th{
+  position:sticky;top:0;z-index:2;background:#F1E8D5;color:#4D4434;text-align:left;
+  font-weight:700;padding:9px 10px;border-bottom:1px solid var(--line);white-space:nowrap;cursor:pointer;
+  user-select:none;
+}
+thead th[data-kind=num]{text-align:right}
+thead th:hover{color:var(--gold)}
+tbody td{padding:7px 10px;border-bottom:1px solid #E7DDC8;vertical-align:top}
+tbody tr:nth-child(even){background:rgba(239,231,212,.34)}
+tbody tr:hover{background:rgba(185,142,47,.08)}
+td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td.strong{font-weight:700;color:var(--c)}
+td.up{color:var(--green);font-weight:600}
+td.down{color:var(--n)}
+.gid{display:inline-block;font-size:10.5px;border:1px solid var(--line);border-radius:999px;padding:0 7px;color:var(--muted);background:#F8F2E2}
+.gid.g0{opacity:.5}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:900px){.two-col{grid-template-columns:1fr}}
+.mini-title{font-size:10.5px;letter-spacing:.14em;color:var(--gold);font-weight:700;margin:4px 0 6px}
+.mini-list{list-style:none;margin:0;padding:0;font-size:12.5px}
+.mini-list li{display:flex;justify-content:space-between;gap:10px;padding:3px 0;border-bottom:1px dashed #E4DAC4}
+.mini-list li:last-child{border-bottom:0}
+.mini-list .nm{font-weight:600}
+.mini-list .vv{color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.pos{color:var(--c)} .neg{color:var(--n)} .neutral{color:var(--muted)}
+.type-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+@media(max-width:980px){.type-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.type-grid{grid-template-columns:1fr}}
+.type-card{border:1px solid var(--line);border-radius:12px;background:var(--card);padding:13px 15px}
+.type-head{display:flex;align-items:center;gap:8px}
+.type-head h4{font-family:var(--serif);font-size:15px;margin:0;flex:1}
+.dot{width:8px;height:8px;border-radius:50%;display:inline-block}
+.type-meta{font-size:11.5px;color:var(--muted);margin:4px 0 8px}
+.type-top{font-size:12px;line-height:1.8;color:#4D4434}
+.band-legend{display:flex;gap:16px;flex-wrap:wrap;font-size:11.5px;color:var(--muted);margin:6px 0 12px}
+.band-legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.band-chart{display:grid;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;box-shadow:var(--shadow)}
+.band-row{display:grid;grid-template-columns:74px 92px 1fr;gap:10px;align-items:center}
+.band-label{font-size:12px;font-weight:700;color:#4D4434;font-variant-numeric:tabular-nums}
+.band-num{font-size:11px;color:var(--muted);line-height:1.3;font-variant-numeric:tabular-nums}
+.band-num span{font-size:10.5px}
+.band-track{display:flex;height:19px;border-radius:5px;overflow:hidden;background:#E8DFCA;min-width:120px}
+.seg{display:block;height:100%}
+.seg:hover{filter:brightness(1.12)}
+.callout{background:#F4ECD9;border-left:3px solid var(--gold);border-radius:0 10px 10px 0;padding:11px 15px;font-size:12.5px;color:#4D4434;margin:12px 0}
+.callout.warn{border-left-color:var(--c);background:#F6E8E4}
+.callout b{color:var(--ink)}
+.layer-toggle{display:flex;gap:6px;margin:6px 0 14px}
+.pill{
+  appearance:none;border:1px solid var(--line);background:#FBF7EC;color:var(--muted);
+  font-family:var(--sans);font-size:12px;font-weight:600;padding:6px 13px;border-radius:999px;cursor:pointer;
+}
+.pill.active{background:var(--ink);color:#F8F2E2;border-color:var(--ink)}
+.layer-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(max-width:900px){.layer-grid{grid-template-columns:1fr}}
+.layer-card{border:1px solid var(--line);border-radius:14px;background:var(--card);padding:15px 17px;box-shadow:var(--shadow)}
+.layer-head{display:flex;align-items:center;gap:8px}
+.layer-head h4{font-family:var(--serif);font-size:17px;margin:0;flex:1}
+.layer-meta{font-size:11.5px;color:var(--muted);margin:3px 0 8px}
+.mini-band{display:flex;gap:3px;margin:6px 0 12px}
+.mini-band span{height:7px;border-radius:2px;background:var(--gold-soft)}
+.mini-band span:nth-child(2){background:#CDB37A}
+.mini-band span:nth-child(3){background:#9C8352}
+.mini-band span:nth-child(4){background:#6F6247}
+.layer-cols{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:640px){.layer-cols{grid-template-columns:1fr}}
+.bayes-tabs{display:flex;gap:6px;margin:8px 0 10px}
+.study-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(max-width:900px){.study-grid{grid-template-columns:1fr}}
+.study{border:1px solid var(--line);border-radius:14px;background:var(--card);padding:17px 19px;box-shadow:var(--shadow)}
+.study .year{font-size:10.5px;letter-spacing:.18em;color:var(--gold);font-weight:700}
+.study h4{font-family:var(--serif);font-size:17px;line-height:1.4;margin:5px 0 3px}
+.study .cite{font-size:11.5px;color:var(--muted);margin-bottom:9px}
+.study .method{font-size:12.5px;margin:0 0 9px;color:#4D4434}
+.study ul{margin:4px 0 8px;padding-left:18px;font-size:12.5px}
+.study li{margin:2px 0}
+.study .kv{font-size:10.5px;letter-spacing:.12em;font-weight:700;margin:8px 0 3px}
+.study .kv.ok{color:var(--green)} .study .kv.no{color:var(--c)}
+.refs{font-size:12px;color:var(--muted);line-height:1.9}
+.refs li{margin:3px 0}
+footer{
+  position:relative;z-index:1;max-width:1240px;margin:0 auto;padding:24px 28px 60px;
+  border-top:1px solid var(--line);color:var(--muted);font-size:12px;
+}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.links a{font-size:11.5px;border:1px solid var(--line);border-radius:999px;padding:3px 10px;background:#FBF7EC;border-bottom:1px solid var(--line)}
+.links a:hover{border-color:var(--gold);color:var(--gold)}
+</style>
+</head>
+<body>
+<header class="masthead">
+  <div class="kicker">HONGLOUMENG · SOCIAL NETWORK ANALYSIS</div>
+  <h1>人物网络的多维分析台</h1>
+  <p class="lede">关系强度 v3.1 · 后四十回独立对照 · 脂批历时分层 · 外部研究参照</p>
+  <div class="meta">
+    <span>前八十回 · 庚辰本正文与脂批</span>
+    <span>120 回汇校本 · 81–120 独立层</span>
+    <span>80 人固定表 · seed 20261212</span>
+    <span>2026-12-15</span>
+  </div>
+</header>
+
+<nav class="tabs"><div class="tabs-inner" id="tabs">
+  <button class="tab active" data-panel="rel">关系强度 v3.1</button>
+  <button class="tab" data-panel="cont">后四十回</button>
+  <button class="tab" data-panel="layers">脂批分层</button>
+  <button class="tab" data-panel="lit">外部研究</button>
+</div></nav>
+
+<main>
+  <!-- ================= 关系强度 v3.1 ================= -->
+  <section id="panel-rel" class="panel active">
+    <div class="section-head">
+      <span class="eyebrow">01 · RELATION MODEL</span>
+      <h2>从“共现次数”到多分量关系强度</h2>
+      <p>先把同一段里的重复提及压成单元级互动，再按事件类型、重力残差、跨章持续性、类型多样性、场景共现与方向互惠合成关系强度。共现次数仍然保留，但只作为证据量的一项输入。</p>
+    </div>
+    <div class="grid g4" id="rel-kpis"></div>
+    <div class="card formula">
+      <b>关系强度公式</b><br>
+      <code>relation_strength = log1p(type_weighted) × (0.35 + 0.30·spec01 + 0.10·persist01 + 0.10·diversity01 + 0.10·scene01 + 0.05·mutuality)</code>
+      <div class="note">类型权重：對話 1.0 · 衝突 1.5 · 贈予/傳話 1.4 · 幫助/合作 1.8。重力零模型 <code>e_ij = a_i a_j / T</code>，<code>spec01 = 0.5 + 0.5·tanh(shrink/2)</code>，<code>ALPHA=0.5</code>、<code>SHRINK_K=3.0</code>；组内互动再乘 0.5 阻尼。权重的意义是“同一段内谁与谁发生了可类型化的互动”，不是把事件简单相加。</div>
+    </div>
+
+    <div class="section-head sub"><h3>30-seed 共识社群</h3><p>Louvain 在 30 次随机种子下取 medoid；6 群规模 [23, 18, 17, 11, 10, 1]，模块度 0.2636，权重置换 p=0.005。与固定人物表的 MGKS 基线社群相比 ARI 0.4932、NMI 0.5889——主干保留（榮府內務與長輩、大觀園女兒與薛家、怡紅院與近侍、榮府宗法與外官），单例为張華；把少于 4 人的小群并入最近社群后为 5 群 [22, 20, 16, 12, 10]。注：v3.1 全量 LLM 读原文复核并统一口径后，与 v3.0 的社群 ARI 0.7212（阈值 0.7，刚过闸）。</p></div>
+    <div class="comm-grid" id="rel-communities"></div>
+
+    <div class="section-head sub"><h3>Top 60 关系边</h3><p>“较原始排名”= 原始事件数排名 − 综合强度排名；正值为综合模型上调，负值为下调。小样本、单回爆发的关系会被重力残差与持续性压低。</p></div>
+    <div class="toolbar"><label>搜索人物对</label><input type="search" data-search="rel-edges-table" placeholder="输入人物名，如 黛玉 / 襲人"></div>
+    <div class="table-wrap">
+      <table id="rel-edges-table">
+        <thead><tr>
+          <th data-kind="num">综合排名</th><th>人物对</th><th data-kind="num">原始事件</th>
+          <th data-kind="num">类型加权</th><th data-kind="num">专属 spec01</th>
+          <th data-kind="num">持续回</th><th data-kind="num">场景</th>
+          <th data-kind="num">关系强度</th><th data-kind="num">较原始排名</th>
+        </tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <div class="section-head sub"><h3>稳定性与时序验证</h3><p>拆分后共同边上计算 Spearman；时序验证用 1–60 回训练、61–80 回正负例，比较四种打分。AUC 只说明“能否把后段更强的关系排在前面”，不说明绝对强度可预测。</p></div>
+    <div class="two-col">
+      <div class="table-wrap" style="max-height:none">
+        <table id="rel-stability-table">
+          <thead><tr><th>拆分</th><th data-kind="num">共同边</th><th data-kind="num">原始 ρ</th><th data-kind="num">类型加权 ρ</th><th data-kind="num">综合 ρ</th><th data-kind="num">top20 重合</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <div class="card" id="rel-auc"></div>
+    </div>
+
+    <div class="section-head sub"><h3>分类型网络</h3><p>把边拆到四种事件类型后，社群结构差异很大：對話层接近整体图（389 边、6 群、模块度 0.302），衝突层碎裂成 36 个小组（模块度 0.536），贈予/傳話 88 边、30 群（0.421），幫助/合作仅 33 边，样本最少，只作参考。</p></div>
+    <div class="type-grid" id="rel-types"></div>
+
+    <div class="section-head sub"><h3>专属性、排名变动与证据置信度</h3><p>专属性高不等于关系持久：柳湘蓮—薛蟠 spec01=0.865、persist01=0.25，只在 2 回出现（32 条事件占该对 64%）。反过来，賈寶玉—藕官这类低频关系会被重力残差与专属性分量压到队尾（原始排名 176 → 综合 339）。</p></div>
+    <div class="two-col">
+      <div class="card"><h4>专属性 Top（spec01）</h4><table class="mini-table" id="rel-spec-table"><thead><tr><th>人物对</th><th data-kind="num">原始</th><th data-kind="num">spec01</th><th data-kind="num">持续回</th><th data-kind="num">强度</th></tr></thead><tbody></tbody></table></div>
+      <div class="card"><h4>排名下调最多（综合 vs 原始）</h4><table class="mini-table" id="rel-movers-table"><thead><tr><th>人物对</th><th data-kind="num">原始排名</th><th data-kind="num">综合排名</th><th data-kind="num">变化</th><th data-kind="num">强度</th></tr></thead><tbody></tbody></table></div>
+    </div>
+
+    <div class="section-head sub"><h3>弱连接桥接（Granovetter）</h3><p>跨社群、且原始事件数不超过全集的中位数者视为弱连接候选，按专属性 spec01 排序。理论预期是低频跨群边更容易携带圈层外信息；这里只是候选清单，不主张信息流已被证实。</p></div>
+    <div class="two-col">
+      <div class="card"><h4>跨社群弱连接 Top 8</h4><table class="mini-table" id="rel-bridges-table"><thead><tr><th>人物对</th><th>社群跨度</th><th data-kind="num">原始</th><th data-kind="num">spec01</th><th data-kind="num">强度</th></tr></thead><tbody></tbody></table></div>
+      <div class="card" id="rel-bridge-note"></div>
+    </div>
+
+    <div class="section-head sub"><h3>受话判定 v3 → v3.1（全量 LLM 读原文复核与统一口径）</h3><p>v3.1 以试点式 LLM 读原文复核规则层全部 6,694 条源事件（按句组 2,455 组、57 批），取代 v3.0 只覆盖 2,714 条 needs_llm 残差的合并层；统一 group_pronoun、非名册受话、多人受话口径，并重标定 needs_llm（= LLM 复核后仍未解决）。下表以 v3.0 冻结基线与 v2 冻结基线作双重守门：v3→v3.1 边权 ρ 与社群 ARI 均过阈（阈值 0.8 / 0.7）；v2→v3.1 边权过阈、社群 ARI 不过，与 v2→v3.0 历史结果同型——主干稳定，社群边界已重组。</p></div>
+    <div class="grid g4" id="v31-kpis"></div>
+    <div class="two-col">
+      <div class="table-wrap" style="max-height:none">
+        <table id="v31-gate-table">
+          <thead><tr><th>指标</th><th data-kind="num">v3 → v3.1</th><th data-kind="num">v2 → v3.1</th><th data-kind="num">v2 → v3.0</th><th>阈值 / 判读</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <div class="card" id="v31-eval"></div>
+    </div>
+    <div class="card" id="v31-audit" style="margin-top:12px"></div>
+
+    <div class="section-head sub"><h3>人工复核回交（118/118，2026-12-15；v3.1 设计依据）</h3><p>人工逐条复核 118 条定向样本（争议 73 / 抽检 20 / 边界 25）：51 条确认“v3 与试点 LLM 一致正确”、51 条选试点 LLM、7 条选 v3 规则层、9 条自填。复核发现 needs_llm=False 子集规则/生产层精确率仅 61.5%、而试点 LLM 92.3%——这直接促成了 v3.1 的全量 LLM 读原文复核。复核包展示的是 LLM 生产合并前的规则层与试点 LLM；且该样本为定向抽样，不能当作全语料准确率。</p></div>
+    <div class="grid g4" id="hr-kpis"></div>
+    <div class="two-col">
+      <div class="table-wrap" style="max-height:none">
+        <table id="hr-table">
+          <thead><tr><th>候选判定</th><th data-kind="num">全体 118（精确）</th><th data-kind="num">争议 73</th><th data-kind="num">抽检 20</th><th data-kind="num">边界 25</th><th data-kind="num">F1（元素级）</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <div class="card" id="hr-note"></div>
+    </div>
+
+    <div class="callout" id="rel-confidence"></div>
+  </section>
+
+  <!-- ================= 后四十回 ================= -->
+  <section id="panel-cont" class="panel">
+    <div class="section-head">
+      <span class="eyebrow">02 · CONTINUATION</span>
+      <h2>后四十回：独立层，不并入前八十回</h2>
+      <p>语料是维基文库 120 回汇校本：前八十回以庚辰本为底本，后四十回以程甲本为底本。因此同时抽取“程本 1–80”作版本控制，把“续书差异”与“版本差异”分开。人物表固定为现有 80 人，保证可比。</p>
+    </div>
+    <div class="grid g4" id="cont-kpis"></div>
+    <div class="callout"><b>版本控制结果：</b>程本 1–80 与现有庚辰 1–80 逐字相同（仅第 14 回 13 处异体字），4,813 事件、435 边、Spearman 1.0、ARI 1.0。因此 81–120 的差异不能归因于“换底本”本身，但仍同时包含续作者文风与程甲本编辑层，不能单独识别作者。三个范围统一使用受话判定 v3 规则层事件（与前版一致、可复现），与主层 v3.1 的全量 LLM 层口径不同，不可混用。</div>
+
+    <div class="section-head sub"><h3>事件类型构成：分带比较</h3><p>每 20 回一带，堆叠条按事件占比。前八十回衝突占比 1.8–3.2%；81–100 降到 1.0%，101–120 回到 1.9%；幫助/合作在 101–120 升到 1.7%。类型整体仍以對話为绝对主体（92.8–95.5%），百分比变化应看作弱信号。</p></div>
+    <div class="band-legend">
+      <span><i style="background:#365E7D"></i>對話</span>
+      <span><i style="background:#A3453A"></i>衝突</span>
+      <span><i style="background:#B98E2F"></i>贈予/傳話</span>
+      <span><i style="background:#5E7D5A"></i>幫助/合作</span>
+    </div>
+    <div class="band-chart" id="cont-bands"></div>
+
+    <div class="section-head sub"><h3>人物排名：前八十回 vs 81–120</h3><p>默认按 81–120 加权度排名。排名变化 = 1–80 排名 − 81–120 排名，正值为续书层相对上升。未在 81–120 出现的人物度为 0、排名 80。搜索可快速定位单个人物。</p></div>
+    <div class="toolbar"><label>搜索人物</label><input type="search" data-search="cont-char-table" placeholder="输入人物名，如 賈政 / 香菱"></div>
+    <div class="table-wrap">
+      <table id="cont-char-table">
+        <thead><tr>
+          <th>人物</th><th data-kind="num">1–80 度</th><th data-kind="num">1–80 排名</th>
+          <th data-kind="num">81–120 度</th><th data-kind="num">81–120 排名</th>
+          <th data-kind="num">活跃回</th><th data-kind="num">每回强度</th>
+          <th data-kind="num">排名变化</th><th>81–120 社群</th>
+        </tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <div class="section-head sub"><h3>81–120 的社群划分</h3><p>在同一 80 人表、同一事件管线上重跑 Louvain。大观园女儿群仍在，但怡紅院与长辈/宗法群合并成“榮府內務”，宁府管家轴弱化，出现大量单例——这是“大观园圈解体”的直接表现。</p></div>
+    <div class="comm-grid" id="cont-communities"></div>
+
+    <div class="section-head sub"><h3>强边与上升边</h3><p>左表为 81–120 事件数最高的 15 对；右表为“1–80 与 81–120 都出现、但 81–120 每回强度比最高”的共同边。每回强度比做了 +1 平滑，低基数对的比值会被放大，只作方向提示。</p></div>
+    <div class="two-col">
+      <div class="card"><h4>81–120 Top 15 边</h4><div class="table-wrap" style="max-height:none"><table id="cont-top-edges"><thead><tr><th>人物对</th><th data-kind="num">事件数</th></tr></thead><tbody></tbody></table></div></div>
+      <div class="card"><h4>共同边中上升最快</h4><div class="table-wrap" style="max-height:none"><table id="cont-risers"><thead><tr><th>人物对</th><th data-kind="num">1–80</th><th data-kind="num">81–120</th><th data-kind="num">每回强度比</th></tr></thead><tbody></tbody></table></div></div>
+    </div>
+
+    <div class="section-head sub"><h3>边界与误读警告</h3></div>
+    <div class="callout warn" id="cont-warnings"></div>
+  </section>
+
+  <!-- ================= 脂批分层 ================= -->
+  <section id="panel-layers" class="panel">
+    <div class="section-head">
+      <span class="eyebrow">03 · COMMENT LAYERS</span>
+      <h2>脂批的版本层、批型层与同回目带控制</h2>
+      <p>脂批不是同质语料：甲戌、庚辰、蒙府对应不同抄本；双行夹批、侧批、眉批、回前总批是不同文本层次。这里检验 NCAG 与“批语提及率”在这些层之间是否稳定，并用同回目带控制版本与回目位置的混淆。</p>
+    </div>
+    <div class="grid g4" id="layer-kpis"></div>
+
+    <div class="section-head sub"><h3>分层构成与端点</h3><p>切换版本层/批型层，查看各层的批语量、覆盖回数、人物数与 top/bottom 端点。端点为该层内部 NCAG 的上下各 8 人（小样本层不足 16 人时 bottom 为空）。</p></div>
+    <div class="layer-toggle">
+      <button class="pill active" data-layer-mode="version">版本层</button>
+      <button class="pill" data-layer-mode="position">批型层</button>
+    </div>
+    <div class="layer-grid" id="layer-cards"></div>
+
+    <div class="section-head sub"><h3>层间稳定性</h3><p>只比较两层都达到样本门槛的人物。`rate ρ` 是批语提及率相关，`NCAG ρ` 是关注差异相关，`top8 Jaccard` 是端点名单重合。注意：提及率一致不等于 NCAG 一致——21–40 带庚辰 vs 蒙府 rate ρ=0.854，但 NCAG ρ 只有 0.331。</p></div>
+    <div class="table-wrap">
+      <table id="layer-stability-table">
+        <thead><tr><th>层对</th><th data-kind="num">共同人物</th><th data-kind="num">rate ρ</th><th data-kind="num">NCAG ρ</th><th data-kind="num">top8 Jaccard</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <div class="section-head sub"><h3>同回目带控制</h3><p>甲戌本集中在前二十回，版本层与回目位置高度混淆。把比较限制在同一 20 回带内，才能把“版本差异”从“前后期差异”里分出来。</p></div>
+    <div class="table-wrap">
+      <table id="layer-band-table">
+        <thead><tr><th>回目带</th><th>层对</th><th data-kind="num">共同人物</th><th data-kind="num">rate ρ</th><th data-kind="num">NCAG ρ</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <div class="section-head sub"><h3>Beta-Binomial 收缩后的端点</h3><p>小样本层的极端 NCAG 主要由低机会量造成。以 Beta(prior_mean, prior_strength=20) 收缩后的后验率重算 NCAG，并同时看原始 NCAG 与收缩 NCAG 的排名变化。</p></div>
+    <div class="bayes-tabs">
+      <button class="pill active" data-bayes="top">高关注 Top 10</button>
+      <button class="pill" data-bayes="bottom">低关注 Bottom 10</button>
+    </div>
+    <div class="table-wrap">
+      <table id="bayes-table">
+        <thead><tr><th data-kind="num">#</th><th>人物</th><th data-kind="num">批语</th><th data-kind="num">机会</th><th data-kind="num">后验率</th><th data-kind="num">原 NCAG</th><th data-kind="num">收缩 NCAG</th><th data-kind="num">Δ排名</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <div class="callout warn" id="layer-caveats"></div>
+  </section>
+
+  <!-- ================= 外部研究 ================= -->
+  <section id="panel-lit" class="panel">
+    <div class="section-head">
+      <span class="eyebrow">04 · EXTERNAL LITERATURE</span>
+      <h2>外部研究：方法、结论与“无金标”边界</h2>
+      <p>检索中英文期刊论文、开放获取论文与公开数据集后确认：没有可逐条对照的《红楼梦》人物关系标注。外部研究因此只作理论/结论参照，不作精度基准。</p>
+    </div>
+    <div class="callout" id="lit-boundary"></div>
+    <div class="section-head sub"><h3>四篇关键参照</h3></div>
+    <div class="study-grid" id="lit-studies"></div>
+
+    <div class="section-head sub"><h3>与 Fan &amp; Li (2022) 的口径对照</h3><p>两边的“社群”不是同一种切分，规模与召回口径也不同；只比较设计维度，不比较数值。</p></div>
+    <div class="table-wrap">
+      <table id="lit-compare">
+        <thead><tr><th>维度</th><th>Fan &amp; Li 2022</th><th>本项目</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <div class="section-head sub"><h3>外部研究没有回答、本项目可以回答的问题</h3></div>
+    <div class="grid g2" id="lit-questions"></div>
+
+    <div class="section-head sub"><h3>参考文献</h3></div>
+    <div class="card refs" id="lit-refs"></div>
+  </section>
+</main>
+
+<footer>
+  <div>数据与结果文件：关系模型 <a href="../results/wide/relation_model/relation_summary.json">relation_summary.json</a> · 后四十回 <a href="../results/continuation/continuation_summary.json">continuation_summary.json</a> · 脂批分层 <a href="../results/wide/comment_layers/comment_layers.json">comment_layers.json</a></div>
+  <div class="links">
+    <a href="../报告/关系强度_v2_多分量模型.md">关系强度多分量模型报告</a>
+    <a href="../报告/后四十回模式对照.md">后四十回模式对照</a>
+    <a href="../报告/脂批分层与NCAG稳健性.md">脂批分层与 NCAG 稳健性</a>
+    <a href="../报告/外部研究对照_理论支撑.md">外部研究对照</a>
+    <a href="../报告/人物关系图算法评估与改进建议.md">算法评估与改进建议</a>
+    <a href="../README.md">README</a>
+    <a href="mgks_explorer.html">MGKS 交互浏览器</a>
+    <a href="annotation_events.html">200 条事件标注</a>
+  </div>
+  <div style="margin-top:14px">单文件离线页面 · 数据由 scripts/21_build_analysis_page.py 生成 · 随机种子 20261212</div>
+</footer>
+
+<script>
+const DATA = {"meta":{"date":"2026-12-17","n_characters":80,"n_events":4953,"n_pairs":401,"seed":20261212},"rel":{"meta":{"n_pairs":401,"n_events":4953,"formula":"relation_strength = log1p(type_weighted) × (0.35 + 0.30·spec01 + 0.10·persist01 + 0.10·diversity01 + 0.10·scene01 + 0.05·mutuality)","type_weights":{"對話":1.0,"衝突":1.5,"贈予/傳話":1.4,"幫助/合作":1.8},"alpha":0.5,"shrink_k":3.0,"group_damp":0.5,"seed":20261212},"type_counts":{"對話":4610,"贈予/傳話":140,"幫助/合作":49,"衝突":154},"concentration":{"raw_events":{"gini":0.6654,"top10_share":0.2742,"top20_share":0.3893},"type_weighted":{"gini":0.6263,"top10_share":0.2678,"top20_share":0.3854},"relation_strength":{"gini":0.326,"top10_share":0.0763,"top20_share":0.1383}},"temporal":{"n_pos":82,"n_neg":220,"auc_raw_events":0.7362,"auc_type_weighted":0.7442,"auc_spec01":0.5565,"auc_relation_strength":0.7416},"community":{"consensus":{"n_communities":7,"sizes":[27,18,16,11,6,1,1],"modularity":0.2736,"n_runs":30,"pairwise_ari_mean":0.5461,"pairwise_ari_min":0.2452,"medoid_mean_ari":0.6444,"medoid_index":11},"significance":{"observed_modularity":0.2736,"null_mean":0.23,"null_sd":0.0154,"p_weight_perm":0.002,"n_perm":1000},"ari_vs_baseline":0.4681,"nmi_vs_baseline":0.5602},"community_rosters":[{"label":1,"size":27,"members":["王熙鳳","賈母","王夫人","賈惜春","賈璉","賈政","賈珍","尤氏","邢夫人","秦可卿","賈赦","賈蓉","賈薔","賈瑞","賈蘭","賈敬","賈元春","尤二姐","尤三姐","秋桐","齡官","王善保家的","賴大","北靜王","興兒","張道士","王太醫"],"title":"榮府內務與長輩"},{"label":0,"size":18,"members":["林黛玉","薛寶釵","史湘雲","妙玉","香菱","薛蟠","薛姨媽","紫鵑","薛寶琴","邢岫煙","夏金桂","寶蟾","藕官","鶯兒","雪雁","馮紫英","蔣玉菡","柳湘蓮"],"title":"大觀園女兒與薛家"},{"label":5,"size":16,"members":["賈寶玉","襲人","晴雯","賈芸","秦鍾","小紅","芳官","麝月","秋紋","柳五兒","玉釧兒","彩霞","李嬤嬤","茗煙","李貴","智能兒"],"title":"怡紅院與近侍"},{"label":4,"size":11,"members":["平兒","賈探春","賈迎春","李紈","鴛鴦","劉姥姥","司棋","金釧兒","周瑞家的","林之孝家的","板兒"],"title":"鄉鄰與僕役"},{"label":2,"size":6,"members":["趙姨娘","賈環","賈雨村","甄士隱","彩雲","馬道婆"],"title":"其他"},{"label":3,"size":1,"members":["巧姐"],"title":"單例"},{"label":6,"size":1,"members":["張華"],"title":"單例"}],"edges":[{"a":"賈寶玉","b":"林黛玉","raw":342,"tw":222.5,"spec":0.725,"persist":37,"scene":22,"strength":4.461,"rank":1,"rank_raw":1,"change":0},{"a":"賈寶玉","b":"襲人","raw":257,"tw":179.26,"spec":0.748,"persist":32,"scene":8,"strength":4.206,"rank":2,"rank_raw":2,"change":0},{"a":"賈母","b":"王熙鳳","raw":138,"tw":93.82,"spec":0.703,"persist":25,"scene":20,"strength":3.57,"rank":3,"rank_raw":3,"change":0},{"a":"平兒","b":"王熙鳳","raw":86,"tw":70.91,"spec":0.756,"persist":19,"scene":4,"strength":3.352,"rank":4,"rank_raw":7,"change":3},{"a":"賈寶玉","b":"晴雯","raw":119,"tw":73.26,"spec":0.741,"persist":17,"scene":4,"strength":3.273,"rank":5,"rank_raw":4,"change":-1},{"a":"林黛玉","b":"史湘雲","raw":82,"tw":63.52,"spec":0.808,"persist":12,"scene":12,"strength":3.273,"rank":6,"rank_raw":8,"change":2},{"a":"薛寶釵","b":"賈寶玉","raw":98,"tw":78.03,"spec":0.569,"persist":23,"scene":17,"strength":3.221,"rank":7,"rank_raw":5,"change":-2},{"a":"賈母","b":"王夫人","raw":52,"tw":45.08,"spec":0.733,"persist":14,"scene":29,"strength":3.143,"rank":8,"rank_raw":17,"change":9},{"a":"薛寶釵","b":"林黛玉","raw":90,"tw":58.87,"spec":0.692,"persist":22,"scene":17,"strength":3.138,"rank":9,"rank_raw":6,"change":-3},{"a":"賈寶玉","b":"賈政","raw":56,"tw":53.17,"spec":0.698,"persist":7,"scene":8,"strength":3.061,"rank":10,"rank_raw":15,"change":5},{"a":"王夫人","b":"王熙鳳","raw":73,"tw":48.47,"spec":0.683,"persist":20,"scene":20,"strength":3.06,"rank":11,"rank_raw":10,"change":-1},{"a":"王熙鳳","b":"尤氏","raw":59,"tw":46.01,"spec":0.757,"persist":9,"scene":9,"strength":3.045,"rank":12,"rank_raw":14,"change":2},{"a":"賈寶玉","b":"麝月","raw":65,"tw":51.59,"spec":0.761,"persist":12,"scene":2,"strength":2.964,"rank":13,"rank_raw":12,"change":-1},{"a":"賈璉","b":"王熙鳳","raw":73,"tw":45.75,"spec":0.736,"persist":9,"scene":10,"strength":2.941,"rank":14,"rank_raw":9,"change":-5},{"a":"賈母","b":"薛姨媽","raw":51,"tw":40.12,"spec":0.801,"persist":14,"scene":9,"strength":2.903,"rank":15,"rank_raw":18,"change":3},{"a":"賈寶玉","b":"賈母","raw":55,"tw":45.18,"spec":0.391,"persist":19,"scene":32,"strength":2.784,"rank":16,"rank_raw":16,"change":0},{"a":"賈寶玉","b":"史湘雲","raw":71,"tw":44.24,"spec":0.572,"persist":13,"scene":10,"strength":2.713,"rank":17,"rank_raw":11,"change":-6},{"a":"賈寶玉","b":"王夫人","raw":46,"tw":33.57,"spec":0.459,"persist":13,"scene":22,"strength":2.623,"rank":18,"rank_raw":24,"change":6},{"a":"賈寶玉","b":"茗煙","raw":62,"tw":35.37,"spec":0.78,"persist":8,"scene":1,"strength":2.599,"rank":19,"rank_raw":13,"change":-6},{"a":"賈母","b":"尤氏","raw":31,"tw":26.29,"spec":0.708,"persist":11,"scene":7,"strength":2.52,"rank":20,"rank_raw":39,"change":19},{"a":"賈母","b":"賈政","raw":35,"tw":22.95,"spec":0.708,"persist":5,"scene":7,"strength":2.503,"rank":21,"rank_raw":29,"change":8},{"a":"林黛玉","b":"紫鵑","raw":29,"tw":25.88,"spec":0.805,"persist":9,"scene":1,"strength":2.452,"rank":22,"rank_raw":41,"change":19},{"a":"薛蟠","b":"薛姨媽","raw":32,"tw":20.71,"spec":0.877,"persist":7,"scene":5,"strength":2.417,"rank":23,"rank_raw":37,"change":14},{"a":"賈璉","b":"平兒","raw":33,"tw":22.64,"spec":0.755,"persist":6,"scene":4,"strength":2.403,"rank":24,"rank_raw":32,"change":8},{"a":"賈蓉","b":"賈珍","raw":22,"tw":19.53,"spec":0.901,"persist":7,"scene":12,"strength":2.401,"rank":25,"rank_raw":57,"change":32},{"a":"平兒","b":"賈探春","raw":36,"tw":26.87,"spec":0.786,"persist":4,"scene":1,"strength":2.378,"rank":26,"rank_raw":28,"change":2},{"a":"李紈","b":"賈探春","raw":22,"tw":21.59,"spec":0.826,"persist":10,"scene":2,"strength":2.354,"rank":27,"rank_raw":58,"change":31},{"a":"晴雯","b":"麝月","raw":32,"tw":23.88,"spec":0.889,"persist":8,"scene":0,"strength":2.348,"rank":28,"rank_raw":36,"change":8},{"a":"劉姥姥","b":"王熙鳳","raw":48,"tw":30.32,"spec":0.742,"persist":5,"scene":0,"strength":2.339,"rank":29,"rank_raw":21,"change":-8},{"a":"薛寶釵","b":"史湘雲","raw":47,"tw":24.98,"spec":0.694,"persist":7,"scene":11,"strength":2.336,"rank":30,"rank_raw":22,"change":-8},{"a":"賈寶玉","b":"紫鵑","raw":49,"tw":25.52,"spec":0.665,"persist":6,"scene":2,"strength":2.305,"rank":31,"rank_raw":20,"change":-11},{"a":"薛寶釵","b":"襲人","raw":50,"tw":28.48,"spec":0.604,"persist":7,"scene":1,"strength":2.297,"rank":32,"rank_raw":19,"change":-13},{"a":"晴雯","b":"襲人","raw":25,"tw":21.36,"spec":0.711,"persist":11,"scene":2,"strength":2.263,"rank":33,"rank_raw":51,"change":18},{"a":"賈蓉","b":"王熙鳳","raw":26,"tw":20.78,"spec":0.734,"persist":6,"scene":4,"strength":2.235,"rank":34,"rank_raw":49,"change":15},{"a":"賈寶玉","b":"芳官","raw":32,"tw":22.93,"spec":0.694,"persist":5,"scene":1,"strength":2.213,"rank":35,"rank_raw":34,"change":-1},{"a":"賈寶玉","b":"賈探春","raw":46,"tw":27.21,"spec":0.49,"persist":12,"scene":6,"strength":2.193,"rank":36,"rank_raw":23,"change":-13},{"a":"賈璉","b":"尤二姐","raw":26,"tw":15.78,"spec":0.881,"persist":4,"scene":4,"strength":2.168,"rank":37,"rank_raw":48,"change":11},{"a":"賈寶玉","b":"秦鍾","raw":28,"tw":19.52,"spec":0.751,"persist":5,"scene":5,"strength":2.146,"rank":38,"rank_raw":44,"change":6},{"a":"薛寶釵","b":"賈探春","raw":24,"tw":19.65,"spec":0.667,"persist":9,"scene":6,"strength":2.144,"rank":39,"rank_raw":52,"change":13},{"a":"賈寶玉","b":"王熙鳳","raw":46,"tw":30.9,"spec":0.253,"persist":11,"scene":17,"strength":2.141,"rank":40,"rank_raw":25,"change":-15},{"a":"平兒","b":"襲人","raw":33,"tw":22.58,"spec":0.626,"persist":9,"scene":1,"strength":2.129,"rank":41,"rank_raw":33,"change":-8},{"a":"賈母","b":"劉姥姥","raw":35,"tw":23.18,"spec":0.747,"persist":4,"scene":0,"strength":2.1,"rank":42,"rank_raw":30,"change":-12},{"a":"薛寶釵","b":"薛姨媽","raw":28,"tw":18.98,"spec":0.698,"persist":7,"scene":5,"strength":2.077,"rank":43,"rank_raw":43,"change":0},{"a":"柳湘蓮","b":"薛蟠","raw":36,"tw":14.03,"spec":0.902,"persist":2,"scene":2,"strength":2.064,"rank":44,"rank_raw":27,"change":-17},{"a":"賈珍","b":"尤氏","raw":15,"tw":13.84,"spec":0.793,"persist":4,"scene":8,"strength":2.045,"rank":45,"rank_raw":82,"change":37},{"a":"王熙鳳","b":"邢夫人","raw":17,"tw":15.54,"spec":0.693,"persist":5,"scene":7,"strength":2.043,"rank":46,"rank_raw":72,"change":26},{"a":"林黛玉","b":"香菱","raw":27,"tw":16.54,"spec":0.736,"persist":3,"scene":1,"strength":2.042,"rank":47,"rank_raw":45,"change":-2},{"a":"賈璉","b":"賈蓉","raw":19,"tw":13.09,"spec":0.814,"persist":3,"scene":8,"strength":2.012,"rank":48,"rank_raw":64,"change":16},{"a":"秦可卿","b":"王熙鳳","raw":19,"tw":14.78,"spec":0.817,"persist":2,"scene":2,"strength":1.993,"rank":49,"rank_raw":67,"change":18},{"a":"賈珍","b":"賈政","raw":13,"tw":13.15,"spec":0.801,"persist":3,"scene":4,"strength":1.991,"rank":50,"rank_raw":91,"change":41},{"a":"賈母","b":"鴛鴦","raw":27,"tw":18.72,"spec":0.693,"persist":5,"scene":0,"strength":1.986,"rank":51,"rank_raw":46,"change":-5},{"a":"平兒","b":"鴛鴦","raw":32,"tw":16.28,"spec":0.756,"persist":2,"scene":0,"strength":1.961,"rank":52,"rank_raw":35,"change":-17},{"a":"薛寶釵","b":"王夫人","raw":28,"tw":15.19,"spec":0.546,"persist":5,"scene":10,"strength":1.942,"rank":53,"rank_raw":42,"change":-11},{"a":"賈母","b":"賈珍","raw":19,"tw":14.94,"spec":0.656,"persist":4,"scene":8,"strength":1.906,"rank":54,"rank_raw":65,"change":11},{"a":"王熙鳳","b":"周瑞家的","raw":16,"tw":16.15,"spec":0.658,"persist":4,"scene":0,"strength":1.879,"rank":55,"rank_raw":77,"change":22},{"a":"劉姥姥","b":"周瑞家的","raw":19,"tw":14.28,"spec":0.856,"persist":2,"scene":0,"strength":1.852,"rank":56,"rank_raw":66,"change":10},{"a":"李紈","b":"王熙鳳","raw":20,"tw":14.74,"spec":0.545,"persist":3,"scene":6,"strength":1.828,"rank":57,"rank_raw":62,"change":5},{"a":"夏金桂","b":"薛蟠","raw":12,"tw":10.16,"spec":0.879,"persist":1,"scene":2,"strength":1.825,"rank":58,"rank_raw":99,"change":41},{"a":"賈瑞","b":"王熙鳳","raw":31,"tw":14.97,"spec":0.805,"persist":2,"scene":0,"strength":1.825,"rank":59,"rank_raw":40,"change":-19},{"a":"林黛玉","b":"李紈","raw":19,"tw":14.08,"spec":0.577,"persist":7,"scene":6,"strength":1.813,"rank":60,"rank_raw":63,"change":3}],"bridges":{"median_raw":4.0,"n_cross":210,"n_weak_cross":117,"items":[{"a":"芳官","b":"趙姨娘","ca":5,"cb":2,"ca_title":"怡紅院與近侍","cb_title":"其他","raw":4,"spec":0.775,"strength":1.246},{"a":"邢夫人","b":"賈迎春","ca":1,"cb":4,"ca_title":"榮府內務與長輩","cb_title":"鄉鄰與僕役","raw":4,"spec":0.718,"strength":1.106},{"a":"金釧兒","b":"王夫人","ca":4,"cb":1,"ca_title":"鄉鄰與僕役","cb_title":"榮府內務與長輩","raw":3,"spec":0.714,"strength":1.13},{"a":"彩霞","b":"賈環","ca":5,"cb":2,"ca_title":"怡紅院與近侍","cb_title":"其他","raw":3,"spec":0.677,"strength":0.728},{"a":"賈惜春","b":"周瑞家的","ca":1,"cb":4,"ca_title":"榮府內務與長輩","cb_title":"鄉鄰與僕役","raw":3,"spec":0.668,"strength":0.831},{"a":"智能兒","b":"周瑞家的","ca":5,"cb":4,"ca_title":"怡紅院與近侍","cb_title":"鄉鄰與僕役","raw":3,"spec":0.665,"strength":0.723},{"a":"賈瑞","b":"李貴","ca":1,"cb":5,"ca_title":"榮府內務與長輩","cb_title":"怡紅院與近侍","raw":2,"spec":0.646,"strength":0.67},{"a":"鶯兒","b":"玉釧兒","ca":0,"cb":5,"ca_title":"大觀園女兒與薛家","cb_title":"怡紅院與近侍","raw":2,"spec":0.643,"strength":0.669}]},"stability":[{"split":"奇偶回拆分","n":137,"rho_raw":0.4825,"rho_tw":0.5522,"rho_rel":0.5384,"top20":11},{"split":"1–40 vs 41–80","n":100,"rho_raw":0.529,"rho_tw":0.5033,"rho_rel":0.4885,"top20":12}],"type_layers":{"對話":{"n_edges":377,"n_communities":9,"modularity":0.3133,"top_edges":[{"pair":["賈寶玉","林黛玉"],"weight":195.1},{"pair":["賈寶玉","襲人"],"weight":145.93},{"pair":["賈母","王熙鳳"],"weight":88.82}]},"衝突":{"n_edges":82,"n_communities":34,"modularity":0.5645,"top_edges":[{"pair":["賈寶玉","襲人"],"weight":16.04},{"pair":["賈寶玉","林黛玉"],"weight":15.0},{"pair":["賈寶玉","賈政"],"weight":13.5}]},"贈予/傳話":{"n_edges":82,"n_communities":34,"modularity":0.436,"top_edges":[{"pair":["賈寶玉","林黛玉"],"weight":7.0},{"pair":["賈母","王夫人"],"weight":7.0},{"pair":["賈寶玉","晴雯"],"weight":6.09}]},"幫助/合作":{"n_edges":34,"n_communities":55,"modularity":0.5279,"top_edges":[{"pair":["賈寶玉","襲人"],"weight":12.6},{"pair":["賈寶玉","林黛玉"],"weight":5.4},{"pair":["平兒","王熙鳳"],"weight":4.22}]}},"top_specific":[{"pair":["柳湘蓮","薛蟠"],"raw_events":36,"type_weighted":14.03,"spec01":0.902,"persist":2,"scene_shared":2,"relation_strength":2.064},{"pair":["賈蓉","賈珍"],"raw_events":22,"type_weighted":19.53,"spec01":0.901,"persist":7,"scene_shared":12,"relation_strength":2.401},{"pair":["馬道婆","趙姨娘"],"raw_events":22,"type_weighted":9.11,"spec01":0.89,"persist":1,"scene_shared":0,"relation_strength":1.57},{"pair":["晴雯","麝月"],"raw_events":32,"type_weighted":23.88,"spec01":0.889,"persist":8,"scene_shared":0,"relation_strength":2.348},{"pair":["賈璉","尤二姐"],"raw_events":26,"type_weighted":15.78,"spec01":0.881,"persist":4,"scene_shared":4,"relation_strength":2.168},{"pair":["賈雨村","甄士隱"],"raw_events":11,"type_weighted":7.59,"spec01":0.879,"persist":1,"scene_shared":0,"relation_strength":1.451},{"pair":["夏金桂","薛蟠"],"raw_events":12,"type_weighted":10.16,"spec01":0.879,"persist":1,"scene_shared":2,"relation_strength":1.825},{"pair":["薛蟠","薛姨媽"],"raw_events":32,"type_weighted":20.71,"spec01":0.877,"persist":7,"scene_shared":5,"relation_strength":2.417},{"pair":["夏金桂","香菱"],"raw_events":15,"type_weighted":8.94,"spec01":0.871,"persist":2,"scene_shared":1,"relation_strength":1.719},{"pair":["劉姥姥","周瑞家的"],"raw_events":19,"type_weighted":14.28,"spec01":0.856,"persist":2,"scene_shared":0,"relation_strength":1.852},{"pair":["芳官","柳五兒"],"raw_events":8,"type_weighted":6.44,"spec01":0.844,"persist":2,"scene_shared":0,"relation_strength":1.423},{"pair":["賈璉","尤三姐"],"raw_events":10,"type_weighted":9.59,"spec01":0.828,"persist":2,"scene_shared":4,"relation_strength":1.791},{"pair":["尤二姐","尤三姐"],"raw_events":9,"type_weighted":6.39,"spec01":0.828,"persist":3,"scene_shared":3,"relation_strength":1.428},{"pair":["柳湘蓮","尤三姐"],"raw_events":6,"type_weighted":6.25,"spec01":0.826,"persist":2,"scene_shared":1,"relation_strength":1.45},{"pair":["李紈","賈探春"],"raw_events":22,"type_weighted":21.59,"spec01":0.826,"persist":10,"scene_shared":2,"relation_strength":2.354}],"movers":[{"pair":["賈寶玉","劉姥姥"],"raw_events":10,"rank_raw":109,"rank_strength":256,"rank_change":-147,"spec01":0.309,"relation_strength":0.76},{"pair":["柳湘蓮","薛姨媽"],"raw_events":2,"rank_raw":315,"rank_strength":191,"rank_change":124,"spec01":0.641,"relation_strength":0.958},{"pair":["林黛玉","鴛鴦"],"raw_events":8,"rank_raw":135,"rank_strength":248,"rank_change":-113,"spec01":0.399,"relation_strength":0.792},{"pair":["賈璉","鴛鴦"],"raw_events":11,"rank_raw":103,"rank_strength":214,"rank_change":-111,"spec01":0.536,"relation_strength":0.886},{"pair":["賈寶玉","林之孝家的"],"raw_events":8,"rank_raw":131,"rank_strength":241,"rank_change":-110,"spec01":0.432,"relation_strength":0.806},{"pair":["薛寶釵","鴛鴦"],"raw_events":8,"rank_raw":130,"rank_strength":239,"rank_change":-109,"spec01":0.441,"relation_strength":0.81},{"pair":["邢夫人","鴛鴦"],"raw_events":8,"rank_raw":144,"rank_strength":252,"rank_change":-108,"spec01":0.602,"relation_strength":0.771},{"pair":["金釧兒","王夫人"],"raw_events":3,"rank_raw":254,"rank_strength":156,"rank_change":98,"spec01":0.714,"relation_strength":1.13},{"pair":["秋紋","小紅"],"raw_events":2,"rank_raw":319,"rank_strength":227,"rank_change":92,"spec01":0.675,"relation_strength":0.835},{"pair":["賈璉","賈赦"],"raw_events":4,"rank_raw":207,"rank_strength":115,"rank_change":92,"spec01":0.767,"relation_strength":1.373},{"pair":["夏金桂","薛姨媽"],"raw_events":3,"rank_raw":274,"rank_strength":182,"rank_change":92,"spec01":0.678,"relation_strength":1.01},{"pair":["李貴","茗煙"],"raw_events":3,"rank_raw":257,"rank_strength":171,"rank_change":86,"spec01":0.757,"relation_strength":1.052},{"pair":["賈寶玉","邢岫煙"],"raw_events":9,"rank_raw":115,"rank_strength":201,"rank_change":-86,"spec01":0.564,"relation_strength":0.919},{"pair":["賈母","馬道婆"],"raw_events":9,"rank_raw":119,"rank_strength":203,"rank_change":-84,"spec01":0.648,"relation_strength":0.909},{"pair":["賈蓉","尤二姐"],"raw_events":2,"rank_raw":304,"rank_strength":220,"rank_change":84,"spec01":0.632,"relation_strength":0.869}],"confidence":{"n_events":4953,"dist":{"1.0":4953},"low_conf_share":0.0,"known_case":null},"v31":{"layer_counts":{"n_events_all":6800,"n_events_person":4953,"n_events_group":832,"n_events_self":6,"n_events_external":978,"n_events_unresolved":31,"n_events_needs_llm":0,"n_scenes":124,"confidence":{"low":743,"high":5620,"medium":437}},"merge":{"n_rule_events":6694,"n_judged":6694,"n_missing":0,"n_duplicates":0,"n_extra":0,"verdict_counts":{"fix":3096,"keep":3572,"unclear":26},"has_external":600,"multi_recipient_events":128,"group_recipient_events":623,"fix_empty":23},"eval":{"layer":"v3.1","n":179,"strict":0.8436,"selective":0.883,"v2_same":0.6425,"status":{"correct":151,"ambiguous":16,"wrong":22,"missing_actor":5,"external_only":3,"abstain":1,"missing_sentence":2},"by_type":{"對話":{"n":97,"strict":0.9175,"selective":0.9175},"幫助/合作":{"n":16,"strict":0.6875,"selective":0.8462},"衝突":{"n":37,"strict":0.8108,"selective":0.8571},"贈予/傳話":{"n":29,"strict":0.7241,"selective":0.8077}}},"eval_hist_v3":{"n":179,"strict":0.7542,"selective":0.7849,"v2_same":0.6425},"audit":{"seed":20261215,"n":200,"status":{"clear":160,"invalid":37,"unclear":3},"valid_false":37,"unclear":3,"n_clear":160,"v31_match":156,"v31_rate":0.975,"v31_ci95":[0.9375,0.9902],"v30_match":126,"v30_rate":0.7875,"v30_ci95":[0.7178,0.8438],"by_type_v31":{"對話":{"n":154,"match":150,"rate":0.974,"ci95":[0.9351,0.9899]},"幫助/合作":{"n":1,"match":1,"rate":1.0,"ci95":[0.2065,1.0]},"衝突":{"n":3,"match":3,"rate":1.0,"ci95":[0.4385,1.0]},"贈予/傳話":{"n":2,"match":2,"rate":1.0,"ci95":[0.3424,1.0]}},"by_type_v30":{"對話":{"n":154,"match":121,"rate":0.7857,"ci95":[0.7144,0.8432]},"幫助/合作":{"n":1,"match":1,"rate":1.0,"ci95":[0.2065,1.0]},"衝突":{"n":3,"match":3,"rate":1.0,"ci95":[0.4385,1.0]},"贈予/傳話":{"n":2,"match":1,"rate":0.5,"ci95":[0.0945,0.9055]}},"person_subset":{"n":132,"match_any_overlap":132,"match_rate_any_overlap":1.0,"exact_same_set":130,"exact_same_set_rate":0.9848},"direct_same":4832,"direct_common":6694},"cmp_v3_v31":{"events":{"v3":5141,"v32":4953,"delta":-188},"pairs":{"v3":439,"v32":401,"common":365,"only_v3":74,"only_v32":36,"jaccard":0.7684},"edge_spearman":{"relation_strength":0.8971,"raw_events":0.9171,"type_weighted":0.9008},"union_spearman":{"relation_strength":0.8584,"raw_events":0.88,"type_weighted":0.8632},"topk":{"top20_overlap":20,"top20_same_set":true,"top50_overlap":47,"top50_same_set":false,"top100_overlap":87,"top100_same_set":false},"degree_spearman":{"n_nodes":79,"value":0.9848},"community":{"relation_strength":{"ari":0.6262,"nmi":0.727,"sizes_base":[30,21,19,9,1],"sizes_cur":[27,18,16,11,6,1,1]},"type_weighted":{"ari":0.7338,"nmi":0.712,"sizes_base":[29,26,13,11,1],"sizes_cur":[32,23,14,7,2,1,1]}},"gate":{"spearman_relation_strength":0.8971,"ari_relation_strength":0.6262,"thresholds":{"spearman":0.8,"ari":0.7},"spearman_pass":true,"ari_pass":false,"pass":false}},"cmp_v2_v31":{"events":{"v2":7236,"v32":4953,"delta":-2283},"pairs":{"v2":528,"v32":401,"common":377,"only_v2":151,"only_v32":24,"jaccard":0.683},"edge_spearman":{"relation_strength":0.8786,"raw_events":0.9019,"type_weighted":0.8834},"union_spearman":{"relation_strength":0.8249,"raw_events":0.8456,"type_weighted":0.8296},"topk":{"top20_overlap":17,"top20_same_set":false,"top50_overlap":45,"top50_same_set":false,"top100_overlap":85,"top100_same_set":false},"degree_spearman":{"n_nodes":79,"value":0.9808},"community":{"relation_strength":{"ari":0.3869,"nmi":0.5268,"sizes_base":[18,18,17,12,9,5,1],"sizes_cur":[27,18,16,11,6,1,1]},"type_weighted":{"ari":0.7174,"nmi":0.6898,"sizes_base":[32,22,10,8,7,1],"sizes_cur":[32,23,14,7,2,1,1]}},"gate":{"spearman_relation_strength":0.8786,"ari_relation_strength":0.3869,"thresholds":{"spearman":0.8,"ari":0.7},"spearman_pass":true,"ari_pass":false,"pass":false}},"cmp_v2_v3":{"events":{"v2":7236,"v3":5141,"delta":-2095},"pairs":{"v2":528,"v3":439,"common":414,"only_v2":114,"only_v3":25,"jaccard":0.7486},"edge_spearman":{"relation_strength":0.8697,"raw_events":0.9085,"type_weighted":0.8759},"union_spearman":{"relation_strength":0.8411,"raw_events":0.8752,"type_weighted":0.8445},"topk":{"top20_overlap":17,"top20_same_set":false,"top50_overlap":47,"top50_same_set":false,"top100_overlap":84,"top100_same_set":false},"degree_spearman":{"n_nodes":80,"value":0.9882},"community":{"relation_strength":{"ari":0.3479,"nmi":0.4983,"sizes_base":[18,18,17,12,9,5,1],"sizes_cur":[30,21,19,9,1]},"type_weighted":{"ari":0.627,"nmi":0.5969,"sizes_base":null,"sizes_cur":null}},"gate":{"spearman_relation_strength":0.8697,"ari_relation_strength":0.3479,"thresholds":{"spearman":0.8,"ari":0.7},"spearman_pass":true,"ari_pass":false,"pass":false}}},"human_review":{"coverage":{"total_items":118,"answered":118,"unclear":0,"completion_rate":1.0},"choices":{"llm":51,"v3":7,"agree":51,"other":9},"candidates":{"production_v3":{"exact":73,"n":118,"exact_rate":0.6186,"tp":92,"fp":39,"fn":39,"precision":0.7023,"recall":0.7023,"f1":0.7023},"rule_v3":{"exact":58,"n":118,"exact_rate":0.4915,"tp":72,"fp":30,"fn":59,"precision":0.7059,"recall":0.5496,"f1":0.618},"pilot_llm":{"exact":102,"n":118,"exact_rate":0.8644,"tp":113,"fp":6,"fn":18,"precision":0.9496,"recall":0.8626,"f1":0.904},"pre_annotation_truth":{"exact":74,"n":118,"exact_rate":0.6271,"tp":87,"fp":21,"fn":44,"precision":0.8056,"recall":0.6641,"f1":0.728},"v2":{"exact":40,"n":118,"exact_rate":0.339,"tp":48,"fp":70,"fn":83,"precision":0.4068,"recall":0.3664,"f1":0.3855}},"by_category":{"contest":{"n":73,"choices":{"llm":39,"v3":3,"agree":23,"other":8},"exact":{"production_v3":{"exact":39,"rate":0.5342,"f1":0.6115},"rule_v3":{"exact":26,"rate":0.3562,"f1":0.4853},"pilot_llm":{"exact":62,"rate":0.8493,"f1":0.8961},"pre_annotation_truth":{"exact":42,"rate":0.5753,"f1":0.6849},"v2":{"exact":7,"rate":0.0959,"f1":0.1299}}},"spot":{"n":20,"choices":{"agree":17,"llm":2,"v3":1},"exact":{"production_v3":{"exact":17,"rate":0.85,"f1":0.9048},"rule_v3":{"exact":18,"rate":0.9,"f1":0.9302},"pilot_llm":{"exact":19,"rate":0.95,"f1":0.9767},"pre_annotation_truth":{"exact":17,"rate":0.85,"f1":0.9048},"v2":{"exact":17,"rate":0.85,"f1":0.9048}}},"edge":{"n":25,"choices":{"llm":10,"v3":3,"agree":11,"other":1},"exact":{"production_v3":{"exact":17,"rate":0.68,"f1":0.7937},"rule_v3":{"exact":14,"rate":0.56,"f1":0.7037},"pilot_llm":{"exact":21,"rate":0.84,"f1":0.8679},"pre_annotation_truth":{"exact":15,"rate":0.6,"f1":0.7059},"v2":{"exact":16,"rate":0.64,"f1":0.717}}},"all":{"n":118,"choices":{"llm":51,"v3":7,"agree":51,"other":9},"exact":{"production_v3":{"exact":73,"rate":0.6186,"f1":0.7023},"rule_v3":{"exact":58,"rate":0.4915,"f1":0.618},"pilot_llm":{"exact":102,"rate":0.8644,"f1":0.904},"pre_annotation_truth":{"exact":74,"rate":0.6271,"f1":0.728},"v2":{"exact":40,"rate":0.339,"f1":0.3855}}}},"by_event_type":{"對話":{"n":55,"exact":{"production_v3":35,"rule_v3":38,"pilot_llm":46,"pre_annotation_truth":33,"v2":21}},"幫助/合作":{"n":13,"exact":{"production_v3":7,"rule_v3":2,"pilot_llm":12,"pre_annotation_truth":7,"v2":5}},"衝突":{"n":28,"exact":{"production_v3":20,"rule_v3":12,"pilot_llm":23,"pre_annotation_truth":18,"v2":11}},"贈予/傳話":{"n":22,"exact":{"production_v3":11,"rule_v3":6,"pilot_llm":21,"pre_annotation_truth":16,"v2":3}}},"needs_llm":{"true":{"n":66,"choices":{"llm":34,"v3":6,"agree":20,"other":6},"exact":{"production_v3":41,"rule_v3":26,"pilot_llm":54,"pre_annotation_truth":37,"v2":23},"exact_rate":{"production_v3":0.6212,"rule_v3":0.3939,"pilot_llm":0.8182,"pre_annotation_truth":0.5606,"v2":0.3485}},"false":{"n":52,"choices":{"agree":31,"other":3,"llm":17,"v3":1},"exact":{"production_v3":32,"rule_v3":32,"pilot_llm":48,"pre_annotation_truth":37,"v2":17},"exact_rate":{"production_v3":0.6154,"rule_v3":0.6154,"pilot_llm":0.9231,"pre_annotation_truth":0.7115,"v2":0.3269}}},"sensitivity":{"n_evaluable":179,"old_correct":135,"old_strict_accuracy":0.7542,"reviewed_in_evaluable":107,"old_correct_in_reviewed":77,"new_correct_in_reviewed":69,"new_correct":127,"new_strict_accuracy":0.7095,"note":"仅将 107 条复核子集（非随机、含争议/边界/抽检）的成立与否替换为人工裁决，其余 72 条沿用旧口径。"},"customs":[{"rid":"R004","sample_id":"S018","category":"contest","custom":"平儿、王熙凤、贾琏","normalized":["平兒","王熙鳳","賈璉"]},{"rid":"R007","sample_id":"S029","category":"contest","custom":"宝钗、黛玉","normalized":["薛寶釵","林黛玉"]},{"rid":"R011","sample_id":"S042","category":"contest","custom":"王夫人、赵姨娘","normalized":["王夫人","趙姨娘"]},{"rid":"R020","sample_id":"S066","category":"contest","custom":"贾宝玉、袭人","normalized":["賈寶玉","襲人"]},{"rid":"R035","sample_id":"S107","category":"contest","custom":"林之孝家的","normalized":["林之孝家的"]},{"rid":"R038","sample_id":"S113","category":"contest","custom":"众人","normalized":["眾人"]},{"rid":"R044","sample_id":"S127","category":"contest","custom":"李紈","normalized":["李紈"]},{"rid":"R052","sample_id":"S147","category":"contest","custom":"鶯兒","normalized":["鶯兒"]},{"rid":"R100","sample_id":"S048","category":"edge","custom":"贾宝玉","normalized":["賈寶玉"]}]}},"cont":{"meta":{"n_chapters":120,"n_units":2395,"n_events_rule":9994,"characters":80,"edition":"120回汇校本：1–80庚辰本，81–120程甲本","event_layer":"v3.2 统一口径：庚辰1–80 主链终审层 / 程本1–80 复用主链判定 / 81–120 全量 LLM 复核（speaker_v32c）","seed":20261212},"ranges":{"庚辰_1_80":{"n_events":4953,"n_edges":401,"n_communities":8,"sizes":[33,23,10,7,3,2,1,1],"modularity":0.3252,"top_degree":[{"name":"賈寶玉","degree":1732,"active_chapters":68,"degree_per_chapter":25.47},{"name":"王熙鳳","degree":883,"active_chapters":52,"degree_per_chapter":16.98},{"name":"林黛玉","degree":715,"active_chapters":48,"degree_per_chapter":14.9},{"name":"賈母","degree":569,"active_chapters":47,"degree_per_chapter":12.11},{"name":"襲人","degree":515,"active_chapters":46,"degree_per_chapter":11.2},{"name":"薛寶釵","degree":512,"active_chapters":45,"degree_per_chapter":11.38},{"name":"平兒","degree":341,"active_chapters":31,"degree_per_chapter":11.0},{"name":"王夫人","degree":316,"active_chapters":42,"degree_per_chapter":7.52},{"name":"史湘雲","degree":287,"active_chapters":23,"degree_per_chapter":12.48},{"name":"賈璉","degree":246,"active_chapters":18,"degree_per_chapter":13.67}],"type_mix":{"對話":0.9307,"衝突":0.0311,"贈予/傳話":0.0283,"幫助/合作":0.0099}},"程本_1_80":{"n_events":4953,"n_edges":401,"n_communities":8,"sizes":[33,23,10,7,3,2,1,1],"modularity":0.3252,"top_degree":[{"name":"賈寶玉","degree":1732,"active_chapters":68,"degree_per_chapter":25.47},{"name":"王熙鳳","degree":883,"active_chapters":52,"degree_per_chapter":16.98},{"name":"林黛玉","degree":715,"active_chapters":48,"degree_per_chapter":14.9},{"name":"賈母","degree":569,"active_chapters":47,"degree_per_chapter":12.11},{"name":"襲人","degree":515,"active_chapters":46,"degree_per_chapter":11.2},{"name":"薛寶釵","degree":512,"active_chapters":45,"degree_per_chapter":11.38},{"name":"平兒","degree":341,"active_chapters":31,"degree_per_chapter":11.0},{"name":"王夫人","degree":316,"active_chapters":42,"degree_per_chapter":7.52},{"name":"史湘雲","degree":287,"active_chapters":23,"degree_per_chapter":12.48},{"name":"賈璉","degree":246,"active_chapters":18,"degree_per_chapter":13.67}],"type_mix":{"對話":0.9307,"衝突":0.0311,"贈予/傳話":0.0283,"幫助/合作":0.0099}},"程本_81_120":{"n_events":2389,"n_edges":244,"n_communities":24,"sizes":[26,17,10,4,3,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],"modularity":0.3376,"top_degree":[{"name":"賈寶玉","degree":771,"active_chapters":32,"degree_per_chapter":24.09},{"name":"賈母","degree":379,"active_chapters":25,"degree_per_chapter":15.16},{"name":"王熙鳳","degree":357,"active_chapters":26,"degree_per_chapter":13.73},{"name":"王夫人","degree":308,"active_chapters":29,"degree_per_chapter":10.62},{"name":"襲人","degree":306,"active_chapters":27,"degree_per_chapter":11.33},{"name":"林黛玉","degree":288,"active_chapters":16,"degree_per_chapter":18.0},{"name":"賈政","degree":262,"active_chapters":25,"degree_per_chapter":10.48},{"name":"賈璉","degree":224,"active_chapters":27,"degree_per_chapter":8.3},{"name":"薛寶釵","degree":182,"active_chapters":27,"degree_per_chapter":6.74},{"name":"紫鵑","degree":179,"active_chapters":16,"degree_per_chapter":11.19}],"type_mix":{"對話":0.9263,"衝突":0.0121,"贈予/傳話":0.0389,"幫助/合作":0.0226}}},"comparisons":[{"pair":["庚辰_1_80","程本_1_80"],"n_nodes_active_a":78,"n_nodes_active_b":78,"n_edges_a":401,"n_edges_b":401,"n_common_edges":401,"spearman_degree_all80":1.0,"spearman_degree_active":1.0,"top10_degree_overlap":10,"spearman_edge_weight_common":1.0,"top50_edge_overlap":50,"community_ari":1.0,"community_nmi":1.0},{"pair":["庚辰_1_80","程本_81_120"],"n_nodes_active_a":78,"n_nodes_active_b":62,"n_edges_a":401,"n_edges_b":244,"n_common_edges":153,"spearman_degree_all80":0.5383,"spearman_degree_active":0.5311,"top10_degree_overlap":8,"spearman_edge_weight_common":0.4249,"top50_edge_overlap":23,"community_ari":0.1286,"community_nmi":0.4094}],"band_type_mix":{"1-20":{"n_events":842,"per_chapter":42.1,"對話":0.9228,"衝突":0.0297,"贈予/傳話":0.0356,"幫助/合作":0.0119},"21-40":{"n_events":1602,"per_chapter":80.1,"對話":0.9351,"衝突":0.0343,"贈予/傳話":0.02,"幫助/合作":0.0106},"41-60":{"n_events":1309,"per_chapter":65.45,"對話":0.9374,"衝突":0.0229,"贈予/傳話":0.0306,"幫助/合作":0.0092},"61-80":{"n_events":1200,"per_chapter":60.0,"對話":0.9233,"衝突":0.0367,"贈予/傳話":0.0317,"幫助/合作":0.0083},"81-100":{"n_events":1415,"per_chapter":70.75,"對話":0.9413,"衝突":0.0106,"贈予/傳話":0.0332,"幫助/合作":0.0148},"101-120":{"n_events":974,"per_chapter":48.7,"對話":0.9045,"衝突":0.0144,"贈予/傳話":0.0472,"幫助/合作":0.0339}},"characters":[{"name":"賈寶玉","deg80":1732.0,"rank80":1,"deg8120":771.0,"rank8120":1,"active":32,"perchap":24.09,"change":0,"group":2},{"name":"賈母","deg80":569.0,"rank80":4,"deg8120":379.0,"rank8120":2,"active":25,"perchap":15.16,"change":2,"group":1},{"name":"王熙鳳","deg80":883.0,"rank80":2,"deg8120":357.0,"rank8120":3,"active":26,"perchap":13.73,"change":-1,"group":1},{"name":"王夫人","deg80":316.0,"rank80":8,"deg8120":308.0,"rank8120":4,"active":29,"perchap":10.62,"change":4,"group":1},{"name":"襲人","deg80":515.0,"rank80":5,"deg8120":306.0,"rank8120":5,"active":27,"perchap":11.33,"change":0,"group":2},{"name":"林黛玉","deg80":715.0,"rank80":3,"deg8120":288.0,"rank8120":6,"active":16,"perchap":18.0,"change":-3,"group":2},{"name":"賈政","deg80":150.0,"rank80":18,"deg8120":262.0,"rank8120":7,"active":25,"perchap":10.48,"change":11,"group":3},{"name":"賈璉","deg80":246.0,"rank80":10,"deg8120":224.0,"rank8120":8,"active":27,"perchap":8.3,"change":2,"group":3},{"name":"薛寶釵","deg80":512.0,"rank80":6,"deg8120":182.0,"rank8120":9,"active":27,"perchap":6.74,"change":-3,"group":2},{"name":"紫鵑","deg80":98.0,"rank80":24,"deg8120":179.0,"rank8120":10,"active":16,"perchap":11.19,"change":14,"group":2},{"name":"薛姨媽","deg80":189.0,"rank80":15,"deg8120":144.0,"rank8120":11,"active":15,"perchap":9.6,"change":4,"group":1},{"name":"平兒","deg80":341.0,"rank80":7,"deg8120":127.0,"rank8120":12,"active":18,"perchap":7.06,"change":-5,"group":1},{"name":"鴛鴦","deg80":189.0,"rank80":14,"deg8120":74.0,"rank8120":13,"active":13,"perchap":5.69,"change":1,"group":1},{"name":"李紈","deg80":163.0,"rank80":16,"deg8120":66.0,"rank8120":14,"active":11,"perchap":6.0,"change":2,"group":1},{"name":"賈芸","deg80":45.0,"rank80":37,"deg8120":65.0,"rank8120":15,"active":6,"perchap":10.83,"change":22,"group":1},{"name":"賈惜春","deg80":39.0,"rank80":40,"deg8120":63.0,"rank8120":16,"active":12,"perchap":5.25,"change":24,"group":4},{"name":"賈探春","deg80":230.0,"rank80":11,"deg8120":61.0,"rank8120":17,"active":10,"perchap":6.1,"change":-6,"group":2},{"name":"妙玉","deg80":36.0,"rank80":42,"deg8120":54.0,"rank8120":18,"active":4,"perchap":13.5,"change":24,"group":4},{"name":"劉姥姥","deg80":162.0,"rank80":17,"deg8120":49.0,"rank8120":19,"active":3,"perchap":16.33,"change":-2,"group":1},{"name":"麝月","deg80":114.0,"rank80":21,"deg8120":49.0,"rank8120":20,"active":12,"perchap":4.08,"change":1,"group":2},{"name":"賈環","deg80":36.0,"rank80":43,"deg8120":45.0,"rank8120":21,"active":9,"perchap":5.0,"change":22,"group":1},{"name":"雪雁","deg80":12.0,"rank80":65,"deg8120":45.0,"rank8120":22,"active":7,"perchap":6.43,"change":43,"group":2},{"name":"夏金桂","deg80":32.0,"rank80":46,"deg8120":42.0,"rank8120":23,"active":4,"perchap":10.5,"change":23,"group":5},{"name":"馮紫英","deg80":15.0,"rank80":59,"deg8120":42.0,"rank8120":24,"active":1,"perchap":42.0,"change":35,"group":3},{"name":"賈雨村","deg80":12.0,"rank80":64,"deg8120":36.0,"rank8120":25,"active":3,"perchap":12.0,"change":39,"group":6},{"name":"巧姐","deg80":0.0,"rank80":79,"deg8120":35.0,"rank8120":26,"active":6,"perchap":5.83,"change":53,"group":1},{"name":"史湘雲","deg80":287.0,"rank80":9,"deg8120":34.0,"rank8120":27,"active":4,"perchap":8.5,"change":-18,"group":2},{"name":"邢夫人","deg80":71.0,"rank80":28,"deg8120":34.0,"rank8120":28,"active":9,"perchap":3.78,"change":0,"group":1},{"name":"寶蟾","deg80":3.0,"rank80":76,"deg8120":34.0,"rank8120":29,"active":4,"perchap":8.5,"change":47,"group":5},{"name":"柳五兒","deg80":16.0,"rank80":58,"deg8120":33.0,"rank8120":30,"active":3,"perchap":11.0,"change":28,"group":2},{"name":"甄士隱","deg80":11.0,"rank80":66,"deg8120":30.0,"rank8120":31,"active":2,"perchap":15.0,"change":35,"group":6},{"name":"秋紋","deg80":27.0,"rank80":49,"deg8120":28.0,"rank8120":32,"active":14,"perchap":2.0,"change":17,"group":2},{"name":"賈赦","deg80":13.0,"rank80":63,"deg8120":27.0,"rank8120":33,"active":8,"perchap":3.38,"change":30,"group":3},{"name":"賈蘭","deg80":7.0,"rank80":71,"deg8120":26.0,"rank8120":34,"active":6,"perchap":4.33,"change":37,"group":1},{"name":"邢岫煙","deg80":24.0,"rank80":53,"deg8120":24.0,"rank8120":35,"active":5,"perchap":4.8,"change":18,"group":4},{"name":"小紅","deg80":54.0,"rank80":34,"deg8120":24.0,"rank8120":36,"active":4,"perchap":6.0,"change":-2,"group":1},{"name":"北靜王","deg80":14.0,"rank80":62,"deg8120":24.0,"rank8120":37,"active":4,"perchap":6.0,"change":25,"group":3},{"name":"賈珍","deg80":120.0,"rank80":20,"deg8120":22.0,"rank8120":38,"active":10,"perchap":2.2,"change":-18,"group":3},{"name":"林之孝家的","deg80":53.0,"rank80":35,"deg8120":22.0,"rank8120":39,"active":3,"perchap":7.33,"change":-4,"group":1},{"name":"周瑞家的","deg80":100.0,"rank80":23,"deg8120":15.0,"rank8120":40,"active":3,"perchap":5.0,"change":-17,"group":1},{"name":"鶯兒","deg80":55.0,"rank80":33,"deg8120":14.0,"rank8120":41,"active":4,"perchap":3.5,"change":-8,"group":2},{"name":"賈蓉","deg80":82.0,"rank80":25,"deg8120":13.0,"rank8120":42,"active":4,"perchap":3.25,"change":-17,"group":3},{"name":"秦可卿","deg80":27.0,"rank80":48,"deg8120":12.0,"rank8120":43,"active":4,"perchap":3.0,"change":5,"group":1},{"name":"賴大","deg80":2.0,"rank80":77,"deg8120":11.0,"rank8120":44,"active":6,"perchap":1.83,"change":33,"group":3},{"name":"晴雯","deg80":210.0,"rank80":12,"deg8120":9.0,"rank8120":45,"active":2,"perchap":4.5,"change":-33,"group":2},{"name":"趙姨娘","deg80":68.0,"rank80":29,"deg8120":9.0,"rank8120":46,"active":5,"perchap":1.8,"change":-17,"group":1},{"name":"茗煙","deg80":80.0,"rank80":26,"deg8120":9.0,"rank8120":47,"active":4,"perchap":2.25,"change":-21,"group":2},{"name":"賈元春","deg80":7.0,"rank80":72,"deg8120":8.0,"rank8120":48,"active":2,"perchap":4.0,"change":24,"group":1},{"name":"香菱","deg80":107.0,"rank80":22,"deg8120":7.0,"rank8120":49,"active":4,"perchap":1.75,"change":-27,"group":5},{"name":"賈薔","deg80":32.0,"rank80":45,"deg8120":7.0,"rank8120":50,"active":1,"perchap":7.0,"change":-5,"group":1},{"name":"王太醫","deg80":17.0,"rank80":57,"deg8120":7.0,"rank8120":51,"active":1,"perchap":7.0,"change":6,"group":3},{"name":"賈迎春","deg80":40.0,"rank80":38,"deg8120":6.0,"rank8120":52,"active":2,"perchap":3.0,"change":-14,"group":1},{"name":"尤氏","deg80":196.0,"rank80":13,"deg8120":6.0,"rank8120":53,"active":5,"perchap":1.2,"change":-40,"group":4},{"name":"彩雲","deg80":21.0,"rank80":55,"deg8120":6.0,"rank8120":54,"active":4,"perchap":1.5,"change":1,"group":1},{"name":"李貴","deg80":15.0,"rank80":60,"deg8120":6.0,"rank8120":55,"active":4,"perchap":1.5,"change":5,"group":2},{"name":"薛蟠","deg80":146.0,"rank80":19,"deg8120":5.0,"rank8120":56,"active":3,"perchap":1.67,"change":-37,"group":3},{"name":"尤三姐","deg80":34.0,"rank80":44,"deg8120":4.0,"rank8120":57,"active":1,"perchap":4.0,"change":-13,"group":2},{"name":"秋桐","deg80":7.0,"rank80":73,"deg8120":3.0,"rank8120":58,"active":2,"perchap":1.5,"change":15,"group":1},{"name":"尤二姐","deg80":64.0,"rank80":31,"deg8120":2.0,"rank8120":59,"active":1,"perchap":2.0,"change":-28,"group":1},{"name":"蔣玉菡","deg80":9.0,"rank80":68,"deg8120":2.0,"rank8120":60,"active":1,"perchap":2.0,"change":8,"group":2},{"name":"薛寶琴","deg80":38.0,"rank80":41,"deg8120":1.0,"rank8120":61,"active":1,"perchap":1.0,"change":-20,"group":1},{"name":"玉釧兒","deg80":26.0,"rank80":50,"deg8120":1.0,"rank8120":62,"active":1,"perchap":1.0,"change":-12,"group":1},{"name":"賈瑞","deg80":47.0,"rank80":36,"deg8120":0.0,"rank8120":63,"active":0,"perchap":0.0,"change":-27,"group":7},{"name":"賈敬","deg80":1.0,"rank80":78,"deg8120":0.0,"rank8120":64,"active":0,"perchap":0.0,"change":14,"group":8},{"name":"秦鍾","deg80":40.0,"rank80":39,"deg8120":0.0,"rank8120":65,"active":0,"perchap":0.0,"change":-26,"group":9},{"name":"芳官","deg80":62.0,"rank80":32,"deg8120":0.0,"rank8120":66,"active":0,"perchap":0.0,"change":-34,"group":10},{"name":"齡官","deg80":8.0,"rank80":69,"deg8120":0.0,"rank8120":67,"active":0,"perchap":0.0,"change":2,"group":11},{"name":"藕官","deg80":6.0,"rank80":74,"deg8120":0.0,"rank8120":68,"active":0,"perchap":0.0,"change":6,"group":12},{"name":"司棋","deg80":18.0,"rank80":56,"deg8120":0.0,"rank8120":69,"active":0,"perchap":0.0,"change":-13,"group":13},{"name":"金釧兒","deg80":14.0,"rank80":61,"deg8120":0.0,"rank8120":70,"active":0,"perchap":0.0,"change":-9,"group":14},{"name":"彩霞","deg80":6.0,"rank80":75,"deg8120":0.0,"rank8120":71,"active":0,"perchap":0.0,"change":4,"group":15},{"name":"王善保家的","deg80":23.0,"rank80":54,"deg8120":0.0,"rank8120":72,"active":0,"perchap":0.0,"change":-18,"group":16},{"name":"李嬤嬤","deg80":25.0,"rank80":52,"deg8120":0.0,"rank8120":73,"active":0,"perchap":0.0,"change":-21,"group":17},{"name":"馬道婆","deg80":31.0,"rank80":47,"deg8120":0.0,"rank8120":74,"active":0,"perchap":0.0,"change":-27,"group":18},{"name":"板兒","deg80":8.0,"rank80":70,"deg8120":0.0,"rank8120":75,"active":0,"perchap":0.0,"change":-5,"group":19},{"name":"柳湘蓮","deg80":79.0,"rank80":27,"deg8120":0.0,"rank8120":76,"active":0,"perchap":0.0,"change":-49,"group":20},{"name":"張華","deg80":0.0,"rank80":80,"deg8120":0.0,"rank8120":77,"active":0,"perchap":0.0,"change":3,"group":21},{"name":"興兒","deg80":67.0,"rank80":30,"deg8120":0.0,"rank8120":78,"active":0,"perchap":0.0,"change":-48,"group":22},{"name":"張道士","deg80":26.0,"rank80":51,"deg8120":0.0,"rank8120":79,"active":0,"perchap":0.0,"change":-28,"group":23},{"name":"智能兒","deg80":11.0,"rank80":67,"deg8120":0.0,"rank8120":80,"active":0,"perchap":0.0,"change":-13,"group":24}],"communities":[{"id":1,"size":26,"members":["王熙鳳","賈母","王夫人","平兒","賈迎春","李紈","鴛鴦","薛姨媽","邢夫人","趙姨娘","賈環","巧姐","劉姥姥","秦可卿","賈薔","賈芸","賈蘭","賈元春","薛寶琴","尤二姐","秋桐","小紅","玉釧兒","彩雲","周瑞家的","林之孝家的"],"title":"榮府內務"},{"id":2,"size":17,"members":["賈寶玉","林黛玉","薛寶釵","襲人","晴雯","史湘雲","賈探春","紫鵑","尤三姐","鶯兒","雪雁","麝月","秋紋","柳五兒","蔣玉菡","茗煙","李貴"],"title":"怡紅與大觀園"},{"id":3,"size":10,"members":["賈璉","賈政","賈珍","薛蟠","賈赦","賈蓉","賴大","北靜王","馮紫英","王太醫"],"title":"寧榮男主"},{"id":4,"size":4,"members":["賈惜春","妙玉","尤氏","邢岫煙"],"title":"其他"},{"id":5,"size":3,"members":["香菱","夏金桂","寶蟾"],"title":"其他"},{"id":6,"size":2,"members":["賈雨村","甄士隱"],"title":"其他"},{"id":7,"size":1,"members":["賈瑞"],"title":"單例"},{"id":8,"size":1,"members":["賈敬"],"title":"單例"},{"id":9,"size":1,"members":["秦鍾"],"title":"單例"},{"id":10,"size":1,"members":["芳官"],"title":"單例"},{"id":11,"size":1,"members":["齡官"],"title":"單例"},{"id":12,"size":1,"members":["藕官"],"title":"單例"},{"id":13,"size":1,"members":["司棋"],"title":"單例"},{"id":14,"size":1,"members":["金釧兒"],"title":"單例"},{"id":15,"size":1,"members":["彩霞"],"title":"單例"},{"id":16,"size":1,"members":["王善保家的"],"title":"單例"},{"id":17,"size":1,"members":["李嬤嬤"],"title":"單例"},{"id":18,"size":1,"members":["馬道婆"],"title":"單例"},{"id":19,"size":1,"members":["板兒"],"title":"單例"},{"id":20,"size":1,"members":["柳湘蓮"],"title":"單例"},{"id":21,"size":1,"members":["張華"],"title":"單例"},{"id":22,"size":1,"members":["興兒"],"title":"單例"},{"id":23,"size":1,"members":["張道士"],"title":"單例"},{"id":24,"size":1,"members":["智能兒"],"title":"單例"}],"top_edges":[{"pair":["賈寶玉","襲人"],"weight":190},{"pair":["賈寶玉","林黛玉"],"weight":115},{"pair":["林黛玉","紫鵑"],"weight":85},{"pair":["賈母","王熙鳳"],"weight":77},{"pair":["薛寶釵","賈寶玉"],"weight":71},{"pair":["賈璉","賈政"],"weight":63},{"pair":["賈母","王夫人"],"weight":54},{"pair":["賈寶玉","賈母"],"weight":48},{"pair":["賈母","賈政"],"weight":47},{"pair":["賈寶玉","賈政"],"weight":46},{"pair":["賈寶玉","王夫人"],"weight":44},{"pair":["賈璉","王熙鳳"],"weight":44},{"pair":["馮紫英","賈政"],"weight":37},{"pair":["薛寶釵","薛姨媽"],"weight":36},{"pair":["賈璉","王夫人"],"weight":34}],"edge_survival":{"top30_1_80_present_in_81_120":24,"top30_81_120_present_in_1_80":27,"intersection_top30":16},"edge_risers":[{"pair":["賈璉","賈政"],"w_1_80":2,"w_81_120":63,"ratio_per_chapter":63.0},{"pair":["寶蟾","夏金桂"],"w_1_80":1,"w_81_120":26,"ratio_per_chapter":52.0},{"pair":["賈環","邢夫人"],"w_1_80":1,"w_81_120":8,"ratio_per_chapter":16.0},{"pair":["林黛玉","雪雁"],"w_1_80":2,"w_81_120":15,"ratio_per_chapter":15.0},{"pair":["賈雨村","賈政"],"w_1_80":1,"w_81_120":7,"ratio_per_chapter":14.0},{"pair":["賈母","襲人"],"w_1_80":1,"w_81_120":7,"ratio_per_chapter":14.0},{"pair":["王熙鳳","邢岫煙"],"w_1_80":1,"w_81_120":7,"ratio_per_chapter":14.0},{"pair":["賈環","王夫人"],"w_1_80":1,"w_81_120":7,"ratio_per_chapter":14.0},{"pair":["襲人","紫鵑"],"w_1_80":2,"w_81_120":13,"ratio_per_chapter":13.0},{"pair":["賈璉","王太醫"],"w_1_80":1,"w_81_120":6,"ratio_per_chapter":12.0}],"oov":[{"name":"便說","count":42},{"name":"眾人","count":37},{"name":"那人","count":21},{"name":"便問","count":20},{"name":"因說","count":19},{"name":"婆子","count":14},{"name":"站起來","count":13},{"name":"心里想","count":12}],"coverage":{"min":0.609,"max":1.0}},"layers":{"version_layers":{"甲戌本":{"name":"甲戌本","n_comments":1493,"n_chapters":16,"mean_chapter":10.2,"band_dist":{"1-20":1186,"21-40":307},"n_characters_mentioned":46,"prior_mean":0.0077,"top":[{"name":"賈雨村","count":24,"rate":0.0161,"rate_corrected":0.0349,"ncag_layer":73.81},{"name":"甄士隱","count":8,"rate":0.0054,"rate_corrected":0.0304,"ncag_layer":69.05},{"name":"秦可卿","count":12,"rate":0.008,"rate_corrected":0.0202,"ncag_layer":38.1},{"name":"賈芸","count":5,"rate":0.0033,"rate_corrected":0.0219,"ncag_layer":38.1},{"name":"北靜王","count":3,"rate":0.002,"rate_corrected":0.0144,"ncag_layer":35.71},{"name":"史湘雲","count":5,"rate":0.0033,"rate_corrected":0.0758,"ncag_layer":26.19},{"name":"小紅","count":18,"rate":0.0121,"rate_corrected":0.0586,"ncag_layer":23.81},{"name":"林黛玉","count":93,"rate":0.0623,"rate_corrected":0.0771,"ncag_layer":23.81}],"bottom":[{"name":"襲人","count":11,"rate":0.0074,"rate_corrected":0.0121,"ncag_layer":-40.48},{"name":"李紈","count":4,"rate":0.0027,"rate_corrected":0.0099,"ncag_layer":-19.05},{"name":"晴雯","count":10,"rate":0.0067,"rate_corrected":0.0196,"ncag_layer":-19.05},{"name":"平兒","count":9,"rate":0.006,"rate_corrected":0.0186,"ncag_layer":-14.29},{"name":"劉姥姥","count":8,"rate":0.0054,"rate_corrected":0.0423,"ncag_layer":-9.52},{"name":"薛蟠","count":12,"rate":0.008,"rate_corrected":0.0219,"ncag_layer":-7.14},{"name":"賈母","count":14,"rate":0.0094,"rate_corrected":0.0109,"ncag_layer":-2.38},{"name":"賈珍","count":3,"rate":0.002,"rate_corrected":0.0039,"ncag_layer":-2.38}],"top_unfiltered":[{"name":"賈雨村","count":24,"ncag_layer":73.81},{"name":"甄士隱","count":8,"ncag_layer":69.05},{"name":"賴大","count":1,"ncag_layer":50.0},{"name":"賈蘭","count":2,"ncag_layer":40.48},{"name":"秦可卿","count":12,"ncag_layer":38.1},{"name":"賈芸","count":5,"ncag_layer":38.1},{"name":"北靜王","count":3,"ncag_layer":35.71},{"name":"賈元春","count":2,"ncag_layer":30.95}]},"庚辰本":{"name":"庚辰本","n_comments":1966,"n_chapters":70,"mean_chapter":30.5,"band_dist":{"1-20":835,"21-40":685,"41-60":188,"61-80":258},"n_characters_mentioned":57,"prior_mean":0.0067,"top":[{"name":"邢岫煙","count":3,"rate":0.0015,"rate_corrected":0.0455,"ncag_layer":70.91},{"name":"秦可卿","count":8,"rate":0.0041,"rate_corrected":0.0755,"ncag_layer":63.64},{"name":"賈芸","count":10,"rate":0.0051,"rate_corrected":0.034,"ncag_layer":43.64},{"name":"賈雨村","count":3,"rate":0.0015,"rate_corrected":0.0113,"ncag_layer":41.82},{"name":"賈元春","count":4,"rate":0.002,"rate_corrected":0.0079,"ncag_layer":30.91},{"name":"林黛玉","count":107,"rate":0.0544,"rate_corrected":0.0622,"ncag_layer":21.82},{"name":"邢夫人","count":6,"rate":0.0031,"rate_corrected":0.0084,"ncag_layer":18.18},{"name":"智能兒","count":4,"rate":0.002,"rate_corrected":0.0342,"ncag_layer":18.18}],"bottom":[{"name":"尤氏","count":5,"rate":0.0025,"rate_corrected":0.0069,"ncag_layer":-43.64},{"name":"鴛鴦","count":8,"rate":0.0041,"rate_corrected":0.0144,"ncag_layer":-40.0},{"name":"茗煙","count":6,"rate":0.0031,"rate_corrected":0.0088,"ncag_layer":-23.64},{"name":"薛蟠","count":8,"rate":0.0041,"rate_corrected":0.0164,"ncag_layer":-21.82},{"name":"麝月","count":9,"rate":0.0046,"rate_corrected":0.0126,"ncag_layer":-20.0},{"name":"賈璉","count":10,"rate":0.0051,"rate_corrected":0.0071,"ncag_layer":-20.0},{"name":"晴雯","count":17,"rate":0.0086,"rate_corrected":0.0223,"ncag_layer":-18.18},{"name":"妙玉","count":5,"rate":0.0025,"rate_corrected":0.0299,"ncag_layer":-16.36}],"top_unfiltered":[{"name":"甄士隱","count":2,"ncag_layer":92.73},{"name":"邢岫煙","count":3,"ncag_layer":70.91},{"name":"秦可卿","count":8,"ncag_layer":63.64},{"name":"賈芸","count":10,"ncag_layer":43.64},{"name":"賈雨村","count":3,"ncag_layer":41.82},{"name":"蔣玉菡","count":1,"ncag_layer":32.73},{"name":"賈元春","count":4,"ncag_layer":30.91},{"name":"玉釧兒","count":2,"ncag_layer":25.45}]},"蒙府本":{"name":"蒙府本","n_comments":559,"n_chapters":72,"mean_chapter":28.2,"band_dist":{"1-20":228,"21-40":193,"41-60":91,"61-80":47},"n_characters_mentioned":46,"prior_mean":0.0096,"top":[{"name":"薛寶琴","count":4,"rate":0.0072,"rate_corrected":0.1026,"ncag_layer":64.44},{"name":"秦可卿","count":8,"rate":0.0143,"rate_corrected":0.0941,"ncag_layer":51.11},{"name":"賈環","count":3,"rate":0.0054,"rate_corrected":0.0278,"ncag_layer":46.67},{"name":"賈惜春","count":3,"rate":0.0054,"rate_corrected":0.0203,"ncag_layer":26.67},{"name":"史湘雲","count":11,"rate":0.0197,"rate_corrected":0.0487,"ncag_layer":11.11},{"name":"賈迎春","count":3,"rate":0.0054,"rate_corrected":0.0147,"ncag_layer":8.89},{"name":"秦鍾","count":4,"rate":0.0072,"rate_corrected":0.025,"ncag_layer":6.67},{"name":"林黛玉","count":21,"rate":0.0376,"rate_corrected":0.0479,"ncag_layer":4.44}],"bottom":[{"name":"晴雯","count":4,"rate":0.0072,"rate_corrected":0.0179,"ncag_layer":-53.33},{"name":"薛蟠","count":4,"rate":0.0072,"rate_corrected":0.018,"ncag_layer":-46.67},{"name":"鴛鴦","count":5,"rate":0.0089,"rate_corrected":0.026,"ncag_layer":-44.44},{"name":"平兒","count":6,"rate":0.0107,"rate_corrected":0.0237,"ncag_layer":-28.89},{"name":"王夫人","count":3,"rate":0.0054,"rate_corrected":0.0057,"ncag_layer":-26.67},{"name":"李紈","count":4,"rate":0.0072,"rate_corrected":0.0187,"ncag_layer":-22.22},{"name":"賈母","count":9,"rate":0.0161,"rate_corrected":0.0169,"ncag_layer":-22.22},{"name":"賈蓉","count":3,"rate":0.0054,"rate_corrected":0.0132,"ncag_layer":-20.0}],"top_unfiltered":[{"name":"張華","count":1,"ncag_layer":80.0},{"name":"秋桐","count":1,"ncag_layer":77.78},{"name":"薛寶琴","count":4,"ncag_layer":64.44},{"name":"尤三姐","count":3,"ncag_layer":64.44},{"name":"邢岫煙","count":2,"ncag_layer":64.44},{"name":"尤二姐","count":4,"ncag_layer":55.56},{"name":"秦可卿","count":8,"ncag_layer":51.11},{"name":"賈環","count":3,"ncag_layer":46.67}]},"其他/稀见":{"name":"其他/稀见","n_comments":36,"n_chapters":11,"mean_chapter":14.0,"band_dist":{"1-20":28,"21-40":8},"n_characters_mentioned":8,"prior_mean":0.059,"top":[{"name":"賈寶玉","count":6,"rate":0.1667,"rate_corrected":0.1667,"ncag_layer":0.0}],"bottom":[],"top_unfiltered":[{"name":"秦鍾","count":2,"ncag_layer":57.14},{"name":"林黛玉","count":3,"ncag_layer":28.57},{"name":"甄士隱","count":1,"ncag_layer":28.57},{"name":"賈雨村","count":1,"ncag_layer":14.29},{"name":"賈寶玉","count":6,"ncag_layer":0.0},{"name":"襲人","count":2,"ncag_layer":-28.57},{"name":"薛寶釵","count":1,"ncag_layer":-42.86},{"name":"尤氏","count":1,"ncag_layer":-57.14}]}},"position_layers":{"双行夹批":{"name":"双行夹批","n_comments":1457,"n_chapters":69,"mean_chapter":31.7,"band_dist":{"1-20":707,"21-40":315,"41-60":180,"61-80":255},"n_characters_mentioned":55,"prior_mean":0.0076,"top":[{"name":"賈雨村","count":5,"rate":0.0034,"rate_corrected":0.0237,"ncag_layer":54.72},{"name":"秦可卿","count":7,"rate":0.0048,"rate_corrected":0.04,"ncag_layer":49.06},{"name":"香菱","count":10,"rate":0.0069,"rate_corrected":0.0417,"ncag_layer":32.08},{"name":"賈環","count":4,"rate":0.0027,"rate_corrected":0.0108,"ncag_layer":28.3},{"name":"林黛玉","count":82,"rate":0.0563,"rate_corrected":0.0671,"ncag_layer":24.53},{"name":"邢夫人","count":6,"rate":0.0041,"rate_corrected":0.0118,"ncag_layer":24.53},{"name":"賈蘭","count":3,"rate":0.0021,"rate_corrected":0.0079,"ncag_layer":23.58},{"name":"賈迎春","count":6,"rate":0.0041,"rate_corrected":0.0084,"ncag_layer":15.09}],"bottom":[{"name":"尤氏","count":4,"rate":0.0027,"rate_corrected":0.0061,"ncag_layer":-58.49},{"name":"李紈","count":3,"rate":0.0021,"rate_corrected":0.0042,"ncag_layer":-47.17},{"name":"鴛鴦","count":6,"rate":0.0041,"rate_corrected":0.0158,"ncag_layer":-41.51},{"name":"賈璉","count":5,"rate":0.0034,"rate_corrected":0.005,"ncag_layer":-41.51},{"name":"薛蟠","count":4,"rate":0.0027,"rate_corrected":0.011,"ncag_layer":-39.62},{"name":"妙玉","count":4,"rate":0.0027,"rate_corrected":0.0274,"ncag_layer":-20.75},{"name":"麝月","count":7,"rate":0.0048,"rate_corrected":0.0146,"ncag_layer":-20.75},{"name":"賈探春","count":7,"rate":0.0048,"rate_corrected":0.0104,"ncag_layer":-20.75}],"top_unfiltered":[{"name":"甄士隱","count":3,"ncag_layer":88.68},{"name":"邢岫煙","count":2,"ncag_layer":54.72},{"name":"賈雨村","count":5,"ncag_layer":54.72},{"name":"秦可卿","count":7,"ncag_layer":49.06},{"name":"香菱","count":10,"ncag_layer":32.08},{"name":"賈環","count":4,"ncag_layer":28.3},{"name":"賈敬","count":1,"ncag_layer":25.47},{"name":"林黛玉","count":82,"ncag_layer":24.53}]},"侧批":{"name":"侧批","n_comments":2055,"n_chapters":37,"mean_chapter":15.6,"band_dist":{"1-20":1291,"21-40":714,"41-60":50},"n_characters_mentioned":48,"prior_mean":0.0051,"top":[{"name":"賈雨村","count":17,"rate":0.0083,"rate_corrected":0.024,"ncag_layer":71.74},{"name":"甄士隱","count":6,"rate":0.0029,"rate_corrected":0.0241,"ncag_layer":71.74},{"name":"賈芸","count":10,"rate":0.0049,"rate_corrected":0.0283,"ncag_layer":56.52},{"name":"賈元春","count":3,"rate":0.0015,"rate_corrected":0.0069,"ncag_layer":47.83},{"name":"秦可卿","count":7,"rate":0.0034,"rate_corrected":0.0137,"ncag_layer":32.61},{"name":"小紅","count":14,"rate":0.0068,"rate_corrected":0.0283,"ncag_layer":28.26},{"name":"金釧兒","count":3,"rate":0.0015,"rate_corrected":0.01,"ncag_layer":26.09},{"name":"林黛玉","count":85,"rate":0.0414,"rate_corrected":0.0499,"ncag_layer":26.09}],"bottom":[{"name":"平兒","count":5,"rate":0.0024,"rate_corrected":0.0064,"ncag_layer":-36.96},{"name":"晴雯","count":8,"rate":0.0039,"rate_corrected":0.0113,"ncag_layer":-26.09},{"name":"賈璉","count":5,"rate":0.0024,"rate_corrected":0.0044,"ncag_layer":-21.74},{"name":"襲人","count":25,"rate":0.0122,"rate_corrected":0.0189,"ncag_layer":-15.22},{"name":"薛蟠","count":14,"rate":0.0068,"rate_corrected":0.0187,"ncag_layer":-10.87},{"name":"李紈","count":4,"rate":0.0019,"rate_corrected":0.0068,"ncag_layer":-6.52},{"name":"賈珍","count":3,"rate":0.0015,"rate_corrected":0.0029,"ncag_layer":-2.17},{"name":"王夫人","count":7,"rate":0.0034,"rate_corrected":0.0042,"ncag_layer":0.0}],"top_unfiltered":[{"name":"邢岫煙","count":1,"ncag_layer":81.52},{"name":"薛寶琴","count":1,"ncag_layer":77.17},{"name":"賈雨村","count":17,"ncag_layer":71.74},{"name":"甄士隱","count":6,"ncag_layer":71.74},{"name":"賈芸","count":10,"ncag_layer":56.52},{"name":"賈元春","count":3,"ncag_layer":47.83},{"name":"賈蘭","count":2,"ncag_layer":34.78},{"name":"秦可卿","count":7,"ncag_layer":32.61}]},"眉批":{"name":"眉批","n_comments":257,"n_chapters":28,"mean_chapter":14.8,"band_dist":{"1-20":180,"21-40":74,"41-60":2,"61-80":1},"n_characters_mentioned":30,"prior_mean":0.0187,"top":[{"name":"賈雨村","count":5,"rate":0.0195,"rate_corrected":0.0556,"ncag_layer":76.79},{"name":"秦可卿","count":4,"rate":0.0156,"rate_corrected":0.0556,"ncag_layer":58.93},{"name":"林黛玉","count":26,"rate":0.1012,"rate_corrected":0.1209,"ncag_layer":28.57},{"name":"小紅","count":4,"rate":0.0156,"rate_corrected":0.0833,"ncag_layer":28.57},{"name":"秦鍾","count":3,"rate":0.0117,"rate_corrected":0.038,"ncag_layer":21.43},{"name":"王夫人","count":3,"rate":0.0117,"rate_corrected":0.0147,"ncag_layer":14.29},{"name":"賈政","count":4,"rate":0.0156,"rate_corrected":0.0256,"ncag_layer":14.29},{"name":"王熙鳳","count":17,"rate":0.0661,"rate_corrected":0.0929,"ncag_layer":3.57}],"bottom":[{"name":"襲人","count":6,"rate":0.0233,"rate_corrected":0.039,"ncag_layer":-32.14},{"name":"晴雯","count":3,"rate":0.0117,"rate_corrected":0.04,"ncag_layer":-25.0},{"name":"薛寶釵","count":8,"rate":0.0311,"rate_corrected":0.0526,"ncag_layer":0.0},{"name":"賈母","count":5,"rate":0.0195,"rate_corrected":0.0219,"ncag_layer":3.57},{"name":"賈寶玉","count":35,"rate":0.1362,"rate_corrected":0.1394,"ncag_layer":3.57}],"top_unfiltered":[{"name":"賈雨村","count":5,"ncag_layer":76.79},{"name":"秦可卿","count":4,"ncag_layer":58.93},{"name":"甄士隱","count":1,"ncag_layer":46.43},{"name":"賈芸","count":2,"ncag_layer":42.86},{"name":"林黛玉","count":26,"ncag_layer":28.57},{"name":"賈元春","count":1,"ncag_layer":28.57},{"name":"小紅","count":4,"ncag_layer":28.57},{"name":"秦鍾","count":3,"ncag_layer":21.43}]},"回前总批":{"name":"回前总批","n_comments":133,"n_chapters":63,"mean_chapter":47.3,"band_dist":{"1-20":14,"21-40":39,"41-60":35,"61-80":45},"n_characters_mentioned":42,"prior_mean":0.0272,"top":[{"name":"賈惜春","count":3,"rate":0.0226,"rate_corrected":0.0469,"ncag_layer":12.2},{"name":"賈迎春","count":3,"rate":0.0226,"rate_corrected":0.04,"ncag_layer":7.32},{"name":"林黛玉","count":13,"rate":0.0977,"rate_corrected":0.113,"ncag_layer":4.88},{"name":"史湘雲","count":6,"rate":0.0451,"rate_corrected":0.0984,"ncag_layer":2.44},{"name":"王熙鳳","count":17,"rate":0.1278,"rate_corrected":0.1405,"ncag_layer":-2.44},{"name":"賈寶玉","count":20,"rate":0.1504,"rate_corrected":0.1538,"ncag_layer":-7.32},{"name":"賈探春","count":6,"rate":0.0451,"rate_corrected":0.0769,"ncag_layer":-8.54},{"name":"賈母","count":6,"rate":0.0451,"rate_corrected":0.0462,"ncag_layer":-21.95}],"bottom":[{"name":"鴛鴦","count":5,"rate":0.0376,"rate_corrected":0.0735,"ncag_layer":-48.78},{"name":"平兒","count":4,"rate":0.0301,"rate_corrected":0.0494,"ncag_layer":-46.34},{"name":"晴雯","count":3,"rate":0.0226,"rate_corrected":0.0566,"ncag_layer":-46.34},{"name":"李紈","count":3,"rate":0.0226,"rate_corrected":0.0345,"ncag_layer":-43.9},{"name":"薛寶釵","count":8,"rate":0.0602,"rate_corrected":0.0684,"ncag_layer":-29.27},{"name":"襲人","count":9,"rate":0.0677,"rate_corrected":0.0918,"ncag_layer":-24.39},{"name":"薛蟠","count":3,"rate":0.0226,"rate_corrected":0.0882,"ncag_layer":-21.95}],"top_unfiltered":[{"name":"秋桐","count":1,"ncag_layer":73.17},{"name":"張華","count":1,"ncag_layer":69.51},{"name":"秦可卿","count":2,"ncag_layer":68.29},{"name":"尤三姐","count":3,"ncag_layer":60.98},{"name":"賈敬","count":1,"ncag_layer":56.1},{"name":"尤二姐","count":4,"ncag_layer":51.22},{"name":"薛寶琴","count":3,"ncag_layer":46.34},{"name":"邢岫煙","count":1,"ncag_layer":43.9}]},"其他/未标":{"name":"其他/未标","n_comments":152,"n_chapters":43,"mean_chapter":20.7,"band_dist":{"1-20":85,"21-40":51,"41-60":12,"61-80":4},"n_characters_mentioned":33,"prior_mean":0.0263,"top":[{"name":"北靜王","count":4,"rate":0.0263,"rate_corrected":0.1111,"ncag_layer":66.67},{"name":"秦可卿","count":8,"rate":0.0526,"rate_corrected":0.1905,"ncag_layer":66.67},{"name":"賈珍","count":4,"rate":0.0263,"rate_corrected":0.0444,"ncag_layer":30.0},{"name":"秦鍾","count":5,"rate":0.0329,"rate_corrected":0.102,"ncag_layer":30.0},{"name":"林黛玉","count":18,"rate":0.1184,"rate_corrected":0.1406,"ncag_layer":20.0},{"name":"小紅","count":4,"rate":0.0263,"rate_corrected":0.1143,"ncag_layer":20.0},{"name":"王熙鳳","count":20,"rate":0.1316,"rate_corrected":0.1739,"ncag_layer":6.67},{"name":"薛寶釵","count":10,"rate":0.0658,"rate_corrected":0.1064,"ncag_layer":3.33}],"bottom":[{"name":"平兒","count":3,"rate":0.0197,"rate_corrected":0.0385,"ncag_layer":-36.67},{"name":"襲人","count":6,"rate":0.0395,"rate_corrected":0.0667,"ncag_layer":-36.67},{"name":"賈寶玉","count":19,"rate":0.125,"rate_corrected":0.1301,"ncag_layer":-13.33}],"top_unfiltered":[{"name":"邢岫煙","count":1,"ncag_layer":83.33},{"name":"北靜王","count":4,"ncag_layer":66.67},{"name":"蔣玉菡","count":2,"ncag_layer":66.67},{"name":"秦可卿","count":8,"ncag_layer":66.67},{"name":"甄士隱","count":1,"ncag_layer":61.67},{"name":"賈珍","count":4,"ncag_layer":30.0},{"name":"賈雨村","count":1,"ncag_layer":30.0},{"name":"秦鍾","count":5,"ncag_layer":30.0}]}},"version_stability":{"甲戌本 vs 庚辰本":{"n_common":38,"spearman_rate":0.6686,"spearman_ncag":0.7628,"top8_jaccard":0.3333,"bottom8_jaccard":0.1429},"甲戌本 vs 蒙府本":{"n_common":33,"spearman_rate":0.5645,"spearman_ncag":0.5384,"top8_jaccard":0.2308,"bottom8_jaccard":0.4545},"甲戌本 vs 其他/稀见":{"n_common":7,"spearman_rate":0.4865,"spearman_ncag":0.5357,"top8_jaccard":0.0,"bottom8_jaccard":0.0},"庚辰本 vs 蒙府本":{"n_common":37,"spearman_rate":0.5541,"spearman_ncag":0.5199,"top8_jaccard":0.1429,"bottom8_jaccard":0.2308},"庚辰本 vs 其他/稀见":{"n_common":8,"spearman_rate":0.7024,"spearman_ncag":0.7143,"top8_jaccard":0.0,"bottom8_jaccard":0.0},"蒙府本 vs 其他/稀见":{"n_common":5,"spearman_rate":0.7632,"spearman_ncag":0.9,"top8_jaccard":0.0,"bottom8_jaccard":0.0}},"position_stability":{"双行夹批 vs 侧批":{"n_common":40,"spearman_rate":0.5827,"spearman_ncag":0.7255,"top8_jaccard":0.2308,"bottom8_jaccard":0.2308},"双行夹批 vs 眉批":{"n_common":29,"spearman_rate":0.6737,"spearman_ncag":0.8171,"top8_jaccard":0.2308,"bottom8_jaccard":0.0},"双行夹批 vs 回前总批":{"n_common":36,"spearman_rate":0.5265,"spearman_ncag":0.5539,"top8_jaccard":0.1429,"bottom8_jaccard":0.25},"双行夹批 vs 其他/未标":{"n_common":29,"spearman_rate":0.4527,"spearman_ncag":0.6143,"top8_jaccard":0.1429,"bottom8_jaccard":0.0},"侧批 vs 眉批":{"n_common":26,"spearman_rate":0.8922,"spearman_ncag":0.9228,"top8_jaccard":0.3333,"bottom8_jaccard":0.1818},"侧批 vs 回前总批":{"n_common":31,"spearman_rate":0.5003,"spearman_ncag":0.6184,"top8_jaccard":0.0667,"bottom8_jaccard":0.5},"侧批 vs 其他/未标":{"n_common":29,"spearman_rate":0.4915,"spearman_ncag":0.6844,"top8_jaccard":0.2308,"bottom8_jaccard":0.2222},"眉批 vs 回前总批":{"n_common":21,"spearman_rate":0.5686,"spearman_ncag":0.5275,"top8_jaccard":0.1429,"bottom8_jaccard":0.3333},"眉批 vs 其他/未标":{"n_common":22,"spearman_rate":0.6831,"spearman_ncag":0.7986,"top8_jaccard":0.4545,"bottom8_jaccard":0.3333},"回前总批 vs 其他/未标":{"n_common":22,"spearman_rate":0.5827,"spearman_ncag":0.7417,"top8_jaccard":0.1429,"bottom8_jaccard":0.25}},"band_controlled":{"1-20":{"甲戌本":{"n_comments":1186,"top":["賈雨村","甄士隱","秦可卿","香菱","林黛玉"],"bottom":["襲人","薛蟠","晴雯","賈母","劉姥姥"]},"庚辰本":{"n_comments":835,"top":["秦可卿","賈雨村","麝月","林黛玉","智能兒"],"bottom":["賈璉","妙玉","晴雯","茗煙","平兒"]},"蒙府本":{"n_comments":228,"top":["秦可卿","秦鍾","林黛玉","賈瑞","賈寶玉"],"bottom":[]},"甲戌本 vs 庚辰本":{"n_common":25,"spearman_rate":0.7375,"spearman_ncag":0.8102},"甲戌本 vs 蒙府本":{"n_common":16,"spearman_rate":0.6518,"spearman_ncag":0.3277},"庚辰本 vs 蒙府本":{"n_common":16,"spearman_rate":0.661,"spearman_ncag":0.7242}},"21-40":{"甲戌本":{"n_comments":307,"top":["小紅","賈芸","林黛玉","薛寶釵","賈寶玉"],"bottom":["襲人"]},"庚辰本":{"n_comments":685,"top":["賈芸","林黛玉","賈母","賈政","賈環"],"bottom":["鴛鴦","晴雯","麝月","賈探春","薛蟠"]},"蒙府本":{"n_comments":193,"top":["史湘雲","平兒","林黛玉","薛寶釵","襲人"],"bottom":[]},"甲戌本 vs 庚辰本":{"n_common":16,"spearman_rate":0.655,"spearman_ncag":0.5269},"甲戌本 vs 蒙府本":{"n_common":13,"spearman_rate":0.5202,"spearman_ncag":0.1496},"庚辰本 vs 蒙府本":{"n_common":15,"spearman_rate":0.854,"spearman_ncag":0.3309}},"41-60":{"庚辰本":{"n_comments":188,"top":["香菱","林黛玉","薛寶釵","王熙鳳","賈母"],"bottom":[]},"蒙府本":{"n_comments":91,"top":["史湘雲","王熙鳳","林黛玉","賈母","賈寶玉"],"bottom":[]},"庚辰本 vs 蒙府本":{"n_common":17,"spearman_rate":0.4878,"spearman_ncag":0.6827}},"61-80":{"庚辰本":{"n_comments":258,"top":["邢夫人","香菱","賈迎春","王夫人","賈探春"],"bottom":["王熙鳳","林黛玉","晴雯"]},"蒙府本":{"n_comments":47,"top":["賈迎春","王熙鳳","林黛玉","賈母","賈寶玉"],"bottom":[]},"庚辰本 vs 蒙府本":{"n_common":19,"spearman_rate":0.534,"spearman_ncag":0.5308}}},"bayes":{"prior_mean":0.02066,"prior_strength":20.0,"n_common":67,"n_ranked":45,"min_count":3,"min_opportunity":50,"top10":[{"name":"甄士隱","c":11,"opp":301,"p_post":0.036,"n_rate":0.688,"ncag_orig":54.55,"ncag_corr":72.73,"ncag_bayes":72.727,"rank_bayes":1,"rank_orig":2,"rank_change":1},{"name":"邢岫煙","c":5,"opp":88,"p_post":0.05,"n_rate":1.13,"ncag_orig":18.94,"ncag_corr":68.18,"ncag_bayes":68.182,"rank_bayes":2,"rank_orig":12,"rank_change":10},{"name":"賈雨村","c":28,"opp":1065,"p_post":0.026,"n_rate":0.535,"ncag_orig":65.15,"ncag_corr":59.09,"ncag_bayes":59.091,"rank_bayes":3,"rank_orig":1,"rank_change":-2},{"name":"尤二姐","c":4,"opp":61,"p_post":0.054,"n_rate":1.652,"ncag_orig":-14.39,"ncag_corr":54.55,"ncag_bayes":53.03,"rank_bayes":4,"rank_orig":40,"rank_change":36},{"name":"秦可卿","c":28,"opp":800,"p_post":0.035,"n_rate":1.378,"ncag_orig":43.94,"ncag_corr":46.97,"ncag_bayes":48.485,"rank_bayes":5,"rank_orig":3,"rank_change":-2},{"name":"薛寶琴","c":5,"opp":180,"p_post":0.027,"n_rate":1.294,"ncag_orig":-14.39,"ncag_corr":43.94,"ncag_bayes":43.939,"rank_bayes":6,"rank_orig":41,"rank_change":35},{"name":"賈芸","c":16,"opp":552,"p_post":0.029,"n_rate":1.686,"ncag_orig":29.55,"ncag_corr":33.33,"ncag_bayes":33.333,"rank_bayes":7,"rank_orig":8,"rank_change":1},{"name":"賈蘭","c":6,"opp":882,"p_post":0.007,"n_rate":0.318,"ncag_orig":40.15,"ncag_corr":31.82,"ncag_bayes":30.303,"rank_bayes":8,"rank_orig":5,"rank_change":-3},{"name":"北靜王","c":6,"opp":664,"p_post":0.009,"n_rate":1.0,"ncag_orig":34.09,"ncag_corr":30.3,"ncag_bayes":30.303,"rank_bayes":9,"rank_orig":6,"rank_change":-3},{"name":"賈環","c":8,"opp":955,"p_post":0.009,"n_rate":0.784,"ncag_orig":20.45,"ncag_corr":30.3,"ncag_bayes":28.788,"rank_bayes":10,"rank_orig":10,"rank_change":0}],"bottom10":[{"name":"尤氏","c":6,"opp":1418,"p_post":0.004,"n_rate":2.746,"ncag_orig":-35.61,"ncag_corr":-54.55,"ncag_bayes":-56.061,"rank_bayes":45,"rank_orig":45,"rank_change":0},{"name":"鶯兒","c":3,"opp":745,"p_post":0.004,"n_rate":2.658,"ncag_orig":-28.79,"ncag_corr":-54.55,"ncag_bayes":-53.03,"rank_bayes":44,"rank_orig":44,"rank_change":0},{"name":"鴛鴦","c":14,"opp":998,"p_post":0.014,"n_rate":4.028,"ncag_orig":-9.85,"ncag_corr":-39.39,"ncag_bayes":-39.394,"rank_bayes":43,"rank_orig":35,"rank_change":-8},{"name":"麝月","c":9,"opp":1158,"p_post":0.008,"n_rate":2.776,"ncag_orig":-12.88,"ncag_corr":-39.39,"ncag_bayes":-37.879,"rank_bayes":42,"rank_orig":39,"rank_change":-3},{"name":"李紈","c":10,"opp":1529,"p_post":0.007,"n_rate":2.39,"ncag_orig":-23.48,"ncag_corr":-28.79,"ncag_bayes":-31.818,"rank_bayes":41,"rank_orig":42,"rank_change":1},{"name":"賈璉","c":14,"opp":2486,"p_post":0.006,"n_rate":2.224,"ncag_orig":-11.36,"ncag_corr":-28.79,"ncag_bayes":-30.303,"rank_bayes":40,"rank_orig":38,"rank_change":-2},{"name":"茗煙","c":9,"opp":1107,"p_post":0.008,"n_rate":2.59,"ncag_orig":-1.52,"ncag_corr":-27.27,"ncag_bayes":-28.788,"rank_bayes":39,"rank_orig":30,"rank_change":-9},{"name":"賈蓉","c":4,"opp":1551,"p_post":0.003,"n_rate":1.404,"ncag_orig":-28.03,"ncag_corr":-21.21,"ncag_bayes":-22.727,"rank_bayes":38,"rank_orig":43,"rank_change":5},{"name":"薛蟠","c":24,"opp":1271,"p_post":0.019,"n_rate":3.121,"ncag_orig":3.79,"ncag_corr":-21.21,"ncag_bayes":-21.212,"rank_bayes":37,"rank_orig":21,"rank_change":-16},{"name":"晴雯","c":31,"opp":1502,"p_post":0.021,"n_rate":3.196,"ncag_orig":4.55,"ncag_corr":-21.21,"ncag_bayes":-21.212,"rank_bayes":36,"rank_orig":20,"rank_change":-16}],"largest_shifts":[{"name":"尤二姐","ncag_orig":-14.39,"ncag_bayes":53.03,"rank_change":36},{"name":"薛寶琴","ncag_orig":-14.39,"ncag_bayes":43.94,"rank_change":35},{"name":"妙玉","ncag_orig":14.39,"ncag_bayes":-19.7,"rank_change":-20},{"name":"智能兒","ncag_orig":15.91,"ncag_bayes":-13.64,"rank_change":-19},{"name":"王夫人","ncag_orig":-10.61,"ncag_bayes":9.09,"rank_change":16},{"name":"晴雯","ncag_orig":4.55,"ncag_bayes":-21.21,"rank_change":-16},{"name":"薛蟠","ncag_orig":3.79,"ncag_bayes":-21.21,"rank_change":-16},{"name":"賈瑞","ncag_orig":9.09,"ncag_bayes":-3.03,"rank_change":-12},{"name":"林黛玉","ncag_orig":1.52,"ncag_bayes":27.27,"rank_change":11},{"name":"邢岫煙","ncag_orig":18.94,"ncag_bayes":68.18,"rank_change":10}]},"caveats":["版本字段是批语保存于哪种抄本，不是写作年代；甲戌/庚辰/蒙府只能作历时代理。","版本与回目位置高度混淆：甲戌本集中在前二十回，必须看同回目带控制结果。","批型层（双行夹批/侧批/眉批/回前总批）是文本层次，不是严格时间序列。","机会校正只按人物出场回目的批语数，未控制批语长度与批者身份。"]},"lit":{"studies":[{"tag":"2022","title":"Network Extraction and Analysis of Character Relationships in Chinese Literary Works","authors":"Chao Fan, Yu Li","venue":"Computational Intelligence and Neuroscience, 2022: 7295834","link":"https://pmc.ncbi.nlm.nih.gov/articles/PMC9124099/","method":"句子/段落共现抽取，Ochiai 系数归一化为相似度矩阵，再做层次聚类；比较《红楼梦》《三国演义》《水浒传》《西游记》。","findings":["265 个抽取人物，33 个主要人物进入聚类树。","四个社群：荣国府贾家、宁国府贾家、薛家、贵族群体。","平均聚类系数 0.7209、平均最短路径 1.9512、平均度 35.83，判为小世界网络。"],"can":["四社群与本项目“薛家独立、荣宁两府分开”的方向一致，支持家族/府邸是一级结构。","小世界结论提示 439 边 / 80 人图不应期待很长的路径。"],"cannot":["层次聚类在共现矩阵上的切分，不能与 Louvain 加权事件图直接对表。","265 人包含大量低频人物，与本项目 80 人固定表召回口径不同。","没有公开逐对标签，不能作为精度基准。"]},{"tag":"2015","title":"《红楼梦》中社会权势关系的提取及网络构建","authors":"陈蕾, 胡亦旻, 艾苇, 胡俊峰","venue":"中文信息学报, 2015, 29(5): 189–197+207","link":"","method":"Snowball 算法抽取候选语言模式与人物关系对，模式—关系对互相定位与加权；最小树形图组织网络，关注权势、等级、人际交往与亲密度。","findings":["用树形图表达等级/权势方向性，说明人物关系不是无向等权图。","“亲密度”与本项目“关系强度”目标相近，但证据来源是称谓、动词、句式等语言模式。"],"can":["支持“方向互惠”分量的必要性：主仆、长幼、嫡庶确有稳定等级结构。","本项目独立统计：事件数 ≥5 的 260 对中，21 对（8.1%）单向占比 ≥80%，涉及 2.17% 的成对事件。","对等与不对称并存：寶玉—黛玉 208:209、寶玉—襲人 158:163 几乎对等；鳳姐—平兒 74:44、賈母—鳳姐 122:97 明显不对称。"],"cannot":["Snowball 抽取的模式与关系对未公开标注，无法复现其精度。","最小树形图不是社群划分，不能拿来与本项目 Louvain 社群对照。"]},{"tag":"2015","title":"计算机时代下的大观园——通过复杂网络研究红楼梦人物关系","authors":"潘欣源","venue":"科技资讯, 2015(26): 259–260","link":"","method":"把人物关系建成复杂网络，用聚类/社群识别分析社交圈，讨论中心人物与圈层结构。","findings":["较早的“复杂网络读红楼”尝试。","结论层面（存在若干社交圈、中心人物突出）与本项目一致。"],"can":["作为“社交圈识别”研究传统的引用锚点。","说明本项目社群分析延续了复杂网络红学的一条线，不是凭空设计。"],"cannot":["未报告归一化、显著性检验或稳定性分析。","全文 2 页，没有可复用数据或代码，不能作定量对照。"]},{"tag":"1973","title":"The Strength of Weak Ties","authors":"Mark S. Granovetter","venue":"American Journal of Sociology, 1973, 78(6): 1360–1380","link":"https://doi.org/10.1086/225469","method":"关系强度由互动频率、情感强度、亲密程度与互惠性共同构成，不能化约为单一频率。","findings":["弱关系在信息传播中具有独特作用。","关系强度是多维构念，而非单一计数。"],"can":["为“不只共现次数”提供社会学理论支撑。","对应本项目五个操作化分量：频率→类型加权 y；情感→衝突/幫助权重；亲密/专属→重力残差 spec01；互惠→mutuality；时间→persist。","已落地：关系 v2 页新增“跨社群弱连接桥接”候选清单（跨群且低频，按 spec01 排序），把弱连接从理论命题变成可核查的边列表。"],"cannot":["理论区分不等于可拟合的“真实强度”；本项目权重是理论驱动的设计，不是从数据估计出的潜变量。"]}],"compare":[["关系定义","句子/段落共现","事件（對話/衝突/贈予/幫助）+ 场景超边"],["归一化","Ochiai 系数","类型加权 + 重力残差 + 持续性/多样性/互惠"],["人物规模","265 抽取 / 33 聚类","80 人固定表（30 核心 + 50 扩展）"],["社群","4 个（荣/宁/薛/贵族）","6 个共识群（5 个非单例群 + 單例張華；合并小群后 5 群）"],["验证","小世界指标、可视化","拆分稳定性、时序 AUC、置换检验、30-seed 共识"]],"questions":[["正文与脂批是否关注同一批人？","外部研究几乎只做正文单层。本项目 NCAG 与分层检验显示：核心端点（賈雨村、秦可卿、賈芸、賈環）跨层稳健，边缘端点受层构成影响大。"],["关系强度能否在时间上外推？","Fan & Li 只做静态网络。本项目用时序 AUC（0.7385，v3.1）与半书拆分（ρ≈0.493）给出边界：能排序，不能精确预测。"],["后四十回与前八十回的人物模式是否不同？","外部研究通常合并 120 回或只做前 80 回。本项目把 81–120 作为独立层：衝突占比 2.6%→1.4%，家族轴上升，大观园圈解体（社群 ARI 0.1014）。"],["版本/批型分层会不会推翻 NCAG？","外部研究没有讨论脂批异质性。本项目给出层间相关矩阵与 Beta 收缩端点：核心结论稳，小样本端点会翻。"]],"boundary":"未找到公开的、可逐条对照的《红楼梦》人物关系标注数据集。外部研究只能提供方法与结论参照，不能作为精度基准；本项目自己的 200 条标注是事件级，不是人物对级。"}};
+const $ = (s, root=document) => (root||document).querySelector(s);
+const $$ = (s, root=document) => Array.from((root||document).querySelectorAll(s));
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const num = (x, d=0) => (x===null||x===undefined||Number.isNaN(Number(x))) ? '—' : Number(x).toLocaleString('zh-CN',{minimumFractionDigits:d,maximumFractionDigits:d});
+const pct = (x, d=1) => (x===null||x===undefined||Number.isNaN(Number(x))) ? '—' : (Number(x)*100).toFixed(d)+'%';
+const signed = (x, d=0) => x===null||x===undefined ? '—' : ((x>0?'+':'') + num(x,d));
+const ncolor = v => v===null||v===undefined ? 'neutral' : (v>0?'pos':(v<0?'neg':'neutral'));
+
+const TYPE_COLORS = {'對話':'#365E7D','衝突':'#A3453A','贈予/傳話':'#B98E2F','幫助/合作':'#5E7D5A'};
+const BAND_LAYERS = ['1-20','21-40','41-60','61-80','81-100','101-120'];
+
+function kpi(k, v, s, tone=''){
+  return `<div class="kpi ${tone}"><div class="k">${esc(k)}</div><div class="v">${v}</div><div class="s">${s||''}</div></div>`;
+}
+
+function activate(panel, push=true){
+  $$('.tab').forEach(t => t.classList.toggle('active', t.dataset.panel === panel));
+  $$('.panel').forEach(p => p.classList.toggle('active', p.id === 'panel-' + panel));
+  if (push && location.hash !== '#' + panel) history.replaceState(null, '', '#' + panel);
+}
+$$('.tab').forEach(t => t.addEventListener('click', () => activate(t.dataset.panel)));
+if (location.hash) {
+  const h = location.hash.slice(1);
+  if (['rel','cont','layers','lit'].includes(h)) activate(h, false);
+}
+
+// 通用排序：委托到 document，动态表格也可用
+document.addEventListener('click', e => {
+  const th = e.target.closest('th[data-kind]');
+  if (!th) return;
+  const table = th.closest('table');
+  if (!table || !table.tBodies.length) return;
+  const idx = Array.from(th.parentNode.children).indexOf(th);
+  const kind = th.dataset.kind;
+  const first = th.dataset.dir === undefined;
+  const dir = first ? (kind === 'num' ? -1 : 1) : (th.dataset.dir === 'asc' ? -1 : 1);
+  Array.from(th.parentNode.children).forEach(x => delete x.dataset.dir);
+  th.dataset.dir = dir === 1 ? 'asc' : 'desc';
+  const rows = Array.from(table.tBodies[0].rows);
+  rows.sort((a,b) => {
+    const av = a.cells[idx] ? (a.cells[idx].dataset.v ?? a.cells[idx].textContent.trim()) : '';
+    const bv = b.cells[idx] ? (b.cells[idx].dataset.v ?? b.cells[idx].textContent.trim()) : '';
+    if (kind === 'num') return (parseFloat(av)-parseFloat(bv))*dir;
+    return String(av).localeCompare(String(bv),'zh-Hans-CN')*dir;
+  });
+  rows.forEach(r => table.tBodies[0].appendChild(r));
+});
+
+// 搜索
+$$('input[data-search]').forEach(inp => {
+  const table = document.getElementById(inp.dataset.search);
+  if (!table) return;
+  inp.addEventListener('input', () => {
+    const q = inp.value.trim().toLowerCase();
+    Array.from(table.tBodies[0].rows).forEach(r => {
+      r.style.display = !q || r.textContent.toLowerCase().includes(q) ? '' : 'none';
+    });
+  });
+});
+
+// ================= 关系强度 v3 =================
+(function renderRel(){
+  const r = DATA.rel;
+  $('#rel-kpis').innerHTML = [
+    kpi('人物对 / 边', num(r.meta.n_pairs), '80 人固定表 · 全书前八十回'),
+    kpi('二元事件', num(r.meta.n_events), `對話 ${num(r.type_counts['對話'])} · 衝突 ${num(r.type_counts['衝突'])} · 贈予/傳話 ${num(r.type_counts['贈予/傳話'])} · 幫助/合作 ${num(r.type_counts['幫助/合作'])}`),
+    kpi('时序 AUC · 类型加权', r.temporal.auc_type_weighted.toFixed(4), `原始共现 ${r.temporal.auc_raw_events.toFixed(4)} · 综合 ${r.temporal.auc_relation_strength.toFixed(4)}`, 'tone-gold'),
+    kpi('共识社群', r.community.consensus.n_communities + ' 群', `模块度 ${r.community.consensus.modularity.toFixed(4)} · 置换 p=${r.community.significance.p_weight_perm}`, 'tone-n')
+  ].join('');
+
+  $('#rel-communities').innerHTML = r.community_rosters.map((c,i) => `
+    <article class="comm">
+      <div class="comm-head"><span class="idx">C${i+1}</span><h4>${esc(c.title)}</h4><span class="chip">${c.size} 人</span></div>
+      <p>${c.members.map(esc).join(' · ')}</p>
+    </article>`).join('');
+
+  $('#rel-edges-table tbody').innerHTML = r.edges.map(e => `
+    <tr>
+      <td class="num" data-v="${e.rank}">${e.rank}</td>
+      <td><b>${esc(e.a)}</b> — ${esc(e.b)}</td>
+      <td class="num" data-v="${e.raw}">${num(e.raw)}</td>
+      <td class="num" data-v="${e.tw}">${num(e.tw,1)}</td>
+      <td class="num" data-v="${e.spec}">${e.spec.toFixed(3)}</td>
+      <td class="num" data-v="${e.persist}">${e.persist}</td>
+      <td class="num" data-v="${e.scene}">${e.scene}</td>
+      <td class="num strong" data-v="${e.strength}">${e.strength.toFixed(3)}</td>
+      <td class="num ${e.change>0?'up':(e.change<0?'down':'')}" data-v="${e.change}">${signed(e.change)}</td>
+    </tr>`).join('');
+
+  $('#rel-stability-table tbody').innerHTML = r.stability.map(s => `
+    <tr><td>${esc(s.split)}</td><td class="num" data-v="${s.n}">${s.n}</td>
+    <td class="num" data-v="${s.rho_raw}">${s.rho_raw.toFixed(3)}</td>
+    <td class="num" data-v="${s.rho_tw}">${s.rho_tw.toFixed(3)}</td>
+    <td class="num strong" data-v="${s.rho_rel}">${s.rho_rel.toFixed(3)}</td>
+    <td class="num" data-v="${s.top20}">${s.top20}</td></tr>`).join('');
+
+  const t = r.temporal;
+  $('#rel-auc').innerHTML = `<h4>时序验证 AUC</h4>
+    <table class="mini-table"><thead><tr><th>打分</th><th data-kind="num">AUC</th></tr></thead><tbody>
+      <tr><td>原始共现</td><td class="num" data-v="${t.auc_raw_events}">${t.auc_raw_events.toFixed(4)}</td></tr>
+      <tr><td>类型加权</td><td class="num" data-v="${t.auc_type_weighted}">${t.auc_type_weighted.toFixed(4)}</td></tr>
+      <tr><td>专属性 spec01</td><td class="num" data-v="${t.auc_spec01}">${t.auc_spec01.toFixed(4)}</td></tr>
+      <tr><td>综合关系强度</td><td class="num strong" data-v="${t.auc_relation_strength}">${t.auc_relation_strength.toFixed(4)}</td></tr>
+    </tbody></table>
+    <div class="note" style="font-size:11.5px;color:var(--muted);margin-top:8px">正例 ${t.n_pos} 对（后段更强）、负例 ${t.n_neg} 对。类型加权略优于原始共现，但综合分的增益被“专属性”分量稀释；专属性单独只有 ${t.auc_spec01.toFixed(4)}，不能当持久性用。</div>`;
+
+  $('#rel-types').innerHTML = Object.entries(r.type_layers).map(([name,v]) => `
+    <article class="type-card">
+      <div class="type-head"><span class="dot" style="background:${TYPE_COLORS[name]||'#B98E2F'}"></span><h4>${esc(name)}</h4><span class="chip">${v.n_edges} 边</span></div>
+      <div class="type-meta">社群 ${v.n_communities} · 模块度 ${v.modularity.toFixed(3)}</div>
+      <div class="type-top">${v.top_edges.map(e => `${esc(e.pair[0])}—${esc(e.pair[1])} <b>${num(e.weight,1)}</b>`).join('<br>')}</div>
+    </article>`).join('');
+
+  $('#rel-spec-table tbody').innerHTML = r.top_specific.slice(0,8).map(e => `
+    <tr><td><b>${esc(e.pair[0])}</b> — ${esc(e.pair[1])}</td>
+    <td class="num" data-v="${e.raw_events}">${num(e.raw_events)}</td>
+    <td class="num" data-v="${e.spec01}">${e.spec01.toFixed(3)}</td>
+    <td class="num" data-v="${e.persist}">${e.persist}</td>
+    <td class="num strong" data-v="${e.relation_strength}">${e.relation_strength.toFixed(3)}</td></tr>`).join('');
+
+  $('#rel-movers-table tbody').innerHTML = r.movers.slice(0,8).map(e => `
+    <tr><td><b>${esc(e.pair[0])}</b> — ${esc(e.pair[1])}</td>
+    <td class="num" data-v="${e.rank_raw}">${e.rank_raw}</td>
+    <td class="num" data-v="${e.rank_strength}">${e.rank_strength}</td>
+    <td class="num ${e.rank_change>0?'up':'down'}" data-v="${e.rank_change}">${signed(e.rank_change)}</td>
+    <td class="num" data-v="${e.relation_strength}">${e.relation_strength.toFixed(3)}</td></tr>`).join('');
+
+  const br = r.bridges;
+  $('#rel-bridges-table tbody').innerHTML = br.items.map(x => `
+    <tr><td><b>${esc(x.a)}</b> — ${esc(x.b)}</td>
+    <td><span class="gid g${x.ca}">${esc(x.ca_title)}</span> ↔ <span class="gid g${x.cb}">${esc(x.cb_title)}</span></td>
+    <td class="num" data-v="${x.raw}">${num(x.raw)}</td>
+    <td class="num" data-v="${x.spec}">${x.spec.toFixed(3)}</td>
+    <td class="num strong" data-v="${x.strength}">${x.strength.toFixed(3)}</td></tr>`).join('');
+  const firstBridge = br.items.length ? `<b>${esc(br.items[0].a)}—${esc(br.items[0].b)}</b> 横跨“${esc(br.items[0].ca_title)}”与“${esc(br.items[0].cb_title)}”，需要回原文核对是否存在实际的传话、婚配或人情往来。` : '';
+  $('#rel-bridge-note').innerHTML = `<h4>怎么读</h4><p style="margin:0;font-size:12.5px;color:var(--muted);line-height:1.7">全集 ${num(r.meta.n_pairs)} 对中跨社群边 ${br.n_cross} 条，其中原始事件 ≤ 中位数 ${br.median_raw} 的弱连接候选 ${br.n_weak_cross} 条。榜单按 spec01 排序，只看“谁跨出了自己的社群、且不是靠高频堆出来的”。Granovetter 的弱连接命题与陈蕾等（2015）的权势/等级方向性都提醒：跨群低频边要单列观察，不能并入强度排名。${firstBridge}</p>`;
+
+  const rv = r.v31;
+  const cm = rv.cmp_v3_v31, cm2 = rv.cmp_v2_v31, cmOld = rv.cmp_v2_v3;
+  const ev = rv.eval, evh = rv.eval_hist_v3, au = rv.audit, mg = rv.merge, lc = rv.layer_counts;
+  const byTypeTxt = Object.entries(ev.by_type).map(([t, d]) =>
+    `${esc(t)} ${(d.strict*100).toFixed(1)}%（n=${d.n}）`).join(' · ');
+  const pctTxt = (x) => (x*100).toFixed(1) + '%';
+  $('#v31-kpis').innerHTML = [
+    kpi('v3 → v3.1 边权 ρ', cm.gate.spearman_relation_strength.toFixed(4), `共同 ${num(cm.pairs.common)} 边 · 阈值 ≥0.8 · 通过`, 'tone-gold'),
+    kpi('v3 → v3.1 社群 ARI', cm.gate.ari_relation_strength.toFixed(4), `阈值 ≥0.7 · 通过 · NMI ${cm.community.relation_strength.nmi.toFixed(4)}`, 'tone-green'),
+    kpi('v2 → v3.1 守门', `${cm2.gate.spearman_relation_strength.toFixed(4)} / ${cm2.gate.ari_relation_strength.toFixed(4)}`, '边权过阈 · 社群 ARI 未过（与 v2→v3.0 同型）', 'tone-c'),
+    kpi('事件 / 边', `${num(cm.events.v31)} / ${num(cm.pairs.v31)}`, `v3.0 ${num(cm.events.v3)} / ${num(cm.pairs.v3)} · Jaccard ${cm.pairs.jaccard.toFixed(4)}`, 'tone-n'),
+    kpi('受话评估 strict', pctTxt(ev.strict), `n=${ev.n} · v3.0 冻结 ${pctTxt(evh.strict)} · v2 ${pctTxt(ev.v2_same)} · selective ${pctTxt(ev.selective)}`, 'tone-green'),
+    kpi('随机盲审一致率', pctTxt(au.v31_rate), `clear n=${au.n_clear} · v3.0 ${pctTxt(au.v30_rate)} · 同模型族非人工金标`),
+    kpi('全量 LLM 复核', `${num(mg.n_judged)} / ${num(mg.n_rule_events)}`, `keep ${num(mg.verdict_counts.keep)} · fix ${num(mg.verdict_counts.fix)} · unclear ${num(mg.verdict_counts.unclear)} · 缺失 ${mg.n_missing}`, 'tone-gold'),
+    kpi('全事件 / 进边', `${num(lc.n_events_all)} / ${num(lc.n_events_person)}`, `group ${num(lc.n_events_group)} · self ${num(lc.n_events_self)} · external ${num(lc.n_events_external)} · unresolved ${num(lc.n_events_unresolved)}（needs_llm ${num(lc.n_events_needs_llm)}）`, 'tone-n')
+  ].join('');
+
+  const fmtEv = (c, a, b) => `${num(c.events[a])} → ${num(c.events[b])}（${signed(c.events.delta)}）`;
+  const fmtPair = (c, a, b) => `${num(c.pairs[a])} → ${num(c.pairs[b])} · J ${c.pairs.jaccard.toFixed(3)}`;
+  const vrows = [
+    ['事件数（person 层）', fmtEv(cm,'v3','v31'), fmtEv(cm2,'v2','v31'), fmtEv(cmOld,'v2','v3'), 'LLM 复核后统一受话口径'],
+    ['边对数', fmtPair(cm,'v3','v31'), fmtPair(cm2,'v2','v31'), fmtPair(cmOld,'v2','v3'), `仅 v3.1 ${cm.pairs.only_v31} · 仅 v3.0 ${cm.pairs.only_v3}`],
+    ['边权 ρ（综合 · 共同边）', cm.gate.spearman_relation_strength.toFixed(4), cm2.gate.spearman_relation_strength.toFixed(4), cmOld.gate.spearman_relation_strength.toFixed(4), `阈值 ≥0.8 · 均通过 · v3→v3.1 原始 ${cm.edge_spearman.raw_events.toFixed(4)} / 类型加权 ${cm.edge_spearman.type_weighted.toFixed(4)}`],
+    ['边权 ρ（并集补零 · 综合）', cm.union_spearman.relation_strength.toFixed(4), cm2.union_spearman.relation_strength.toFixed(4), cmOld.union_spearman.relation_strength.toFixed(4), '不设阈值，只看方向一致'],
+    ['Top-K 重合（20 / 50 / 100）', `${cm.topk.top20_overlap}/20 · ${cm.topk.top50_overlap}/50 · ${cm.topk.top100_overlap}/100`, `${cm2.topk.top20_overlap}/20 · ${cm2.topk.top50_overlap}/50 · ${cm2.topk.top100_overlap}/100`, `${cmOld.topk.top20_overlap}/20 · ${cmOld.topk.top50_overlap}/50 · ${cmOld.topk.top100_overlap}/100`, '综合强度排序'],
+    ['人物度 ρ', cm.degree_spearman.value.toFixed(4), cm2.degree_spearman.value.toFixed(4), cmOld.degree_spearman.value.toFixed(4), '80 人表'],
+    ['社群 ARI / NMI', `${cm.community.relation_strength.ari.toFixed(4)} / ${cm.community.relation_strength.nmi.toFixed(4)}`, `${cm2.community.relation_strength.ari.toFixed(4)} / ${cm2.community.relation_strength.nmi.toFixed(4)}`, `${cmOld.community.relation_strength.ari.toFixed(4)} / ${cmOld.community.relation_strength.nmi.toFixed(4)}`, '阈值 ARI ≥0.7 · v3→v3.1 通过；v2→两版均不过（社群重组）'],
+    ['社群规模', `[${cm.community.relation_strength.sizes_base.join(', ')}] → [${cm.community.relation_strength.sizes_cur.join(', ')}]`, `[${cm2.community.relation_strength.sizes_base.join(', ')}] → [${cm2.community.relation_strength.sizes_cur.join(', ')}]`, `[${cmOld.community.relation_strength.sizes_base.join(', ')}] → [${cmOld.community.relation_strength.sizes_cur.join(', ')}]`, '综合强度社群，按规模降序'],
+    ['类型加权社群 ARI', cm.community.type_weighted.ari.toFixed(4), cm2.community.type_weighted.ari.toFixed(4), cmOld.community.type_weighted.ari.toFixed(4), '参考指标，不单独设阈'],
+    ['验收闸门', cm.gate.pass ? '通过' : '未通过', cm2.gate.pass ? '通过' : '未通过', cmOld.gate.pass ? '通过' : '未通过', 'ρ≥0.8 且 ARI≥0.7 才通过'],
+  ];
+  $('#v31-gate-table tbody').innerHTML = vrows.map(x =>
+    `<tr><td>${esc(x[0])}</td><td class="num strong">${esc(x[1])}</td><td class="num">${esc(x[2])}</td><td class="num">${esc(x[3])}</td><td>${esc(x[4])}</td></tr>`).join('');
+
+  $('#v31-eval').innerHTML = `<h4>200 条冻结评估（v3.1 vs v3.0）</h4>
+    <p style="margin:0 0 8px;font-size:12.5px;color:var(--muted);line-height:1.7">可评估 ${ev.n} 条：v3.1 strict ${pctTxt(ev.strict)}、selective ${pctTxt(ev.selective)}；同一批样本上 v3.0 冻结层 strict ${pctTxt(evh.strict)}、selective ${pctTxt(evh.selective)}，v2 口径 ${pctTxt(ev.v2_same)}。分类型 strict（v3.1）：${byTypeTxt}。评估状态：${Object.entries(ev.status).map(([k,n]) => `${esc(k)} ${n}`).join(' · ')}。注：200 条 truth 来自旧 LLM 预标注/修正口径，非人工金标；v3.1 的增益主要来自把规则层全部送 LLM 读原文，而不是只审 needs_llm 残差。</p>`;
+
+  const bstat = au.status, pt = au.person_subset;
+  const aTypeV31 = Object.entries(au.by_type_v31).map(([t, d]) => `${esc(t)} ${d.match}/${d.n}`).join(' · ');
+  const aTypeV30 = Object.entries(au.by_type_v30).map(([t, d]) => `${esc(t)} ${d.match}/${d.n}`).join(' · ');
+  const ci = (x) => `[${(x[0]*100).toFixed(1)}%, ${(x[1]*100).toFixed(1)}%]`;
+  $('#v31-audit').innerHTML = `<h4>随机盲审：规则层 200 条简单随机源事件（seed ${au.seed}）</h4>
+    <p style="margin:0 0 8px;font-size:12.5px;color:var(--muted);line-height:1.75">盲审只给原句/上下文/事件类型/说话人/引语，不给任何规则或 v3.1 判定；样本为规则层 6,694 条源事件简单随机 200 条（同一源事件拆出的多条二元边按 1 条计）。盲审状态：clear ${bstat.clear ?? 0} · invalid ${au.valid_false} · unclear ${au.unclear}。在 clear 可比的 ${au.n_clear} 条上：v3.1 一致 ${au.v31_match}/${au.n_clear} = ${pctTxt(au.v31_rate)}（Wilson 95% CI ${ci(au.v31_ci95)}），重放的 v3.0 生产层一致 ${au.v30_match}/${au.n_clear} = ${pctTxt(au.v30_rate)}（CI ${ci(au.v30_ci95)}）；全部 ${num(au.direct_common)} 条源事件中 v3.0→v3.1 判定签名相同 ${num(au.direct_same)} 条（${pctTxt(au.direct_same/au.direct_common)}）。人物受话子集 ${pt.n} 条中，任一受话人重合 ${pt.match_any_overlap} 条（${pctTxt(pt.match_rate_any_overlap)}）、集合完全一致 ${pt.exact_same_set} 条（${pctTxt(pt.exact_same_set_rate)}）。分类型（一致/可比）：v3.1 ${aTypeV31}；v3.0 ${aTypeV30}。边界：同模型族 LLM 盲审，不是独立人工金标；invalid ${au.valid_false}/${au.n} 多为规则层说话人错标——v3.1 只复核受话人，未改说话人。</p>`;
+
+  const hr = r.human_review;
+  const hrCands = [
+    ['production_v3', '生产合并 v3（当前）'],
+    ['rule_v3', 'v3 规则层（复核包展示）'],
+    ['pilot_llm', '试点 LLM 判定'],
+    ['pre_annotation_truth', '预标注参照（200 条口径）'],
+    ['v2', 'v2 冻结基线']
+  ];
+  const hrEx = (cat, k) => `${hr.by_category[cat].exact[k].exact}/${hr.by_category[cat].n}（${pct(hr.by_category[cat].exact[k].rate,1)}）`;
+  $('#hr-kpis').innerHTML = [
+    kpi('复核完成度', `${hr.coverage.answered}/${hr.coverage.total_items}`, `agree 51 · 选 LLM 51 · 选 v3 7 · 自填 ${hr.choices.other} · 跳过 ${hr.coverage.unclear}`, 'tone-gold'),
+    kpi('人工确认 · 试点 LLM', pct(hr.candidates.pilot_llm.exact_rate,1), `精确匹配 ${hr.candidates.pilot_llm.exact}/118 · 元素级 F1 ${hr.candidates.pilot_llm.f1.toFixed(3)} · P ${hr.candidates.pilot_llm.precision.toFixed(3)} / R ${hr.candidates.pilot_llm.recall.toFixed(3)}`, 'tone-green'),
+    kpi('人工确认 · 生产 v3', pct(hr.candidates.production_v3.exact_rate,1), `规则层 ${pct(hr.candidates.rule_v3.exact_rate,1)} · 预标注参照 ${pct(hr.candidates.pre_annotation_truth.exact_rate,1)} · v2 ${pct(hr.candidates.v2.exact_rate,1)}`, 'tone-c'),
+    kpi('needs_llm=False 漏检', `${hr.needs_llm.false.choices.llm} 条`, `人工选 LLM ${hr.needs_llm.false.choices.llm}/${hr.needs_llm.false.n} · 试点 LLM ${pct(hr.needs_llm.false.exact_rate.pilot_llm,1)} vs 规则层 ${pct(hr.needs_llm.false.exact_rate.rule_v3,1)}`, 'tone-n')
+  ].join('');
+  $('#hr-table tbody').innerHTML = hrCands.map(([k, label]) => {
+    const a = hr.candidates[k];
+    return `<tr><td>${esc(label)}</td><td class="num strong">${a.exact}/${a.n}（${pct(a.exact_rate,1)}）</td><td class="num">${hrEx('contest', k)}</td><td class="num">${hrEx('spot', k)}</td><td class="num">${hrEx('edge', k)}</td><td class="num">${a.f1.toFixed(3)}</td></tr>`;
+  }).join('');
+  const ng = hr.needs_llm, sn = hr.sensitivity;
+  const deltaPp = ((sn.new_strict_accuracy - sn.old_strict_accuracy) * 100);
+  const deltaTxt = (deltaPp >= 0 ? '+' : '') + deltaPp.toFixed(1) + 'pp';
+  $('#hr-note').innerHTML = `<h4>复核发现与下一步</h4>
+    <p style="margin:0;font-size:12.5px;color:var(--muted);line-height:1.75">① 试点 LLM 在定向样本上精确匹配 ${pct(hr.candidates.pilot_llm.exact_rate,1)}，明显高于生产合并 v3 的 ${pct(hr.candidates.production_v3.exact_rate,1)} 与规则层 ${pct(hr.candidates.rule_v3.exact_rate,1)}；差距主要来自 LLM 覆盖范围（needs_llm 门槛）与生产合并输出差异，不是同一层的公平比较。<br>② needs_llm=False 的 ${ng.false.n} 条里人工仍有 ${ng.false.choices.llm} 条选 LLM：该组试点 LLM 精确率 ${pct(ng.false.exact_rate.pilot_llm,1)}、规则层仅 ${pct(ng.false.exact_rate.rule_v3,1)}，门槛存在假阴性，是下一版最明确的扩展点。<br>③ 把 ${sn.reviewed_in_evaluable} 条复核子集的人工裁决替换进 200 条评估，strict 从 ${pct(sn.old_strict_accuracy,1)} 变为 ${pct(sn.new_strict_accuracy,1)}（${sn.new_correct}/${sn.n_evaluable}，${deltaTxt}）；子集非随机，不能外推为全语料准确率。<br>④ ${hr.customs.length} 条自填多为“众人/群体代词”与多受话情形，v3 与 LLM 均会漏判或误配——v3.1 已按统一口径重新处理 group_pronoun、非名册受话（external）与明确并列多受话（拆为多条二元边），并在 200 条随机盲审中复核。</p>`;
+
+  const cf = r.confidence, k = cf.known_case;
+  const confLabel = {'1.0': 'high (1.0)', '0.6': 'medium (0.6)', '0.3': 'low (0.3)'};
+  const distTxt = Object.entries(cf.dist || {}).map(([conf, n]) => `${confLabel[conf] || conf}：${num(n)} 条`).join(' · ');
+  $('#rel-confidence').innerHTML = (cf.low_conf_share > 0 && k)
+    ? `<b>低可靠拦截：</b>低可靠事件占 ${pct(cf.low_conf_share,2)}；典型是 ${esc(k.pair[0])}—${esc(k.pair[1])}，${k.raw_events} 条事件全部低可靠，类型加权仅 ${k.type_weighted.toFixed(2)}，综合强度 ${k.relation_strength.toFixed(3)}，排名从 ${k.rank_raw} 降到 ${k.rank_strength}。这类边在图上仍保留证据，但不进入强关系叙述。`
+    : `<b>证据置信度（v3.1 全量 LLM 受话复核层）：</b>${num(cf.n_events)} 条二元事件由 LLM 读原文复核后的受话判定层给出（${distTxt}）；规则层 6,694 条源事件中 keep ${num(mg.verdict_counts.keep)}、fix ${num(mg.verdict_counts.fix)}、unclear ${num(mg.verdict_counts.unclear)}、fix 空 ${mg.fix_empty}。外部受话 ${num(lc.n_events_external)} 条（kind=external，保留原文称谓）与 unresolved ${num(lc.n_events_unresolved)} 条（其中 needs_llm=${num(lc.n_events_needs_llm)}）不进入边权；多人受话 ${mg.multi_recipient_events} 条按原文明确并列拆为多条二元边；group ${num(lc.n_events_group)} 条、self ${num(lc.n_events_self)} 条单列。`;
+})();
+
+// ================= 后四十回 =================
+(function renderCont(){
+  const c = DATA.cont;
+  const cmp = c.comparisons.find(x => x.pair[1] === '程本_81_120') || c.comparisons[c.comparisons.length-1];
+  const r81 = c.ranges['程本_81_120'];
+  $('#cont-kpis').innerHTML = [
+    kpi('81–120 事件 / 边', `${num(r81.n_events)} / ${num(r81.n_edges)}`, `${r81.n_communities} 个社群 · 模块度 ${r81.modularity}`, 'tone-gold'),
+    kpi('活跃人物', `${cmp.n_nodes_active_b} / 80`, '至少 1 条事件；1–80 为 79 / 80'),
+    kpi('度排名相关', cmp.spearman_degree_all80.toFixed(4), `top10 重合 ${cmp.top10_degree_overlap}/10 · 共同边 ${cmp.n_common_edges}`, 'tone-n'),
+    kpi('社群 ARI', cmp.community_ari.toFixed(4), `NMI ${cmp.community_nmi.toFixed(4)} · 边权 ρ ${cmp.spearman_edge_weight_common.toFixed(4)}`, 'tone-c')
+  ].join('');
+
+  $('#cont-bands').innerHTML = BAND_LAYERS.map(b => {
+    const d = c.band_type_mix[b];
+    if (!d) return '';
+    const segs = Object.entries(TYPE_COLORS).map(([t,color]) => {
+      const v = d[t] || 0;
+      return `<span class="seg" style="width:${(v*100).toFixed(3)}%;background:${color}" title="${t} ${pct(v,2)}"></span>`;
+    }).join('');
+    return `<div class="band-row">
+      <div class="band-label">${b}</div>
+      <div class="band-num">${num(d.n_events)} 事件<br><span>${d.per_chapter}/回</span></div>
+      <div class="band-track">${segs}</div>
+    </div>`;
+  }).join('');
+
+  $('#cont-char-table tbody').innerHTML = c.characters.map(x => `
+    <tr>
+      <td><b>${esc(x.name)}</b></td>
+      <td class="num" data-v="${x.deg80}">${num(x.deg80,1)}</td>
+      <td class="num" data-v="${x.rank80}">${x.rank80}</td>
+      <td class="num" data-v="${x.deg8120}">${num(x.deg8120,1)}</td>
+      <td class="num" data-v="${x.rank8120}">${x.rank8120}</td>
+      <td class="num" data-v="${x.active}">${x.active}</td>
+      <td class="num" data-v="${x.perchap}">${x.perchap.toFixed(2)}</td>
+      <td class="num ${x.change>0?'up':(x.change<0?'down':'')}" data-v="${x.change}">${signed(x.change)}</td>
+      <td>${x.group ? `<span class="gid">G${x.group}</span>` : '<span class="gid g0">—</span>'}</td>
+    </tr>`).join('');
+
+  $('#cont-communities').innerHTML = c.communities.map(g => `
+    <article class="comm">
+      <div class="comm-head"><span class="idx">G${g.id}</span><h4>${esc(g.title)}</h4><span class="chip">${g.size} 人</span></div>
+      <p>${g.members.map(esc).join(' · ')}</p>
+    </article>`).join('');
+
+  $('#cont-top-edges tbody').innerHTML = c.top_edges.map(e => `
+    <tr><td><b>${esc(e.pair[0])}</b> — ${esc(e.pair[1])}</td><td class="num" data-v="${e.weight}">${num(e.weight)}</td></tr>`).join('');
+
+  $('#cont-risers tbody').innerHTML = c.edge_risers.map(e => `
+    <tr><td><b>${esc(e.pair[0])}</b> — ${esc(e.pair[1])}</td>
+    <td class="num" data-v="${e.w_1_80}">${num(e.w_1_80)}</td>
+    <td class="num" data-v="${e.w_81_120}">${num(e.w_81_120)}</td>
+    <td class="num strong" data-v="${e.ratio_per_chapter}">${num(e.ratio_per_chapter,1)}×</td></tr>`).join('');
+
+  const oov = c.oov.map(x => `${esc(x.name)}（${x.count}）`).join('、');
+  $('#cont-warnings').innerHTML = `<b>1. 底本与作者的混淆：</b>81–120 的差异同时包含续作者文风与程甲本编辑层。版本控制显示 1–80 与庚辰本逐字相同（仅第 14 回 13 处异体字），所以“换底本”本身可忽略，但“作者—底本”仍无法完全分离。<br>
+  <b>2. OOV 只是粗筛：</b>后四十回用同一 80 人表，未入表人物只统计覆盖率。发言动词窗口的 OOV 候选包括 ${oov} 等，多数是“便說/眾人/那人”这类叙述词，不是人物名，未进入任何网络。<br>
+  <b>3. 事件类型以對話为主：</b>81–120 對話占 91.3–93.8%，衝突/幫助的百分比变化虽然方向清楚，但绝对量小，不能单独支撑“续书更平和/更温情”的结论。<br>
+  <b>4. 每回强度比有平滑：</b>上升边用 +1 平滑后的每回比值，低基数对（如 1 vs 45）会被放大；应结合 1–80 的绝对量一起读。<br>
+  <b>5. 覆盖率：</b>81–120 段落人物命中率 ${pct(c.coverage.min,1)}–${pct(c.coverage.max,1)}，与人物表规模一致；未命中段落多为纯叙述/诗词。`;
+})();
+
+// ================= 脂批分层 =================
+(function renderLayers(){
+  const L = DATA.layers;
+  const vStats = Object.values(L.version_layers);
+  const pStats = Object.values(L.position_layers);
+  const totalV = vStats.reduce((a,b) => a+b.n_comments, 0);
+  const totalP = pStats.reduce((a,b) => a+b.n_comments, 0);
+  $('#layer-kpis').innerHTML = [
+    kpi('版本层批语', num(totalV), `甲戌 ${num(L.version_layers['甲戌本'].n_comments)} · 庚辰 ${num(L.version_layers['庚辰本'].n_comments)} · 蒙府 ${num(L.version_layers['蒙府本'].n_comments)}`),
+    kpi('批型层批语', num(totalP), `侧批 ${num(L.position_layers['侧批'].n_comments)} · 双行夹批 ${num(L.position_layers['双行夹批'].n_comments)}`, 'tone-n'),
+    kpi('版本层 NCAG 相关', L.version_stability['甲戌本 vs 庚辰本'].spearman_ncag.toFixed(3), '甲戌 vs 庚辰；蒙府参与时降到 0.52–0.54', 'tone-gold'),
+    kpi('批型层 NCAG 相关', L.position_stability['侧批 vs 眉批'].spearman_ncag.toFixed(3), '侧批 vs 眉批；双行夹批 vs 回前总批 0.554', 'tone-green')
+  ].join('');
+
+  let layerMode = 'version';
+  let bayesMode = 'top';
+
+  function layerCard(d){
+    const top = d.top || [];
+    const bottom = d.bottom || [];
+    const bands = ['1-20','21-40','41-60','61-80'];
+    const total = Object.values(d.band_dist).reduce((a,b)=>a+b,0) || 1;
+    const mini = bands.map(b => `<span style="flex:${(d.band_dist[b]||0)/total}" title="${b}: ${d.band_dist[b]||0} 条"></span>`).join('');
+    const list = (rows, pos) => rows.length ? rows.map(x => `<li><span class="nm">${esc(x.name)}</span><span class="vv">${x.count} 条 · <span class="${ncolor(x.ncag_layer)}">${x.ncag_layer.toFixed(1)}</span></span></li>`).join('') : '<li><span class="nm" style="color:var(--muted)">样本不足，未列</span></li>';
+    return `<article class="layer-card">
+      <div class="layer-head"><h4>${esc(d.name)}</h4><span class="chip">${num(d.n_comments)} 条</span></div>
+      <div class="layer-meta">${d.n_chapters} 回 · 平均第 ${d.mean_chapter} 回 · 提及 ${d.n_characters_mentioned} 人 · 先验均值 ${d.prior_mean}</div>
+      <div class="mini-band">${mini}</div>
+      <div class="layer-cols">
+        <div><div class="mini-title">高关注端点</div><ul class="mini-list">${list(top,true)}</ul></div>
+        <div><div class="mini-title">低关注端点</div><ul class="mini-list">${list(bottom,false)}</ul></div>
+      </div>
+    </article>`;
+  }
+
+  function renderLayerCards(){
+    const set = layerMode === 'version' ? L.version_layers : L.position_layers;
+    $('#layer-cards').innerHTML = Object.values(set).map(layerCard).join('');
+    const stab = layerMode === 'version' ? L.version_stability : L.position_stability;
+    $('#layer-stability-table tbody').innerHTML = Object.entries(stab).map(([k,v]) => `
+      <tr><td>${esc(k)}</td><td class="num" data-v="${v.n_common}">${v.n_common}</td>
+      <td class="num" data-v="${v.spearman_rate}">${v.spearman_rate.toFixed(3)}</td>
+      <td class="num" data-v="${v.spearman_ncag}">${v.spearman_ncag.toFixed(3)}</td>
+      <td class="num" data-v="${v.top8_jaccard}">${v.top8_jaccard.toFixed(3)}</td></tr>`).join('');
+  }
+
+  $$('.pill[data-layer-mode]').forEach(btn => btn.addEventListener('click', () => {
+    layerMode = btn.dataset.layerMode;
+    $$('.pill[data-layer-mode]').forEach(b => b.classList.toggle('active', b === btn));
+    renderLayerCards();
+  }));
+
+  renderLayerCards();
+
+  const bandRows = [];
+  Object.entries(L.band_controlled).forEach(([band, rec]) => {
+    Object.entries(rec).forEach(([k,v]) => {
+      if (k.includes(' vs ') && v && v.spearman_ncag !== undefined) {
+        bandRows.push(`<tr><td>${esc(band)}</td><td>${esc(k)}</td>
+          <td class="num" data-v="${v.n_common}">${v.n_common}</td>
+          <td class="num" data-v="${v.spearman_rate}">${v.spearman_rate.toFixed(3)}</td>
+          <td class="num" data-v="${v.spearman_ncag}">${v.spearman_ncag.toFixed(3)}</td></tr>`);
+      }
+    });
+  });
+  $('#layer-band-table tbody').innerHTML = bandRows.join('');
+
+  function renderBayes(){
+    const rows = bayesMode === 'top' ? L.bayes.top10 : L.bayes.bottom10;
+    $('#bayes-table tbody').innerHTML = rows.map(x => `
+      <tr><td class="num" data-v="${x.rank_bayes}">${x.rank_bayes}</td>
+      <td><b>${esc(x.name)}</b></td>
+      <td class="num" data-v="${x.c}">${x.c}</td>
+      <td class="num" data-v="${x.opp}">${num(x.opp)}</td>
+      <td class="num" data-v="${x.p_post}">${x.p_post.toFixed(3)}</td>
+      <td class="num ${ncolor(x.ncag_orig)}" data-v="${x.ncag_orig}">${x.ncag_orig.toFixed(1)}</td>
+      <td class="num strong ${ncolor(x.ncag_bayes)}" data-v="${x.ncag_bayes}">${x.ncag_bayes.toFixed(1)}</td>
+      <td class="num ${x.rank_change>0?'up':(x.rank_change<0?'down':'')}" data-v="${x.rank_change}">${signed(x.rank_change)}</td></tr>`).join('');
+  }
+  $$('.pill[data-bayes]').forEach(btn => btn.addEventListener('click', () => {
+    bayesMode = btn.dataset.bayes;
+    $$('.pill[data-bayes]').forEach(b => b.classList.toggle('active', b === btn));
+    renderBayes();
+  }));
+  renderBayes();
+
+  $('#layer-caveats').innerHTML = `<b>四条边界：</b><br>${L.caveats.map((x,i) => `${i+1}. ${esc(x)}`).join('<br>')}<br><b>怎么读：</b>版本层的“甲戌/庚辰/蒙府”是批语保存于哪种抄本，不是写作年代；甲戌本集中在前二十回，必须看同回目带控制。批型层是文本层次，不是严格时间序列。机会校正只按人物出场回目的批语数，未控制批语长度与批者身份。`;
+})();
+
+// ================= 外部研究 =================
+(function renderLit(){
+  const L = DATA.lit;
+  $('#lit-boundary').innerHTML = `<b>无金标边界：</b>${esc(L.boundary)}`;
+  $('#lit-studies').innerHTML = L.studies.map(s => `
+    <article class="study">
+      <div class="year">${esc(s.tag)}</div>
+      <h4>${esc(s.title)}</h4>
+      <div class="cite">${esc(s.authors)} · ${esc(s.venue)}${s.link ? ` · <a href="${esc(s.link)}" target="_blank" rel="noopener">原文</a>` : ''}</div>
+      <p class="method"><b>方法：</b>${esc(s.method)}</p>
+      <ul>${s.findings.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+      <div class="kv ok">能用什么</div>
+      <ul>${s.can.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+      <div class="kv no">不能用什么</div>
+      <ul>${s.cannot.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+    </article>`).join('');
+
+  $('#lit-compare tbody').innerHTML = L.compare.map(row => `<tr><td><b>${esc(row[0])}</b></td><td>${esc(row[1])}</td><td>${esc(row[2])}</td></tr>`).join('');
+  $('#lit-questions').innerHTML = L.questions.map(([q,a]) => `<article class="card"><h4>${esc(q)}</h4><p style="margin:0;font-size:12.5px;color:var(--muted)">${esc(a)}</p></article>`).join('');
+  $('#lit-refs').innerHTML = `<ol style="margin:0;padding-left:20px">
+    <li>Fan C, Li Y. Network Extraction and Analysis of Character Relationships in Chinese Literary Works. <i>Computational Intelligence and Neuroscience</i>, 2022: 7295834. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9124099/" target="_blank" rel="noopener">PMC9124099</a></li>
+    <li>陈蕾, 胡亦旻, 艾苇, 胡俊峰. 《红楼梦》中社会权势关系的提取及网络构建. <i>中文信息学报</i>, 2015, 29(5): 189–197+207.</li>
+    <li>潘欣源. 计算机时代下的大观园——通过复杂网络研究红楼梦人物关系. <i>科技资讯</i>, 2015(26): 259–260.</li>
+    <li>Granovetter M S. The Strength of Weak Ties. <i>American Journal of Sociology</i>, 1973, 78(6): 1360–1380. <a href="https://doi.org/10.1086/225469" target="_blank" rel="noopener">doi</a></li>
+  </ol>`;
+})();
+</script>
+</body>
+</html>

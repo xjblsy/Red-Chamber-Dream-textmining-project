@@ -1,0 +1,1504 @@
+{
+ "schema": "hlm-recipient-review/1",
+ "exported_at": "2026-12-15T04:42:52.732Z",
+ "total_items": 118,
+ "answered": 118,
+ "answers": [
+  {
+   "choice": "llm",
+   "rid": "R001",
+   "sample_id": "S002",
+   "category": "contest",
+   "v3_names": [],
+   "llm_names": [
+    "賈母"
+   ],
+   "ts": "2026-12-14T14:32:37.835Z"
+  },
+  {
+   "choice": "v3",
+   "rid": "R002",
+   "sample_id": "S003",
+   "category": "contest",
+   "v3_names": [
+    "王夫人"
+   ],
+   "llm_names": [
+    "周瑞家的"
+   ],
+   "ts": "2026-12-14T14:33:15.501Z"
+  },
+  {
+   "choice": "agree",
+   "rid": "R003",
+   "sample_id": "S004",
+   "category": "contest",
+   "v3_names": [
+    "林黛玉"
+   ],
+   "llm_names": [
+    "林黛玉"
+   ],
+   "ts": "2026-12-14T14:33:33.792Z"
+  },
+  {
+   "choice": "other",
+   "rid": "R004",
+   "sample_id": "S018",
+   "category": "contest",
+   "v3_names": [
+    "王熙鳳"
+   ],
+   "llm_names": [
+    "王熙鳳"
+   ],
+   "ts": "2026-12-14T14:34:30.258Z",
+   "custom": "平儿、王熙凤、贾琏"
+  },
+  {
+   "choice": "llm",
+   "rid": "R005",
+   "sample_id": "S024",
+   "category": "contest",
+   "v3_names": [
+    "賈政"
+   ],
+   "llm_names": [
+    "賈寶玉"
+   ],
+   "ts": "2026-12-14T14:35:19.151Z"
+  },
+  {
+   "choice": "agree",
+   "rid": "R006",
+   "sample_id": "S026",
+   "category": "contest",
+   "v3_names": [
+    "王夫人"
+   ],
+   "llm_names": [
+    "王夫人"
+   ],
+   "ts": "2026-12-14T14:35:47.657Z"
+  },
+  {
+   "choice": "other",
+   "rid": "R007",
+   "sample_id": "S029",
+   "category": "contest",
+   "v3_names": [],
+   "llm_names": [
+    "賈寶玉",
+    "林黛玉"
+   ],
+   "ts": "2026-12-14T14:36:24.782Z",
+   "custom": "宝钗、黛玉"
+  },
+  {
+   "choice": "agree",
+   "rid": "R008",
+   "sample_id": "S030",
+   "category": "contest",
+   "v3_names": [
+    "李嬤嬤"
+   ],
+   "llm_names": [
+    "李嬤嬤"
+   ],
+   "ts": "2026-12-14T14:36:48.689Z"
+  },
+  {
+   "choice": "agree",
+   "rid": "R009",
+   "sample_id": "S033",
+   "category": "contest",
+   "v3_names": [
+    "賈環"
+   ],
+   "llm_names": [
+    "賈環"
+   ],
+   "ts": "2026-12-14T14:37:06.983Z"
+  },
+  {
+   "choice": "llm",
+   "rid": "R010",
+   "sample_id": "S041",
+   "category": "contest",
+   "v3_names": [
+    "茗煙"
+   ],
+   "llm_names": [
+    "小紅"
+   ],
+   "ts": "2026-12-14T14:37:43.036Z"
+  },
+  {
+   "choice": "other",
+   "rid": "R011",
+   "sample_id": "S042",
+   "category": "contest",
+   "v3_names": [
+    "眾人"
+   ],
+   "llm_names": [
+    "趙姨娘"
+   ],
+   "ts": "2026-12-14T14:38:00.206Z",
+   "custom": "王夫人、赵姨娘"
+  },
+  {
+   "choice": "v3",
+   "rid": "R012",
+   "sample_id": "S044",
+   "category": "contest",
+   "v3_names": [
+    "眾人",
+    "林黛玉"
+   ],
+   "llm_names": [
+    "眾人"
+   ],
+   "ts": "2026-12-14T14:38:30.823Z"
+  },
+  {
+   "choice": "agree",
+   "rid": "R013",
+   "sample_id": "S045",
+   "category": "contest",
+   "v3_names": [
+    "賈惜春"
+   ],
+   "llm_names": [
+    "賈惜春"
+   ],
+   "ts": "2026-12-14T14:42:07.599Z",
+   "custom": ""
+  },
+  {
+   "choice": "llm",
+   "rid": "R014",
+   "sample_id": "S047",
+   "category": "contest",
+   "v3_names": [
+    "小紅"
+   ],
+   "llm_names": [
+    "ext:墜兒"
+   ],
+   "ts": "2026-12-14T14:43:09.441Z"
+  },
+  {
+   "choice": "llm",
+   "rid": "R015",
+   "sample_id": "S049",
+   "category": "contest",
+   "v3_names": [
+    "賈寶玉"
+   ],
+   "llm_names": [
+    "馮紫英"
+   ],
+   "ts": "2026-12-14T14:44:15.851Z"
+  },
+  {
+   "choice": "llm",
+   "rid": "R016",
+   "sample_id": "S051",
+   "category": "contest",
+   "v3_names": [],
+   "llm_names": [
+    "薛寶釵"
+   ],
+   "ts": "2026-12-14T14:44:31.064Z"
+  },
+  {
+   "choice": "llm",
+   "rid": "R017",
+   "sample_id": "S061",
+   "category": "contest",
+   "v3_names": [],
+   "llm_names": [
+    "賈寶玉"
+   ],
+   "ts": "2026-12-14T14:44:40.653Z"
+  },
+  {
+   "choice": "llm",
+   "rid": "R018",
+   "sample_id": "S063",
+   "category": "contest",
+   "v3_names": [],
+   "llm_names": [
+    "林黛玉"
+   ],
+   "ts": "2026-12-14T14:44:49.537Z"
+  },
+  {
+   "choice": "llm",
+   "rid": "R019",
+   "sample_id": "S064",
+   "category": "contest",
+   "v3_names": [
+    "賈寶玉"
+   ],
+   "llm_names": [
+    "金釧兒"
+   ],
+   "ts": "2026-12-14T14:44:59.293Z"
+  },
+  {
+   "choice": "other",
+   "rid": "R020",
+   "sample_id": "S066",
+   "category": "contest",
+   "v3_names": [
+    "賈寶玉"
+   ],
+   "llm_names": [
+    "襲人"
+   ],
+   "ts": "2026-12-14T14:45:38.658Z",
+   "custom": "贾宝玉、袭人"
+  },
+  {
+   "choice": "v3",
+   "rid": "R021",
+   "sample_id": "S072",
+   "category": "contest",
+   "v3_names": [
+    "眾人",
+    "史湘雲"
+   ],
+   "llm_names": [
+    "史湘雲"
+   ],
+   "ts": "2026-12-14T14:46:06.677Z"
+  },
+  {
+   "choice": "llm",
+   "rid": "R022",
+   "sample_id": "S073",
+   "category": "contest",
+   "v3_names": [
+    "林黛玉"
+   ],
+   "llm_names": [
+    "賈寶玉"
+   ],
+   "ts": "2026-12-14T14:47:21.254Z"
+  },
+  {
+   "choice": "agree",
+   "rid": "R023",
+   "sample_id": "S074",
+   "category": "contest",
+   "v3_names": [
+    "賈寶玉"
+   ],
+   "llm_names": [
+    "賈寶玉"
+   ],
+   "ts": "2026-12-14T14:47:32.143Z"
+  },
+  {
+   "choice": "agree",
+   "rid": "R024",
+   "sample_id": "S083",
+   "category": "contest",
+   "v3_names": [
+    "眾人"
+   ],
+   "llm_names": [
+    "眾人"
+   ],
+   "ts": "2026-12-14T14:47:46.686Z"
+  },
+  {
+   "choice": "llm",
+   "rid": "R025",
+   "sample_id": "S084",
+   "category": "contest",
+   "v3_names": [],
+   "llm_names": [
+    "襲人"
+   ],
+   "ts": "2026-12-14T14:48:12.424Z"
+  },
+  {
+   "choice": "agree",
+   "rid": "R026",
+   "sample_id": "S086",
+   "category": "contest",
+   "v3_names": [
+    "眾人"
+   ],
+   "llm_names": [
+    "眾人"
+   ],
+   "ts": "2026-12-14T14:48:21.658Z"
+  },
+  {
+   "choice": "agree",
+   "rid": "R027",
+   "sample_id": "S087",
+   "category": "contest",
+   "v3_names": [
+    "眾人",
+    "賈探春"
+   ],
+   "llm_names": [
+    "眾人",
+    "賈探春"
+   ],
+   "ts": "2026-12-14T14:48:26.329Z"
+  },
+  {
+   "choice": "llm",
+   "rid": "R028",
+   "sample_id": "S091",
+   "category": "contest",
+   "v3_names": [],
+   "llm_names": [
+    "賈母"
+   ],
+   "ts": "2026-12-14T14:49:01.911Z"
+  },
+  {
+   "choice": "agree",
+   "rid": "R029",
+   "sample_id": "S094",
+   "category": "contest",
+   "v3_names": [
+    "賈母"
+   ],
+   "llm_names": [
+    "賈母"
+   ],
+   "ts": "2026-12-14T14:49:14.793Z"
+  },
+  {
+   "choice": "agree",
+   "rid": "R030",
+   "sample_id": "S096",
+   "category": "contest",
+   "v3_names": [
+    "賈探春"
+   ],
+   "llm_names": [
+    "賈探春"
+   ],
+   "ts": "2026-12-14T14:49:22.448Z"
+  },
+  {
+   "choice": "agree",
+   "rid": "R031",
+   "sample_id": "S098",
+   "category": "contest",
+   "v3_names": [
+    "劉姥姥"
+   ],
+   "llm_names": [
+    "劉姥姥"
+   ],
+   "ts": "2026-12-14T14:49:25.079Z"
+  },
+  {
+   "choice": "llm",
+   "rid": "R032",
+   "sample_id": "S100",
+   "category": "contest",
+   "v3_names": [
+    "眾人"
+   ],
+   "llm_names": [
+    "賈寶玉"
+   ],
+   "ts": "2026-12-14T14:49:44.528Z"
+  },
+  {
+   "choice": "agree",
+   "rid": "R033",
+   "sample_id": "S102",
+   "category": "contest",
+   "v3_names": [
+    "賈母"
+   ],
+   "llm_names": [
+    "賈母"
+   ],
+   "ts": "2026-12-14T14:49:51.602Z"
+  },
+  {
+   "choice": "llm",
+   "rid": "R034",
+   "sample_id": "S106",
+   "category": "contest",
+   "v3_names": [
+    "賈母"
+   ],
+   "llm_names": [
+    "平兒"
+   ],
+   "ts": "2026-12-14T14:50:00.892Z"
+  },
+  {
+   "custom": "林之孝家的",
+   "choice": "other",
+   "rid": "R035",
+   "sample_id": "S107",
+   "category": "contest",
+   "v3_names": [],
+   "llm_names": [],
+   "ts": "2026-12-14T14:50:28.834Z"
+  },
+  {
+   "choice": "llm",
+   "rid": "R036",
+   "sample_id": "S109",
+   "category": "contest",
+   "v3_names": [],
+   "llm_names": [
+    "ext:琥珀"
+   ],
+   "ts": "2026-12-14T14:50:39.021Z"
+  },
+  {
+   "choice": "llm",
+   "rid": "R037",
+   "sample_id": "S111",
+   "category": "contest",
+   "v3_names": [
+    "平兒",
+    "襲人"
+   ],
+   "llm_names": [
+    "襲人"
+   ],
+   "ts": "2026-12-14T14:52:26.180Z"
+  },
+  {
+   "choice": "other",
+   "rid": "R038",
+   "sample_id": "S113",
+   "category": "contest",
+   "v3_names": [
+    "王熙鳳"
+   ],
+   "llm_names": [
+    "王熙鳳"
+   ],
+   "ts": "2026-12-14T14:53:16.795Z",
+   "custom": "众人"
+  },
+  {
+   "choice": "llm",
+   "rid": "R039",
+   "sample_id": "S116",
+   "category": "contest",
+   "v3_names": [
+    "眾人",
+    "賈母",
+    "王熙鳳",
+    "薛姨媽"
+   ],
+   "llm_names": [
+    "王熙鳳"
+   ],
+   "ts": "2026-12-14T14:53:30.944Z"
+  },
+  {
+   "choice": "llm",
+   "rid": "R040",
+   "sample_id": "S119",
+   "category": "contest",
+   "v3_names": [
+    "邢夫人"
+   ],
+   "llm_names": [
+    "賈赦"
+   ],
+   "ts": "2026-12-14T14:53:39.730Z"
+  },
+  {
+   "choice": "agree",
+   "rid": "R041",
+   "sample_id": "S122",
+   "category": "contest",
+   "v3_names": [
+    "史湘雲"
+   ],
+   "llm_names": [
+    "史湘雲"
+   ],
+   "ts": "2026-12-14T14:54:22.798Z"
+  },
+  {
+   "choice": "agree",
+   "rid": "R042",
+   "sample_id": "S124",
+   "category": "contest",
+   "v3_names": [
+    "眾人"
+   ],
+   "llm_names": [
+    "眾人"
+   ],
+   "ts": "2026-12-14T14:54:27.751Z"
+  },
+  {
+   "choice": "llm",
+   "rid": "R043",
+   "sample_id": "S125",
+   "category": "contest",
+   "v3_names": [],
+   "llm_names": [
+    "賈寶玉"
+   ],
+   "ts": "2026-12-14T14:54:36.806Z"
+  },
+  {
+   "custom": "李紈",
+   "choice": "other",
+   "rid": "R044",
+   "sample_id": "S127",
+   "category": "contest",
+   "v3_names": [],
+   "llm_names": [
+    "眾人"
+   ],
+   "ts": "2026-12-14T14:55:12.012Z"
+  },
+  {
+   "choice": "llm",
+   "rid": "R045",
+   "sample_id": "S131",
+   "category": "contest",
+   "v3_names": [],
+   "llm_names": [
+    "襲人"
+   ],
+   "ts": "2026-12-14T14:55:42.004Z"
+  },
+  {
+   "choice": "llm",
+   "rid": "R046",
+   "sample_id": "S132",
+   "category": "contest",
+   "v3_names": [],
+   "llm_names": [
+    "麝月"
+   ],
+   "ts": "2026-12-14T14:55:49.117Z"
+  },
+  {
+   "choice": "llm",
+   "rid": "R047",
+   "sample_id": "S133",
+   "category": "contest",
+   "v3_names": [],
+   "llm_names": [
+    "襲人"
+   ],
+   "ts": "2026-12-14T14:55:54.954Z"
+  },
+  {
+   "choice": "agree",
+   "rid": "R048",
+   "sample_id": "S135",
+   "category": "contest",
+   "v3_names": [
+    "眾人"
+   ],
+   "llm_names": [
+    "眾人"
+   ],
+   "ts": "2026-12-14T14:57:16.550Z"
+  },
+  {
+   "choice": "llm",
+   "rid": "R049",
+   "sample_id": "S137",
+   "category": "contest",
+   "v3_names": [
+    "尤氏"
+   ],
+   "llm_names": [
+    "眾人"
+   ],
+   "ts": "2026-12-14T14:57:50.016Z"
+  },
+  {
+   "choice": "agree",
+   "rid": "R050",
+   "sample_id": "S138",
+   "category": "contest",
+   "v3_names": [
+    "眾人"
+   ],
+   "llm_names": [
+    "眾人"
+   ],
+   "ts": "2026-12-14T14:57:53.457Z"
+  },
+  {
+   "choice": "agree",
+   "rid": "R051",
+   "sample_id": "S143",
+   "category": "contest",
+   "v3_names": [
+    "薛姨媽"
+   ],
+   "llm_names": [
+    "薛姨媽"
+   ],
+   "ts": "2026-12-14T14:58:05.570Z"
+  },
+  {
+   "choice": "other",
+   "rid": "R052",
+   "sample_id": "S147",
+   "category": "contest",
+   "v3_names": [
+    "藕官"
+   ],
+   "llm_names": [],
+   "ts": "2026-12-14T14:58:41.060Z",
+   "custom": "鶯兒"
+  },
+  {
+   "choice": "llm",
+   "rid": "R053",
+   "sample_id": "S148",
+   "category": "contest",
+   "v3_names": [],
+   "llm_names": [
+    "趙姨娘"
+   ],
+   "ts": "2026-12-14T14:59:14.274Z"
+  },
+  {
+   "choice": "llm",
+   "rid": "R054",
+   "sample_id": "S150",
+   "category": "contest",
+   "v3_names": [
+    "玉釧兒"
+   ],
+   "llm_names": [
+    "賈環"
+   ],
+   "ts": "2026-12-14T15:00:12.959Z"
+  },
+  {
+   "choice": "llm",
+   "rid": "R055",
+   "sample_id": "S151",
+   "category": "contest",
+   "v3_names": [
+    "香菱"
+   ],
+   "llm_names": [
+    "賈探春"
+   ],
+   "ts": "2026-12-14T15:00:16.844Z"
+  },
+  {
+   "choice": "llm",
+   "rid": "R056",
+   "sample_id": "S153",
+   "category": "contest",
+   "v3_names": [],
+   "llm_names": [
+    "眾人"
+   ],
+   "ts": "2026-12-14T15:00:18.918Z"
+  },
+  {
+   "choice": "llm",
+   "rid": "R057",
+   "sample_id": "S154",
+   "category": "contest",
+   "v3_names": [],
+   "llm_names": [
+    "尤氏"
+   ],
+   "ts": "2026-12-14T15:00:25.506Z"
+  },
+  {
+   "choice": "llm",
+   "rid": "R058",
+   "sample_id": "S155",
+   "category": "contest",
+   "v3_names": [
+    "賈寶玉"
+   ],
+   "llm_names": [
+    "芳官"
+   ],
+   "ts": "2026-12-14T15:01:35.817Z"
+  },
+  {
+   "choice": "llm",
+   "rid": "R059",
+   "sample_id": "S158",
+   "category": "contest",
+   "v3_names": [],
+   "llm_names": [
+    "賈珍"
+   ],
+   "ts": "2026-12-15T04:30:30.160Z"
+  },
+  {
+   "choice": "agree",
+   "rid": "R060",
+   "sample_id": "S159",
+   "category": "contest",
+   "v3_names": [
+    "賈璉"
+   ],
+   "llm_names": [
+    "賈璉"
+   ],
+   "ts": "2026-12-15T04:30:41.317Z"
+  },
+  {
+   "choice": "agree",
+   "rid": "R061",
+   "sample_id": "S161",
+   "category": "contest",
+   "v3_names": [
+    "興兒"
+   ],
+   "llm_names": [
+    "興兒"
+   ],
+   "ts": "2026-12-15T04:30:48.404Z"
+  },
+  {
+   "choice": "agree",
+   "rid": "R062",
+   "sample_id": "S163",
+   "category": "contest",
+   "v3_names": [
+    "王熙鳳"
+   ],
+   "llm_names": [
+    "王熙鳳"
+   ],
+   "ts": "2026-12-15T04:30:52.164Z"
+  },
+  {
+   "choice": "llm",
+   "rid": "R063",
+   "sample_id": "S168",
+   "category": "contest",
+   "v3_names": [],
+   "llm_names": [
+    "尤氏"
+   ],
+   "ts": "2026-12-15T04:31:00.164Z"
+  },
+  {
+   "choice": "llm",
+   "rid": "R064",
+   "sample_id": "S170",
+   "category": "contest",
+   "v3_names": [],
+   "llm_names": [
+    "賈蓉"
+   ],
+   "ts": "2026-12-15T04:31:09.124Z"
+  },
+  {
+   "choice": "llm",
+   "rid": "R065",
+   "sample_id": "S171",
+   "category": "contest",
+   "v3_names": [],
+   "llm_names": [
+    "賈珍"
+   ],
+   "ts": "2026-12-15T04:31:21.227Z"
+  },
+  {
+   "choice": "agree",
+   "rid": "R066",
+   "sample_id": "S173",
+   "category": "contest",
+   "v3_names": [
+    "眾人"
+   ],
+   "llm_names": [
+    "眾人"
+   ],
+   "ts": "2026-12-15T04:32:05.066Z"
+  },
+  {
+   "choice": "llm",
+   "rid": "R067",
+   "sample_id": "S175",
+   "category": "contest",
+   "v3_names": [],
+   "llm_names": [
+    "尤氏"
+   ],
+   "ts": "2026-12-15T04:32:12.868Z"
+  },
+  {
+   "choice": "llm",
+   "rid": "R068",
+   "sample_id": "S176",
+   "category": "contest",
+   "v3_names": [
+    "王夫人"
+   ],
+   "llm_names": [
+    "眾人"
+   ],
+   "ts": "2026-12-15T04:32:22.774Z"
+  },
+  {
+   "choice": "llm",
+   "rid": "R069",
+   "sample_id": "S179",
+   "category": "contest",
+   "v3_names": [],
+   "llm_names": [
+    "賈迎春"
+   ],
+   "ts": "2026-12-15T04:32:34.314Z"
+  },
+  {
+   "choice": "llm",
+   "rid": "R070",
+   "sample_id": "S184",
+   "category": "contest",
+   "v3_names": [
+    "賈探春"
+   ],
+   "llm_names": [
+    "王善保家的"
+   ],
+   "ts": "2026-12-15T04:33:02.598Z"
+  },
+  {
+   "choice": "agree",
+   "rid": "R071",
+   "sample_id": "S190",
+   "category": "contest",
+   "v3_names": [
+    "賈母"
+   ],
+   "llm_names": [
+    "賈母"
+   ],
+   "ts": "2026-12-15T04:33:14.816Z"
+  },
+  {
+   "choice": "llm",
+   "rid": "R072",
+   "sample_id": "S191",
+   "category": "contest",
+   "v3_names": [],
+   "llm_names": [
+    "ext:邢大舅"
+   ],
+   "ts": "2026-12-15T04:33:23.429Z"
+  },
+  {
+   "choice": "llm",
+   "rid": "R073",
+   "sample_id": "S192",
+   "category": "contest",
+   "v3_names": [],
+   "llm_names": [
+    "尤氏"
+   ],
+   "ts": "2026-12-15T04:33:36.290Z"
+  },
+  {
+   "choice": "agree",
+   "rid": "R074",
+   "sample_id": "S001",
+   "category": "spot",
+   "v3_names": [
+    "王熙鳳"
+   ],
+   "llm_names": [
+    "王熙鳳"
+   ],
+   "ts": "2026-12-15T04:33:40.339Z"
+  },
+  {
+   "choice": "agree",
+   "rid": "R075",
+   "sample_id": "S014",
+   "category": "spot",
+   "v3_names": [
+    "賈珍"
+   ],
+   "llm_names": [
+    "賈珍"
+   ],
+   "ts": "2026-12-15T04:33:48.419Z"
+  },
+  {
+   "choice": "agree",
+   "rid": "R076",
+   "sample_id": "S019",
+   "category": "spot",
+   "v3_names": [
+    "王熙鳳"
+   ],
+   "llm_names": [
+    "王熙鳳"
+   ],
+   "ts": "2026-12-15T04:33:53.131Z"
+  },
+  {
+   "choice": "agree",
+   "rid": "R077",
+   "sample_id": "S028",
+   "category": "spot",
+   "v3_names": [
+    "賈寶玉"
+   ],
+   "llm_names": [
+    "賈寶玉"
+   ],
+   "ts": "2026-12-15T04:34:18.051Z"
+  },
+  {
+   "choice": "agree",
+   "rid": "R078",
+   "sample_id": "S035",
+   "category": "spot",
+   "v3_names": [
+    "史湘雲"
+   ],
+   "llm_names": [
+    "史湘雲"
+   ],
+   "ts": "2026-12-15T04:34:37.411Z"
+  },
+  {
+   "choice": "agree",
+   "rid": "R079",
+   "sample_id": "S036",
+   "category": "spot",
+   "v3_names": [
+    "賈寶玉"
+   ],
+   "llm_names": [
+    "賈寶玉"
+   ],
+   "ts": "2026-12-15T04:35:12.106Z"
+  },
+  {
+   "choice": "agree",
+   "rid": "R080",
+   "sample_id": "S057",
+   "category": "spot",
+   "v3_names": [
+    "襲人"
+   ],
+   "llm_names": [
+    "襲人"
+   ],
+   "ts": "2026-12-15T04:35:15.372Z"
+  },
+  {
+   "choice": "agree",
+   "rid": "R081",
+   "sample_id": "S065",
+   "category": "spot",
+   "v3_names": [
+    "賈寶玉"
+   ],
+   "llm_names": [
+    "賈寶玉"
+   ],
+   "ts": "2026-12-15T04:35:24.850Z"
+  },
+  {
+   "choice": "agree",
+   "rid": "R082",
+   "sample_id": "S069",
+   "category": "spot",
+   "v3_names": [
+    "晴雯"
+   ],
+   "llm_names": [
+    "晴雯"
+   ],
+   "ts": "2026-12-15T04:35:32.131Z"
+  },
+  {
+   "choice": "agree",
+   "rid": "R083",
+   "sample_id": "S077",
+   "category": "spot",
+   "v3_names": [
+    "王熙鳳"
+   ],
+   "llm_names": [
+    "王熙鳳"
+   ],
+   "ts": "2026-12-15T04:35:38.332Z"
+  },
+  {
+   "choice": "agree",
+   "rid": "R084",
+   "sample_id": "S079",
+   "category": "spot",
+   "v3_names": [
+    "玉釧兒"
+   ],
+   "llm_names": [
+    "玉釧兒"
+   ],
+   "ts": "2026-12-15T04:35:50.977Z"
+  },
+  {
+   "choice": "agree",
+   "rid": "R085",
+   "sample_id": "S097",
+   "category": "spot",
+   "v3_names": [
+    "鴛鴦"
+   ],
+   "llm_names": [
+    "鴛鴦"
+   ],
+   "ts": "2026-12-15T04:35:55.124Z"
+  },
+  {
+   "choice": "agree",
+   "rid": "R086",
+   "sample_id": "S099",
+   "category": "spot",
+   "v3_names": [
+    "林黛玉"
+   ],
+   "llm_names": [
+    "林黛玉"
+   ],
+   "ts": "2026-12-15T04:36:00.291Z"
+  },
+  {
+   "choice": "agree",
+   "rid": "R087",
+   "sample_id": "S123",
+   "category": "spot",
+   "v3_names": [
+    "史湘雲"
+   ],
+   "llm_names": [
+    "史湘雲"
+   ],
+   "ts": "2026-12-15T04:36:02.519Z"
+  },
+  {
+   "choice": "agree",
+   "rid": "R088",
+   "sample_id": "S142",
+   "category": "spot",
+   "v3_names": [
+    "薛寶釵"
+   ],
+   "llm_names": [
+    "薛寶釵"
+   ],
+   "ts": "2026-12-15T04:36:13.316Z"
+  },
+  {
+   "choice": "llm",
+   "rid": "R089",
+   "sample_id": "S149",
+   "category": "spot",
+   "v3_names": [
+    "芳官"
+   ],
+   "llm_names": [
+    "趙姨娘"
+   ],
+   "ts": "2026-12-15T04:36:39.250Z"
+  },
+  {
+   "choice": "llm",
+   "rid": "R090",
+   "sample_id": "S160",
+   "category": "spot",
+   "v3_names": [
+    "賈母"
+   ],
+   "llm_names": [
+    "賈母",
+    "王夫人"
+   ],
+   "ts": "2026-12-15T04:36:44.580Z"
+  },
+  {
+   "choice": "agree",
+   "rid": "R091",
+   "sample_id": "S172",
+   "category": "spot",
+   "v3_names": [
+    "王熙鳳"
+   ],
+   "llm_names": [
+    "王熙鳳"
+   ],
+   "ts": "2026-12-15T04:36:50.478Z"
+  },
+  {
+   "choice": "agree",
+   "rid": "R092",
+   "sample_id": "S174",
+   "category": "spot",
+   "v3_names": [
+    "賈探春"
+   ],
+   "llm_names": [
+    "賈探春"
+   ],
+   "ts": "2026-12-15T04:36:55.351Z"
+  },
+  {
+   "choice": "v3",
+   "rid": "R093",
+   "sample_id": "S183",
+   "category": "spot",
+   "v3_names": [
+    "賈璉",
+    "平兒"
+   ],
+   "llm_names": [
+    "賈璉"
+   ],
+   "ts": "2026-12-15T04:37:08.108Z"
+  },
+  {
+   "choice": "llm",
+   "rid": "R094",
+   "sample_id": "S006",
+   "category": "edge",
+   "v3_names": [],
+   "llm_names": [
+    "賈寶玉"
+   ],
+   "ts": "2026-12-15T04:38:28.176Z"
+  },
+  {
+   "choice": "v3",
+   "rid": "R095",
+   "sample_id": "S007",
+   "category": "edge",
+   "v3_names": [
+    "賈寶玉",
+    "鶯兒"
+   ],
+   "llm_names": [],
+   "ts": "2026-12-15T04:38:51.244Z"
+  },
+  {
+   "choice": "llm",
+   "rid": "R096",
+   "sample_id": "S017",
+   "category": "edge",
+   "v3_names": [
+    "賈寶玉"
+   ],
+   "llm_names": [
+    "賈寶玉",
+    "秦鍾"
+   ],
+   "ts": "2026-12-15T04:39:03.944Z"
+  },
+  {
+   "choice": "llm",
+   "rid": "R097",
+   "sample_id": "S021",
+   "category": "edge",
+   "v3_names": [],
+   "llm_names": [
+    "賈寶玉"
+   ],
+   "ts": "2026-12-15T04:39:15.360Z"
+  },
+  {
+   "choice": "agree",
+   "rid": "R098",
+   "sample_id": "S027",
+   "category": "edge",
+   "v3_names": [
+    "襲人"
+   ],
+   "llm_names": [
+    "襲人"
+   ],
+   "ts": "2026-12-15T04:39:22.855Z"
+  },
+  {
+   "choice": "llm",
+   "rid": "R099",
+   "sample_id": "S037",
+   "category": "edge",
+   "v3_names": [],
+   "llm_names": [
+    "賈寶玉"
+   ],
+   "ts": "2026-12-15T04:39:25.695Z"
+  },
+  {
+   "choice": "other",
+   "rid": "R100",
+   "sample_id": "S048",
+   "category": "edge",
+   "v3_names": [],
+   "llm_names": [
+    "賈政"
+   ],
+   "ts": "2026-12-15T04:39:35.555Z",
+   "custom": "贾宝玉"
+  },
+  {
+   "choice": "agree",
+   "rid": "R101",
+   "sample_id": "S053",
+   "category": "edge",
+   "v3_names": [
+    "王熙鳳"
+   ],
+   "llm_names": [
+    "王熙鳳"
+   ],
+   "ts": "2026-12-15T04:39:48.410Z"
+  },
+  {
+   "choice": "agree",
+   "rid": "R102",
+   "sample_id": "S055",
+   "category": "edge",
+   "v3_names": [
+    "林黛玉"
+   ],
+   "llm_names": [
+    "林黛玉"
+   ],
+   "ts": "2026-12-15T04:40:11.363Z"
+  },
+  {
+   "choice": "v3",
+   "rid": "R103",
+   "sample_id": "S071",
+   "category": "edge",
+   "v3_names": [
+    "史湘雲",
+    "襲人"
+   ],
+   "llm_names": [
+    "史湘雲"
+   ],
+   "ts": "2026-12-15T04:40:33.210Z"
+  },
+  {
+   "choice": "llm",
+   "rid": "R104",
+   "sample_id": "S085",
+   "category": "edge",
+   "v3_names": [],
+   "llm_names": [
+    "眾人"
+   ],
+   "ts": "2026-12-15T04:40:42.088Z"
+  },
+  {
+   "choice": "agree",
+   "rid": "R105",
+   "sample_id": "S088",
+   "category": "edge",
+   "v3_names": [
+    "薛寶釵"
+   ],
+   "llm_names": [
+    "薛寶釵"
+   ],
+   "ts": "2026-12-15T04:40:45.439Z"
+  },
+  {
+   "choice": "v3",
+   "rid": "R106",
+   "sample_id": "S093",
+   "category": "edge",
+   "v3_names": [
+    "薛姨媽"
+   ],
+   "llm_names": [
+    "王熙鳳"
+   ],
+   "ts": "2026-12-15T04:40:51.400Z"
+  },
+  {
+   "choice": "agree",
+   "rid": "R107",
+   "sample_id": "S104",
+   "category": "edge",
+   "v3_names": [
+    "平兒"
+   ],
+   "llm_names": [
+    "平兒"
+   ],
+   "ts": "2026-12-15T04:40:56.771Z"
+  },
+  {
+   "choice": "llm",
+   "rid": "R108",
+   "sample_id": "S115",
+   "category": "edge",
+   "v3_names": [
+    "王熙鳳",
+    "薛姨媽"
+   ],
+   "llm_names": [
+    "王熙鳳"
+   ],
+   "ts": "2026-12-15T04:41:11.178Z"
+  },
+  {
+   "choice": "agree",
+   "rid": "R109",
+   "sample_id": "S118",
+   "category": "edge",
+   "v3_names": [
+    "賈璉"
+   ],
+   "llm_names": [
+    "賈璉"
+   ],
+   "ts": "2026-12-15T04:41:14.952Z"
+  },
+  {
+   "choice": "agree",
+   "rid": "R110",
+   "sample_id": "S129",
+   "category": "edge",
+   "v3_names": [
+    "李紈"
+   ],
+   "llm_names": [
+    "李紈"
+   ],
+   "ts": "2026-12-15T04:41:18.743Z"
+  },
+  {
+   "choice": "llm",
+   "rid": "R111",
+   "sample_id": "S140",
+   "category": "edge",
+   "v3_names": [
+    "眾人"
+   ],
+   "llm_names": [
+    "賈寶玉"
+   ],
+   "ts": "2026-12-15T04:41:31.169Z"
+  },
+  {
+   "choice": "agree",
+   "rid": "R112",
+   "sample_id": "S141",
+   "category": "edge",
+   "v3_names": [
+    "紫鵑"
+   ],
+   "llm_names": [
+    "紫鵑"
+   ],
+   "ts": "2026-12-15T04:41:34.009Z"
+  },
+  {
+   "choice": "llm",
+   "rid": "R113",
+   "sample_id": "S152",
+   "category": "edge",
+   "v3_names": [
+    "賈寶玉",
+    "襲人"
+   ],
+   "llm_names": [
+    "眾人"
+   ],
+   "ts": "2026-12-15T04:42:03.780Z"
+  },
+  {
+   "choice": "agree",
+   "rid": "R114",
+   "sample_id": "S178",
+   "category": "edge",
+   "v3_names": [
+    "賈政"
+   ],
+   "llm_names": [
+    "賈政"
+   ],
+   "ts": "2026-12-15T04:42:20.350Z"
+  },
+  {
+   "choice": "llm",
+   "rid": "R115",
+   "sample_id": "S180",
+   "category": "edge",
+   "v3_names": [
+    "眾人",
+    "司棋",
+    "賈迎春"
+   ],
+   "llm_names": [
+    "賈迎春"
+   ],
+   "ts": "2026-12-15T04:42:31.402Z"
+  },
+  {
+   "choice": "llm",
+   "rid": "R116",
+   "sample_id": "S187",
+   "category": "edge",
+   "v3_names": [
+    "眾人"
+   ],
+   "llm_names": [
+    "尤氏"
+   ],
+   "ts": "2026-12-15T04:42:35.668Z"
+  },
+  {
+   "choice": "agree",
+   "rid": "R117",
+   "sample_id": "S195",
+   "category": "edge",
+   "v3_names": [
+    "妙玉"
+   ],
+   "llm_names": [
+    "妙玉"
+   ],
+   "ts": "2026-12-15T04:42:43.936Z"
+  },
+  {
+   "choice": "agree",
+   "rid": "R118",
+   "sample_id": "S198",
+   "category": "edge",
+   "v3_names": [
+    "賈寶玉"
+   ],
+   "llm_names": [
+    "賈寶玉"
+   ],
+   "ts": "2026-12-15T04:42:48.924Z"
+  }
+ ]
+}

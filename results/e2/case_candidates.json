@@ -1,0 +1,17 @@
+{
+  "high_positive": [
+    "qinkeqing",
+    "xiangling",
+    "jiahuan"
+  ],
+  "high_negative": [
+    "xueyima",
+    "youshi",
+    "liwan"
+  ],
+  "near_zero": [
+    "baoyu",
+    "pinger",
+    "jiazhen"
+  ]
+}

@@ -1,0 +1,416 @@
+[
+ {
+  "event_id": "ev-c06-0015",
+  "verdict": "wrong",
+  "error_type": "受话人错",
+  "actor_fix": "",
+  "recipient_fix": "劉姥姥",
+  "type_fix": "",
+  "note": "周瑞家的对劉姥姥说话，賈母只是被打听的对象"
+ },
+ {
+  "event_id": "ev-c15-0035",
+  "verdict": "wrong",
+  "error_type": "受话人错",
+  "actor_fix": "",
+  "recipient_fix": "賈寶玉",
+  "type_fix": "",
+  "note": "秦鐘对寶玉说，智能兒是句中第三人"
+ },
+ {
+  "event_id": "ev-c15-0068",
+  "verdict": "wrong",
+  "error_type": "非互动事件",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "非事件",
+  "note": "「送了滿情」是鳳姐内心盘算，非实际互动"
+ },
+ {
+  "event_id": "ev-c16-0001",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "賴大向賈母回禀大小姐封妃消息"
+ },
+ {
+  "event_id": "ev-c17-0050",
+  "verdict": "wrong",
+  "error_type": "事件类型错",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "衝突",
+  "note": "「無知的蠢物」属责骂训斥，非中性交谈"
+ },
+ {
+  "event_id": "ev-c19-0134",
+  "verdict": "wrong",
+  "error_type": "说话人+受话人都错",
+  "actor_fix": "薛寶釵",
+  "recipient_fix": "林黛玉",
+  "type_fix": "對話",
+  "note": "句中为寶釵对黛玉说话，寶玉未发言"
+ },
+ {
+  "event_id": "ev-c20-0076",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "黛玉负气抢白寶玉，对象语气成立"
+ },
+ {
+  "event_id": "ev-c23-0051",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "黛玉向寶玉索書，交谈成立"
+ },
+ {
+  "event_id": "ev-c25-0103",
+  "verdict": "wrong",
+  "error_type": "说话人+受话人都错",
+  "actor_fix": "賈政",
+  "recipient_fix": "賈母",
+  "type_fix": "",
+  "note": "解勸者是賈政，对象为賈母；趙姨娘被喝退"
+ },
+ {
+  "event_id": "ev-c28-0164",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "寶玉劝慰襲人，受劝者正确"
+ },
+ {
+  "event_id": "ev-c29-0053",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "賈母劝張道士省事，对话成立"
+ },
+ {
+  "event_id": "ev-c31-0018",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "晴雯冷笑顶撞襲人，争吵成立"
+ },
+ {
+  "event_id": "ev-c32-0058",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "寶玉答湘雲问，对象正确"
+ },
+ {
+  "event_id": "ev-c32-0073",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "寶玉替黛玉拭淚，属照应"
+ },
+ {
+  "event_id": "ev-c34-0030",
+  "verdict": "wrong",
+  "error_type": "说话人错",
+  "actor_fix": "襲人",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "悄悄告诉众人者是襲人；晴雯为受话群体首位"
+ },
+ {
+  "event_id": "ev-c35-0006",
+  "verdict": "wrong",
+  "error_type": "说话人+受话人都错",
+  "actor_fix": "紫鵑",
+  "recipient_fix": "林黛玉",
+  "type_fix": "",
+  "note": "紫鵑搀扶黛玉，黛玉是受助者"
+ },
+ {
+  "event_id": "ev-c35-0097",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "玉釧兒答寶玉之问，对象正确"
+ },
+ {
+  "event_id": "ev-c35-0178",
+  "verdict": "wrong",
+  "error_type": "受话人错",
+  "actor_fix": "",
+  "recipient_fix": "襲人",
+  "type_fix": "對話",
+  "note": "打趣对象是襲人；王夫人未在场，语气属打趣"
+ },
+ {
+  "event_id": "ev-c39-0074",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "劉姥姥答賈母问，对象正确"
+ },
+ {
+  "event_id": "ev-c40-0092",
+  "verdict": "wrong",
+  "error_type": "非互动事件",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "非事件",
+  "note": "替他換衣裳者是无名仆人，非鴛鴦对鳳姐"
+ },
+ {
+  "event_id": "ev-c42-0042",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "寶釵冷笑着责问黛玉，衝突成立"
+ },
+ {
+  "event_id": "ev-c46-0018",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "同段鴛鴦怒斥平兒，衝突成立"
+ },
+ {
+  "event_id": "ev-c46-0034",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "对平兒襲人冷笑发狠，衝突成立"
+ },
+ {
+  "event_id": "ev-c47-0005",
+  "verdict": "wrong",
+  "error_type": "受话人错",
+  "actor_fix": "",
+  "recipient_fix": "薛姨媽",
+  "type_fix": "",
+  "note": "賈母明称「姨太太」，对象是薛姨媽"
+ },
+ {
+  "event_id": "ev-c48-0028",
+  "verdict": "wrong",
+  "error_type": "受话人错",
+  "actor_fix": "",
+  "recipient_fix": "薛寶釵",
+  "type_fix": "對話",
+  "note": "平兒向寶釵诉苦并骂賈雨村；鶯兒不在场"
+ },
+ {
+  "event_id": "ev-c48-0080",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "寶釵向寶玉说香菱痴态，成立"
+ },
+ {
+  "event_id": "ev-c52-0069",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "寶玉答黛玉问，对象正确"
+ },
+ {
+  "event_id": "ev-c57-0046",
+  "verdict": "wrong",
+  "error_type": "受话人错",
+  "actor_fix": "",
+  "recipient_fix": "紫鵑",
+  "type_fix": "",
+  "note": "罵的是紫鵑「你這小蹄子」，寶玉未挨骂"
+ },
+ {
+  "event_id": "ev-c57-0107",
+  "verdict": "wrong",
+  "error_type": "受话人错",
+  "actor_fix": "",
+  "recipient_fix": "邢岫煙",
+  "type_fix": "",
+  "note": "暗中接济的是岫煙，且瞒着邢夫人"
+ },
+ {
+  "event_id": "ev-c59-0007",
+  "verdict": "wrong",
+  "error_type": "受话人错",
+  "actor_fix": "",
+  "recipient_fix": "蕊官",
+  "type_fix": "",
+  "note": "鶯兒对蕊官说，林姑娘是句中第三人"
+ },
+ {
+  "event_id": "ev-c62-0034",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "平兒答探春，对象正确"
+ },
+ {
+  "event_id": "ev-c62-0101",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "探春对平兒应允定夺，成立"
+ },
+ {
+  "event_id": "ev-c62-0116",
+  "verdict": "wrong",
+  "error_type": "受话人错",
+  "actor_fix": "",
+  "recipient_fix": "襲人",
+  "type_fix": "",
+  "note": "寶玉问襲人芳官下落，芳官未在场"
+ },
+ {
+  "event_id": "ev-c64-0052",
+  "verdict": "wrong",
+  "error_type": "非互动事件",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "非事件",
+  "note": "「替賈珍料理」是賈璉勾搭二姐的借口"
+ },
+ {
+  "event_id": "ev-c64-0054",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "賈珍向賈蓉吩咐取銀給俞祿"
+ },
+ {
+  "event_id": "ev-c66-0009",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "尤二姐笑问三姐，对象正确"
+ },
+ {
+  "event_id": "ev-c66-0067",
+  "verdict": "wrong",
+  "error_type": "说话人错",
+  "actor_fix": "尤三姐",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "送劍还定礼者是尤三姐，非賈璉"
+ },
+ {
+  "event_id": "ev-c69-0041",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "鳳姐着人送湯水與二姐，成立"
+ },
+ {
+  "event_id": "ev-c70-0026",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "襲人劝寶玉收心理書，成立"
+ },
+ {
+  "event_id": "ev-c70-0034",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "紫鵑送字帖與寶玉，成立"
+ },
+ {
+  "event_id": "ev-c72-0015",
+  "verdict": "wrong",
+  "error_type": "受话人错",
+  "actor_fix": "",
+  "recipient_fix": "鴛鴦",
+  "type_fix": "",
+  "note": "平兒答鴛鴦之问；賈璉方进门未交谈"
+ },
+ {
+  "event_id": "ev-c74-0039",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "王夫人冷笑斥晴雯，对象正确"
+ },
+ {
+  "event_id": "ev-c76-0015",
+  "verdict": "wrong",
+  "error_type": "受话人错",
+  "actor_fix": "",
+  "recipient_fix": "王夫人",
+  "type_fix": "",
+  "note": "賈赦不在场，賈母对王夫人尤氏感叹"
+ },
+ {
+  "event_id": "ev-c77-0009",
+  "verdict": "wrong",
+  "error_type": "受话人错",
+  "actor_fix": "",
+  "recipient_fix": "醫生",
+  "type_fix": "",
+  "note": "藥由小廝送與醫生，王夫人是交付者"
+ },
+ {
+  "event_id": "ev-c78-0001",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "王夫人向賈母回禀攆晴雯等事"
+ },
+ {
+  "event_id": "ev-c80-0021",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "金桂讥讽薛蟠寶蟾，薛蟠为主要对象"
+ }
+]

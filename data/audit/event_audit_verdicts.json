@@ -1,0 +1,267 @@
+{
+  "annotator": "单人盲复标（AI 助手，隔轮复核）",
+  "date": "2026-12-12",
+  "criteria": "证据句是否支持 actor—recipient 与事件类型。方向错误计 0，重复计 0；‘受话人取近’导致主体正确但受话人错误的，计 0 并在 note 说明。",
+  "verdicts": {
+    "ev-c03-0019": {
+      "verdict": 1,
+      "note": "邢夫人遣车送黛玉，方向正确",
+      "category": "ok"
+    },
+    "ev-c05-0002": {
+      "verdict": 1,
+      "note": "秦氏回贾母话；回道归‘传话’偏宽但可接受",
+      "category": "ok"
+    },
+    "ev-c06-0036": {
+      "verdict": 1,
+      "note": "刘姥姥向凤姐说话",
+      "category": "ok"
+    },
+    "ev-c17-0001": {
+      "verdict": 1,
+      "note": "贾母出银助宝玉吊纸，间接帮助",
+      "category": "ok"
+    },
+    "ev-c19-0026": {
+      "verdict": 0,
+      "note": "方向反：袭人斟茶送与宝玉",
+      "category": "direction"
+    },
+    "ev-c19-0087": {
+      "verdict": 1,
+      "note": "黛玉答宝玉",
+      "category": "ok"
+    },
+    "ev-c21-0015": {
+      "verdict": 0,
+      "note": "受话人误：宝玉送湘云黛玉，非袭人",
+      "category": "recipient"
+    },
+    "ev-c21-0030": {
+      "verdict": 1,
+      "note": "黛玉冷笑对宝玉",
+      "category": "ok"
+    },
+    "ev-c21-0031": {
+      "verdict": 0,
+      "note": "同一话语重复计，受话人不明（湘云）",
+      "category": "duplicate"
+    },
+    "ev-c21-0032": {
+      "verdict": 1,
+      "note": "宝钗问袭人",
+      "category": "ok"
+    },
+    "ev-c21-0039": {
+      "verdict": 1,
+      "note": "袭人冷笑对宝玉",
+      "category": "ok"
+    },
+    "ev-c22-0041": {
+      "verdict": 1,
+      "note": "袭人递帖与黛玉",
+      "category": "ok"
+    },
+    "ev-c22-0067": {
+      "verdict": 1,
+      "note": "贾政劝贾母酒",
+      "category": "ok"
+    },
+    "ev-c23-0052": {
+      "verdict": 1,
+      "note": "宝玉递书与黛玉",
+      "category": "ok"
+    },
+    "ev-c25-0055": {
+      "verdict": 1,
+      "note": "凤姐笑对宝玉",
+      "category": "ok"
+    },
+    "ev-c28-0083": {
+      "verdict": 1,
+      "note": "宝玉答贾母",
+      "category": "ok"
+    },
+    "ev-c33-0015": {
+      "verdict": 0,
+      "note": "方向反：贾政喝令打宝玉",
+      "category": "direction"
+    },
+    "ev-c33-0032": {
+      "verdict": 0,
+      "note": "王夫人与凤姐并列解劝他人，非二人互动",
+      "category": "multi_party"
+    },
+    "ev-c35-0018": {
+      "verdict": 1,
+      "note": "薛蟠答薛姨妈",
+      "category": "ok"
+    },
+    "ev-c35-0064": {
+      "verdict": 0,
+      "note": "施事误：贾母扶着凤姐",
+      "category": "actor"
+    },
+    "ev-c36-0056": {
+      "verdict": 1,
+      "note": "袭人冷笑对宝玉",
+      "category": "ok"
+    },
+    "ev-c37-0124": {
+      "verdict": 0,
+      "note": "施事误：袭人打发送东西与湘云",
+      "category": "actor"
+    },
+    "ev-c37-0148": {
+      "verdict": 1,
+      "note": "宝钗对湘云说话",
+      "category": "ok"
+    },
+    "ev-c39-0013": {
+      "verdict": 0,
+      "note": "受话人误：平儿对李纨说话",
+      "category": "recipient"
+    },
+    "ev-c40-0005": {
+      "verdict": 0,
+      "note": "受话人误：李纨对丰儿说话",
+      "category": "recipient"
+    },
+    "ev-c40-0067": {
+      "verdict": 0,
+      "note": "证据句不见‘送去’动作，事件不被支持",
+      "category": "unsupported"
+    },
+    "ev-c40-0084": {
+      "verdict": 1,
+      "note": "鸳鸯悄对刘姥姥说",
+      "category": "ok"
+    },
+    "ev-c41-0073": {
+      "verdict": 1,
+      "note": "妙玉冷笑对黛玉",
+      "category": "ok"
+    },
+    "ev-c45-0042": {
+      "verdict": 1,
+      "note": "宝玉笑对黛玉",
+      "category": "ok"
+    },
+    "ev-c46-0050": {
+      "verdict": 0,
+      "note": "受话人误：鸳鸯骂其嫂，平儿袭人相劝",
+      "category": "recipient"
+    },
+    "ev-c46-0074": {
+      "verdict": 0,
+      "note": "施事误：凤姐命人，非鸳鸯",
+      "category": "actor"
+    },
+    "ev-c54-0112": {
+      "verdict": 1,
+      "note": "湘云笑答宝钗",
+      "category": "ok"
+    },
+    "ev-c54-0126": {
+      "verdict": 0,
+      "note": "三人并列理事，非二人互动",
+      "category": "multi_party"
+    },
+    "ev-c57-0046": {
+      "verdict": 1,
+      "note": "宝玉闹说对贾母",
+      "category": "ok"
+    },
+    "ev-c57-0073": {
+      "verdict": 1,
+      "note": "黛玉啐紫鹃",
+      "category": "ok"
+    },
+    "ev-c57-0093": {
+      "verdict": 1,
+      "note": "黛玉对宝钗说",
+      "category": "ok"
+    },
+    "ev-c64-0001": {
+      "verdict": 0,
+      "note": "方向反：凤姐相帮尤氏料理",
+      "category": "direction"
+    },
+    "ev-c64-0003": {
+      "verdict": 0,
+      "note": "受话人误：宝玉所劝对象非晴雯",
+      "category": "recipient"
+    },
+    "ev-c64-0070": {
+      "verdict": 0,
+      "note": "受话人误：贾珍周济对象为尤家",
+      "category": "recipient"
+    },
+    "ev-c65-0013": {
+      "verdict": 0,
+      "note": "施事误：尤三姐痛骂三人",
+      "category": "actor"
+    },
+    "ev-c73-0033": {
+      "verdict": 0,
+      "note": "方向反：探春等安慰迎春",
+      "category": "direction"
+    },
+    "ev-c74-0033": {
+      "verdict": 1,
+      "note": "王夫人冷笑对晴雯",
+      "category": "ok"
+    },
+    "ev-c74-0066": {
+      "verdict": 1,
+      "note": "凤姐安慰惜春",
+      "category": "ok"
+    },
+    "ev-c75-0020": {
+      "verdict": 1,
+      "note": "探春冷笑对尤氏",
+      "category": "ok"
+    },
+    "ev-c75-0024": {
+      "verdict": 0,
+      "note": "证据中说话人未出现",
+      "category": "unsupported"
+    },
+    "ev-c75-0032": {
+      "verdict": 1,
+      "note": "探春冷笑；受话人取近（尤氏李纨同场）",
+      "category": "ok"
+    },
+    "ev-c77-0007": {
+      "verdict": 1,
+      "note": "王夫人笑对宝钗",
+      "category": "ok"
+    },
+    "ev-c78-0013": {
+      "verdict": 0,
+      "note": "受话人误：宝钗对王夫人说，凤姐为提及",
+      "category": "recipient"
+    },
+    "ev-c78-0029": {
+      "verdict": 0,
+      "note": "受话人为评论对象（贾环诗），非直接对话",
+      "category": "recipient"
+    },
+    "ev-c80-0033": {
+      "verdict": 1,
+      "note": "王夫人劝解迎春",
+      "category": "ok"
+    }
+  },
+  "category_legend": {
+    "direction": "施事-受事方向颠倒",
+    "actor": "施事识别错误（多为旁观者/转述者误作施事）",
+    "recipient": "受话人识别错误（多因取近原则落入同场第三人）",
+    "duplicate": "同一话语重复计数",
+    "multi_party": "多人并列动作被误建为二元事件",
+    "unsupported": "证据句不含所述动作",
+    "ok": "正确"
+  },
+  "sample_frame": "按事件类型分层抽取：對話20/衝突12/幫助合作10/贈予傳話8，共50条；固定种子抽样，抽样文件 event_sample_for_review.csv"
+}

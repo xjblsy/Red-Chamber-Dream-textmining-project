@@ -1,0 +1,321 @@
+{
+  "event_precision_wide": {
+    "source": "data/wide/audit/event_sample_wide.csv",
+    "n_sampled": 46,
+    "n_correct": 24,
+    "stratified_precision": 0.5217,
+    "wilson_ci": [
+      0.3814,
+      0.6588
+    ],
+    "corpus_weighted_precision": 0.6381,
+    "by_type": [
+      {
+        "event_type": "對話",
+        "n_sampled": 20,
+        "n_correct": 13,
+        "precision": 0.65,
+        "precision_ci": [
+          0.4329,
+          0.8188
+        ],
+        "corpus_count": 6764,
+        "corpus_share": 0.9348
+      },
+      {
+        "event_type": "衝突",
+        "n_sampled": 10,
+        "n_correct": 5,
+        "precision": 0.5,
+        "precision_ci": [
+          0.2366,
+          0.7634
+        ],
+        "corpus_count": 217,
+        "corpus_share": 0.03
+      },
+      {
+        "event_type": "贈予/傳話",
+        "n_sampled": 8,
+        "n_correct": 4,
+        "precision": 0.5,
+        "precision_ci": [
+          0.2152,
+          0.7848
+        ],
+        "corpus_count": 194,
+        "corpus_share": 0.0268
+      },
+      {
+        "event_type": "幫助/合作",
+        "n_sampled": 8,
+        "n_correct": 2,
+        "precision": 0.25,
+        "precision_ci": [
+          0.0715,
+          0.5907
+        ],
+        "corpus_count": 61,
+        "corpus_share": 0.0084
+      }
+    ]
+  },
+  "alias_precision_wide": {
+    "source": "data/wide/audit/alias_sample_wide.csv",
+    "n_sampled": 100,
+    "n_correct": 99,
+    "precision": 0.99,
+    "wilson_ci": [
+      0.9455,
+      0.9982
+    ],
+    "per_character": {
+      "北靜王": {
+        "n": 2,
+        "correct": 2
+      },
+      "司棋": {
+        "n": 2,
+        "correct": 2
+      },
+      "周瑞家的": {
+        "n": 2,
+        "correct": 2
+      },
+      "夏金桂": {
+        "n": 2,
+        "correct": 2
+      },
+      "寶蟾": {
+        "n": 2,
+        "correct": 2
+      },
+      "小紅": {
+        "n": 2,
+        "correct": 2
+      },
+      "尤三姐": {
+        "n": 2,
+        "correct": 2
+      },
+      "尤二姐": {
+        "n": 2,
+        "correct": 2
+      },
+      "張華": {
+        "n": 2,
+        "correct": 2
+      },
+      "張道士": {
+        "n": 2,
+        "correct": 2
+      },
+      "彩雲": {
+        "n": 2,
+        "correct": 2
+      },
+      "彩霞": {
+        "n": 2,
+        "correct": 2
+      },
+      "智能兒": {
+        "n": 2,
+        "correct": 2
+      },
+      "李嬤嬤": {
+        "n": 2,
+        "correct": 2
+      },
+      "李貴": {
+        "n": 2,
+        "correct": 2
+      },
+      "板兒": {
+        "n": 2,
+        "correct": 2
+      },
+      "林之孝家的": {
+        "n": 2,
+        "correct": 2
+      },
+      "柳五兒": {
+        "n": 2,
+        "correct": 2
+      },
+      "柳湘蓮": {
+        "n": 2,
+        "correct": 2
+      },
+      "玉釧兒": {
+        "n": 2,
+        "correct": 2
+      },
+      "王善保家的": {
+        "n": 2,
+        "correct": 2
+      },
+      "王太醫": {
+        "n": 2,
+        "correct": 2
+      },
+      "甄士隱": {
+        "n": 2,
+        "correct": 2
+      },
+      "秋桐": {
+        "n": 2,
+        "correct": 2
+      },
+      "秋紋": {
+        "n": 2,
+        "correct": 2
+      },
+      "秦鍾": {
+        "n": 2,
+        "correct": 2
+      },
+      "興兒": {
+        "n": 2,
+        "correct": 1
+      },
+      "芳官": {
+        "n": 2,
+        "correct": 2
+      },
+      "茗煙": {
+        "n": 2,
+        "correct": 2
+      },
+      "蔣玉菡": {
+        "n": 2,
+        "correct": 2
+      },
+      "薛寶琴": {
+        "n": 2,
+        "correct": 2
+      },
+      "藕官": {
+        "n": 2,
+        "correct": 2
+      },
+      "賈元春": {
+        "n": 2,
+        "correct": 2
+      },
+      "賈敬": {
+        "n": 2,
+        "correct": 2
+      },
+      "賈瑞": {
+        "n": 2,
+        "correct": 2
+      },
+      "賈芸": {
+        "n": 2,
+        "correct": 2
+      },
+      "賈蓉": {
+        "n": 2,
+        "correct": 2
+      },
+      "賈薔": {
+        "n": 2,
+        "correct": 2
+      },
+      "賈蘭": {
+        "n": 2,
+        "correct": 2
+      },
+      "賈赦": {
+        "n": 2,
+        "correct": 2
+      },
+      "賈雨村": {
+        "n": 2,
+        "correct": 2
+      },
+      "賴大": {
+        "n": 2,
+        "correct": 2
+      },
+      "邢岫煙": {
+        "n": 2,
+        "correct": 2
+      },
+      "金釧兒": {
+        "n": 2,
+        "correct": 2
+      },
+      "雪雁": {
+        "n": 2,
+        "correct": 2
+      },
+      "馬道婆": {
+        "n": 2,
+        "correct": 2
+      },
+      "馮紫英": {
+        "n": 2,
+        "correct": 2
+      },
+      "鶯兒": {
+        "n": 2,
+        "correct": 2
+      },
+      "麝月": {
+        "n": 2,
+        "correct": 2
+      },
+      "齡官": {
+        "n": 2,
+        "correct": 2
+      }
+    }
+  },
+  "scene_precision_wide": {
+    "n": 24,
+    "accept": 22,
+    "reject": 2,
+    "precision": 0.9167,
+    "wilson_ci": [
+      0.7415,
+      0.9768
+    ],
+    "by_type": {
+      "宴飲/聚會": {
+        "n": 12,
+        "accept": 11
+      },
+      "出行/離別": {
+        "n": 1,
+        "accept": 1
+      },
+      "疾病/醫治": {
+        "n": 3,
+        "accept": 3
+      },
+      "省親/典禮": {
+        "n": 1,
+        "accept": 1
+      },
+      "死亡/喪葬": {
+        "n": 2,
+        "accept": 2
+      },
+      "婚配/提親": {
+        "n": 3,
+        "accept": 3
+      },
+      "詩社/創作": {
+        "n": 1,
+        "accept": 1
+      },
+      "責罰/管束": {
+        "n": 1,
+        "accept": 0
+      }
+    }
+  },
+  "method": "分层随机样本 + 逐条人工判读；Wilson 95% CI；事件另报按语料规模加权精度",
+  "reviewer": "single-reviewer (Qoder-assisted), 2026-12-13"
+}

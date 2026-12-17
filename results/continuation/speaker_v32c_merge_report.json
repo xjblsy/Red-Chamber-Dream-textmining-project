@@ -1,0 +1,25 @@
+{
+ "n_rule_events": 3300,
+ "n_judged": 3300,
+ "n_missing": 0,
+ "missing_ids": [],
+ "n_duplicates": 0,
+ "n_extra": 0,
+ "bad_files": [],
+ "valid_counts": {
+  "clear": 3253,
+  "invalid": 43,
+  "unclear": 4
+ },
+ "verdict_counts": {
+  "fix": 1876,
+  "keep": 1424
+ },
+ "actor_fixed": 402,
+ "actor_group": 106,
+ "actor_external": 349,
+ "actor_unresolved_clear": 0,
+ "has_external_recipient": 406,
+ "multi_recipient_events": 132,
+ "group_recipient_events": 180
+}

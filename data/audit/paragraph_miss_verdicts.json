@@ -1,0 +1,29 @@
+{
+  "annotator": "单人核验（AI 助手，逐段对照证据句）",
+  "date": "2026-12-12",
+  "criteria": "统计30人集合内、被抽取规则应捕获但漏检的事件数（missed_events_est）。集合外人物对话、纯叙述指称、心理描写不计。",
+  "sample": "data/audit/paragraph_miss_sample.csv",
+  "categories": ["诗联切分", "动词表缺口", "省略/无引语", "转述", "无漏检"],
+  "verdicts": {
+    "ch06-p005": {"missed_events_est": 0, "category": "无漏检", "note": "背景叙述，人物仅为指称，无互动事件"},
+    "ch17-p024": {"missed_events_est": 0, "category": "无漏检", "note": "贾政与「众客」对话，受话人不在30人集合"},
+    "ch19-p018": {"missed_events_est": 1, "category": "动词表缺口", "note": "「宝玉忙回了贾母」（告知）未检出；探视黛玉为弱动作不计"},
+    "ch23-p010": {"missed_events_est": 1, "category": "动词表缺口", "note": "「贾政遣人来回报贾母」未检出（遣人不在动词表）"},
+    "ch24-p023": {"missed_events_est": 0, "category": "无漏检", "note": "对话对象小红、秋纹、碧痕均非30人"},
+    "ch28-p019": {"missed_events_est": 0, "category": "无漏检", "note": "行令场合，对话对象为众人"},
+    "ch29-p014": {"missed_events_est": 0, "category": "无漏检", "note": "已检出17条，核对未见明显漏检；问题在受话人冗余"},
+    "ch30-p008": {"missed_events_est": 0, "category": "无漏检", "note": "黛玉→宝玉已检出，其余为心理描写"},
+    "ch42-p005": {"missed_events_est": 0, "category": "无漏检", "note": "平儿向刘姥姥转交赏赐已检出"},
+    "ch42-p013": {"missed_events_est": 0, "category": "无漏检", "note": "黛玉→宝钗、宝钗长段说话均已检出"},
+    "ch49-p009": {"missed_events_est": 0, "category": "无漏检", "note": "留客对象李婶非集合内；贾母、王夫人为共同施事"},
+    "ch49-p016": {"missed_events_est": 0, "category": "无漏检", "note": "宝玉与探春同行，无言语/施受动作"},
+    "ch50-p057": {"missed_events_est": 1, "category": "诗联切分", "note": "「湘云忙联道：」段末引语在下一段（联句诗行独立成段），同句规则漏检"},
+    "ch50-p077": {"missed_events_est": 1, "category": "诗联切分", "note": "「宝钗…也忙联道：」同上，引语与说话标签被分段"},
+    "ch52-p010": {"missed_events_est": 2, "category": "省略/无引语", "note": "「因问宝钗宝琴可去」无引语；王夫人传话经麝月转述"},
+    "ch60-p005": {"missed_events_est": 1, "category": "省略/无引语", "note": "「宝玉只得要与他」（赠与贾环）无引语未检出"},
+    "ch62-p002": {"missed_events_est": 2, "category": "省略/无引语", "note": "生日礼单省略动词：尤氏→宝玉、凤姐→宝玉两笔赠与"},
+    "ch63-p008": {"missed_events_est": 1, "category": "动词表缺口", "note": "「湘云夺了掷与宝钗」，「掷与」不在动词表"},
+    "ch74-p003": {"missed_events_est": 1, "category": "转述", "note": "连续「又道」段落说话人定位失败，3段对话检出2条"},
+    "ch79-p004": {"missed_events_est": 0, "category": "无漏检", "note": "已检出16条，问题在受话人冗余而非漏检"}
+  }
+}

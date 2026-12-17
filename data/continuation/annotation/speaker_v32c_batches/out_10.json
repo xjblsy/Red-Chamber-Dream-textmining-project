@@ -1,0 +1,1696 @@
+[
+ {
+  "id": "ev-c92-0007",
+  "valid": "clear",
+  "actor": "襲人",
+  "actor_external": [],
+  "recipients": [
+   "賈寶玉"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "襲人對寶玉說，你們指寶玉黛玉"
+ },
+ {
+  "id": "ev-c92-0008",
+  "valid": "clear",
+  "actor": "賈寶玉",
+  "actor_external": [],
+  "recipients": [
+   "襲人"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "寶玉答襲人"
+ },
+ {
+  "id": "ev-c92-0009",
+  "valid": "clear",
+  "actor": "襲人",
+  "actor_external": [],
+  "recipients": [
+   "賈寶玉"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "襲人對寶玉說"
+ },
+ {
+  "id": "ev-c92-0010",
+  "valid": "clear",
+  "actor": "賈寶玉",
+  "actor_external": [],
+  "recipients": [
+   "襲人"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "寶玉向襲人述與黛玉生疏"
+ },
+ {
+  "id": "ev-c92-0011",
+  "valid": "clear",
+  "actor": "襲人",
+  "actor_external": [],
+  "recipients": [
+   "賈寶玉"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "襲人勸寶玉"
+ },
+ {
+  "id": "ev-c92-0012",
+  "valid": "clear",
+  "actor": "賈寶玉",
+  "actor_external": [],
+  "recipients": [
+   "襲人"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "寶玉問襲人老太太傳話"
+ },
+ {
+  "id": "ev-c92-0013",
+  "valid": "clear",
+  "actor": "襲人",
+  "actor_external": [],
+  "recipients": [
+   "賈寶玉"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "襲人答寶玉"
+ },
+ {
+  "id": "ev-c92-0014",
+  "valid": "clear",
+  "actor": "賈寶玉",
+  "actor_external": [],
+  "recipients": [
+   "襲人"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "寶玉對襲人說消寒會"
+ },
+ {
+  "id": "ev-c92-0015",
+  "valid": "clear",
+  "actor": "襲人",
+  "actor_external": [],
+  "recipients": [
+   "賈寶玉"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "襲人勸寶玉上學"
+ },
+ {
+  "id": "ev-c92-0016",
+  "valid": "clear",
+  "actor": "麝月",
+  "actor_external": [],
+  "recipients": [
+   "賈寶玉"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "麝月勸寶玉歇一天"
+ },
+ {
+  "id": "ev-c92-0017",
+  "valid": "clear",
+  "actor": "襲人",
+  "actor_external": [],
+  "recipients": [
+   "麝月"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "襲人怪麝月起頭"
+ },
+ {
+  "id": "ev-c92-0018",
+  "valid": "clear",
+  "actor": "麝月",
+  "actor_external": [],
+  "recipients": [
+   "襲人"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "麝月諷襲人圖銀子"
+ },
+ {
+  "id": "ev-c92-0019",
+  "valid": "clear",
+  "actor": "襲人",
+  "actor_external": [],
+  "recipients": [
+   "麝月"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "襲人啐罵麝月"
+ },
+ {
+  "id": "ev-c92-0020",
+  "valid": "clear",
+  "actor": "麝月",
+  "actor_external": [],
+  "recipients": [
+   "襲人"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "麝月答襲人"
+ },
+ {
+  "id": "ev-c92-0021",
+  "valid": "clear",
+  "actor": "襲人",
+  "actor_external": [],
+  "recipients": [
+   "麝月"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "襲人問麝月"
+ },
+ {
+  "id": "ev-c92-0022",
+  "valid": "clear",
+  "actor": "麝月",
+  "actor_external": [],
+  "recipients": [
+   "襲人"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "麝月揭襲人想二爺"
+ },
+ {
+  "id": "ev-c92-0023",
+  "valid": "clear",
+  "actor": "老太太那里打發來的人",
+  "actor_external": [
+   "老太太那里打發來的人"
+  ],
+  "recipients": [
+   "賈寶玉"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "打發來的人傳老太太話"
+ },
+ {
+  "id": "ev-c92-0024",
+  "valid": "clear",
+  "actor": "賈寶玉",
+  "actor_external": [],
+  "recipients": [
+   "襲人"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "寶玉對襲人說可不上學"
+ },
+ {
+  "id": "ev-c92-0025",
+  "valid": "clear",
+  "actor": "巧姐",
+  "actor_external": [],
+  "recipients": [
+   "賈母"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "巧姐代鳳姐向賈母請安"
+ },
+ {
+  "id": "ev-c92-0026",
+  "valid": "clear",
+  "actor": "賈母",
+  "actor_external": [],
+  "recipients": [
+   "巧姐"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "賈母對巧姐說二叔叔在"
+ },
+ {
+  "id": "ev-c92-0027",
+  "valid": "clear",
+  "actor": "奶媽子",
+  "actor_external": [
+   "奶媽子"
+  ],
+  "recipients": [
+   "巧姐"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "奶媽子叫巧姐給寶玉請安"
+ },
+ {
+  "id": "ev-c92-0028",
+  "valid": "clear",
+  "actor": "巧姐",
+  "actor_external": [],
+  "recipients": [
+   "賈寶玉"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "巧姐答寶玉"
+ },
+ {
+  "id": "ev-c92-0029",
+  "valid": "clear",
+  "actor": "賈寶玉",
+  "actor_external": [],
+  "recipients": [
+   "巧姐"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "寶玉問巧姐"
+ },
+ {
+  "id": "ev-c92-0030",
+  "valid": "clear",
+  "actor": "巧姐",
+  "actor_external": [],
+  "recipients": [
+   "賈寶玉"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "巧姐述鳳姐要寶玉理字"
+ },
+ {
+  "id": "ev-c92-0031",
+  "valid": "clear",
+  "actor": "賈母",
+  "actor_external": [],
+  "recipients": [
+   "巧姐"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "賈母對巧姐說鳳姐不識字"
+ },
+ {
+  "id": "ev-c92-0032",
+  "valid": "clear",
+  "actor": "賈寶玉",
+  "actor_external": [],
+  "recipients": [
+   "巧姐"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "寶玉問巧姐識字"
+ },
+ {
+  "id": "ev-c92-0033",
+  "valid": "clear",
+  "actor": "巧姐",
+  "actor_external": [],
+  "recipients": [
+   "賈寶玉"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "巧姐答識三千字"
+ },
+ {
+  "id": "ev-c92-0034",
+  "valid": "clear",
+  "actor": "賈寶玉",
+  "actor_external": [],
+  "recipients": [
+   "巧姐"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "寶玉要給巧姐講書"
+ },
+ {
+  "id": "ev-c92-0035",
+  "valid": "clear",
+  "actor": "賈母",
+  "actor_external": [],
+  "recipients": [
+   "賈寶玉"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "賈母對寶玉說"
+ },
+ {
+  "id": "ev-c92-0036",
+  "valid": "clear",
+  "actor": "賈寶玉",
+  "actor_external": [],
+  "recipients": [
+   "巧姐"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "寶玉向巧姐講列女故事"
+ },
+ {
+  "id": "ev-c92-0037",
+  "valid": "clear",
+  "actor": "賈母",
+  "actor_external": [],
+  "recipients": [
+   "賈寶玉"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "賈母止寶玉"
+ },
+ {
+  "id": "ev-c92-0038",
+  "valid": "clear",
+  "actor": "巧姐",
+  "actor_external": [],
+  "recipients": [
+   "賈寶玉"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "巧姐對寶玉說受益"
+ },
+ {
+  "id": "ev-c92-0039",
+  "valid": "clear",
+  "actor": "賈寶玉",
+  "actor_external": [],
+  "recipients": [
+   "巧姐"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "寶玉對巧姐說"
+ },
+ {
+  "id": "ev-c92-0040",
+  "valid": "clear",
+  "actor": "巧姐",
+  "actor_external": [],
+  "recipients": [
+   "賈寶玉"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "巧姐請寶玉補五兒"
+ },
+ {
+  "id": "ev-c92-0041",
+  "valid": "clear",
+  "actor": "賈寶玉",
+  "actor_external": [],
+  "recipients": [
+   "巧姐"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "寶玉允巧姐補人"
+ },
+ {
+  "id": "ev-c92-0042",
+  "valid": "clear",
+  "actor": "賈寶玉",
+  "actor_external": [],
+  "recipients": [
+   "賈母"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "寶玉向賈母讚巧姐"
+ },
+ {
+  "id": "ev-c92-0043",
+  "valid": "clear",
+  "actor": "賈母",
+  "actor_external": [],
+  "recipients": [
+   "賈寶玉"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "賈母答寶玉"
+ },
+ {
+  "id": "ev-c92-0044",
+  "valid": "clear",
+  "actor": "巧姐",
+  "actor_external": [],
+  "recipients": [
+   "賈母"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "巧姐對賈母說學針黹"
+ },
+ {
+  "id": "ev-c92-0045",
+  "valid": "clear",
+  "actor": "賈母",
+  "actor_external": [],
+  "recipients": [
+   "巧姐"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "賈母教巧姐"
+ },
+ {
+  "id": "ev-c92-0046",
+  "valid": "clear",
+  "actor": "王夫人",
+  "actor_external": [],
+  "recipients": [
+   "晴雯"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "旁白述王夫人攆晴雯"
+ },
+ {
+  "id": "ev-c92-0047",
+  "valid": "clear",
+  "actor": "柳五兒",
+  "actor_external": [],
+  "recipients": [
+   "晴雯"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "五兒母女送東西給晴雯"
+ },
+ {
+  "id": "ev-c92-0048",
+  "valid": "clear",
+  "actor": "王熙鳳",
+  "actor_external": [],
+  "recipients": [
+   "平兒"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "鳳姐打發平兒告假"
+ },
+ {
+  "id": "ev-c92-0049",
+  "valid": "clear",
+  "actor": "賈母",
+  "actor_external": [],
+  "recipients": [
+   "平兒"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "賈母對告假的平兒說"
+ },
+ {
+  "id": "ev-c92-0050",
+  "valid": "clear",
+  "actor": "王熙鳳",
+  "actor_external": [],
+  "recipients": [
+   "那人"
+  ],
+  "external": [
+   "那人"
+  ],
+  "verdict": "fix",
+  "note": "鳳姐問那人迎春安"
+ },
+ {
+  "id": "ev-c92-0051",
+  "valid": "clear",
+  "actor": "那人",
+  "actor_external": [
+   "那人"
+  ],
+  "recipients": [
+   "王熙鳳"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "那人回鳳姐實情"
+ },
+ {
+  "id": "ev-c92-0052",
+  "valid": "clear",
+  "actor": "王熙鳳",
+  "actor_external": [],
+  "recipients": [
+   "那人"
+  ],
+  "external": [
+   "那人"
+  ],
+  "verdict": "fix",
+  "note": "鳳姐問那人司棋事"
+ },
+ {
+  "id": "ev-c92-0053",
+  "valid": "clear",
+  "actor": "那人",
+  "actor_external": [
+   "那人"
+  ],
+  "recipients": [
+   "王熙鳳"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "那人向鳳姐述司棋事"
+ },
+ {
+  "id": "ev-c92-0054",
+  "valid": "clear",
+  "actor": "王熙鳳",
+  "actor_external": [],
+  "recipients": [
+   "那人"
+  ],
+  "external": [
+   "那人"
+  ],
+  "verdict": "fix",
+  "note": "鳳姐對那人說管此事"
+ },
+ {
+  "id": "ev-c92-0055",
+  "valid": "clear",
+  "actor": "王熙鳳",
+  "actor_external": [],
+  "recipients": [
+   "那人"
+  ],
+  "external": [
+   "那人"
+  ],
+  "verdict": "fix",
+  "note": "鳳姐打發那人回去"
+ },
+ {
+  "id": "ev-c92-0056",
+  "valid": "clear",
+  "actor": "賈政",
+  "actor_external": [],
+  "recipients": [
+   "小廝"
+  ],
+  "external": [
+   "小廝"
+  ],
+  "verdict": "fix",
+  "note": "賈政命小廝請馮紫英"
+ },
+ {
+  "id": "ev-c92-0057",
+  "valid": "clear",
+  "actor": "馮紫英",
+  "actor_external": [],
+  "recipients": [
+   "賈政"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "馮紫英對賈政說觀局"
+ },
+ {
+  "id": "ev-c92-0058",
+  "valid": "clear",
+  "actor": "詹光",
+  "actor_external": [
+   "詹光"
+  ],
+  "recipients": [
+   "馮紫英"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "詹光謙稱棋不堪瞧"
+ },
+ {
+  "id": "ev-c92-0059",
+  "valid": "clear",
+  "actor": "馮紫英",
+  "actor_external": [],
+  "recipients": [
+   "詹光"
+  ],
+  "external": [
+   "詹光"
+  ],
+  "verdict": "fix",
+  "note": "馮紫英答詹光"
+ },
+ {
+  "id": "ev-c92-0060",
+  "valid": "clear",
+  "actor": "賈政",
+  "actor_external": [],
+  "recipients": [
+   "馮紫英"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "賈政問馮紫英來意"
+ },
+ {
+  "id": "ev-c92-0061",
+  "valid": "clear",
+  "actor": "馮紫英",
+  "actor_external": [],
+  "recipients": [
+   "賈政"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "馮紫英答賈政"
+ },
+ {
+  "id": "ev-c92-0062",
+  "valid": "clear",
+  "actor": "賈政",
+  "actor_external": [],
+  "recipients": [
+   "詹光"
+  ],
+  "external": [
+   "詹光"
+  ],
+  "verdict": "fix",
+  "note": "賈政向詹光解釋"
+ },
+ {
+  "id": "ev-c92-0063",
+  "valid": "clear",
+  "actor": "馮紫英",
+  "actor_external": [],
+  "recipients": [
+   "詹光"
+  ],
+  "external": [
+   "詹光"
+  ],
+  "verdict": "fix",
+  "note": "馮紫英問詹光下采"
+ },
+ {
+  "id": "ev-c92-0064",
+  "valid": "clear",
+  "actor": "詹光",
+  "actor_external": [
+   "詹光"
+  ],
+  "recipients": [
+   "馮紫英"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "詹光答下采"
+ },
+ {
+  "id": "ev-c92-0065",
+  "valid": "clear",
+  "actor": "馮紫英",
+  "actor_external": [],
+  "recipients": [
+   "詹光"
+  ],
+  "external": [
+   "詹光"
+  ],
+  "verdict": "fix",
+  "note": "馮紫英對詹光說"
+ },
+ {
+  "id": "ev-c92-0066",
+  "valid": "clear",
+  "actor": "賈政",
+  "actor_external": [],
+  "recipients": [
+   "馮紫英"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "賈政對馮紫英說罰東"
+ },
+ {
+  "id": "ev-c92-0067",
+  "valid": "clear",
+  "actor": "詹光",
+  "actor_external": [
+   "詹光"
+  ],
+  "recipients": [
+   "賈政"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "詹光應賈政"
+ },
+ {
+  "id": "ev-c92-0068",
+  "valid": "clear",
+  "actor": "馮紫英",
+  "actor_external": [],
+  "recipients": [
+   "賈政"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "馮紫英問賈政"
+ },
+ {
+  "id": "ev-c92-0069",
+  "valid": "clear",
+  "actor": "賈政",
+  "actor_external": [],
+  "recipients": [
+   "馮紫英"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "賈政述詹光悔棋"
+ },
+ {
+  "id": "ev-c92-0070",
+  "valid": "clear",
+  "actor": "詹光",
+  "actor_external": [
+   "詹光"
+  ],
+  "recipients": [
+   "賈政"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "詹光否認悔棋"
+ },
+ {
+  "id": "ev-c92-0071",
+  "valid": "clear",
+  "actor": "賈政",
+  "actor_external": [],
+  "recipients": [
+   "馮紫英"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "賈政對馮紫英說試試"
+ },
+ {
+  "id": "ev-c92-0072",
+  "valid": "clear",
+  "actor": "馮紫英",
+  "actor_external": [],
+  "recipients": [
+   "賈政"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "馮紫英對賈政評棋"
+ },
+ {
+  "id": "ev-c92-0073",
+  "valid": "clear",
+  "actor": "賈政",
+  "actor_external": [],
+  "recipients": [
+   "馮紫英"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "賈政對馮紫英說"
+ },
+ {
+  "id": "ev-c92-0074",
+  "valid": "clear",
+  "actor": "馮紫英",
+  "actor_external": [],
+  "recipients": [
+   "賈政"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "馮紫英向賈政荐洋貨"
+ },
+ {
+  "id": "ev-c92-0075",
+  "valid": "clear",
+  "actor": "馮紫英",
+  "actor_external": [],
+  "recipients": [
+   "賈政"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "馮紫英對賈政說母珠"
+ },
+ {
+  "id": "ev-c92-0076",
+  "valid": "clear",
+  "actor": "馮紫英",
+  "actor_external": [],
+  "recipients": [
+   "詹光"
+  ],
+  "external": [
+   "詹光"
+  ],
+  "verdict": "fix",
+  "note": "馮紫英答詹光"
+ },
+ {
+  "id": "ev-c92-0077",
+  "valid": "clear",
+  "actor": "賈政",
+  "actor_external": [],
+  "recipients": [
+   "詹光"
+  ],
+  "external": [
+   "詹光"
+  ],
+  "verdict": "fix",
+  "note": "賈政向詹光解釋母珠"
+ },
+ {
+  "id": "ev-c92-0078",
+  "valid": "clear",
+  "actor": "馮紫英",
+  "actor_external": [],
+  "recipients": [
+   "小廝"
+  ],
+  "external": [
+   "小廝"
+  ],
+  "verdict": "fix",
+  "note": "馮紫英問小廝要匣子"
+ },
+ {
+  "id": "ev-c92-0079",
+  "valid": "clear",
+  "actor": "馮紫英",
+  "actor_external": [],
+  "recipients": [
+   "詹光"
+  ],
+  "external": [
+   "詹光"
+  ],
+  "verdict": "fix",
+  "note": "馮紫英答詹光鮫綃帳"
+ },
+ {
+  "id": "ev-c92-0080",
+  "valid": "clear",
+  "actor": "馮紫英",
+  "actor_external": [],
+  "recipients": [
+   "詹光"
+  ],
+  "external": [
+   "詹光"
+  ],
+  "verdict": "fix",
+  "note": "馮紫英續向詹光展示"
+ },
+ {
+  "id": "ev-c92-0081",
+  "valid": "clear",
+  "actor": "賈政",
+  "actor_external": [],
+  "recipients": [
+   "馮紫英"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "賈政止馮紫英"
+ },
+ {
+  "id": "ev-c92-0082",
+  "valid": "clear",
+  "actor": "馮紫英",
+  "actor_external": [],
+  "recipients": [
+   "賈政"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "馮紫英向賈政報價"
+ },
+ {
+  "id": "ev-c92-0083",
+  "valid": "clear",
+  "actor": "賈政",
+  "actor_external": [],
+  "recipients": [
+   "馮紫英"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "賈政答馮紫英買不起"
+ },
+ {
+  "id": "ev-c92-0084",
+  "valid": "clear",
+  "actor": "馮紫英",
+  "actor_external": [],
+  "recipients": [
+   "賈政"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "對賈政言，你們指賈府"
+ },
+ {
+  "id": "ev-c92-0085",
+  "valid": "clear",
+  "actor": "賈政",
+  "actor_external": [],
+  "recipients": [
+   "馮紫英"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "賈政回馮紫英，提老太太"
+ },
+ {
+  "id": "ev-c92-0086",
+  "valid": "clear",
+  "actor": "馮紫英",
+  "actor_external": [],
+  "recipients": [
+   "賈政"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "馮紫英應賈政"
+ },
+ {
+  "id": "ev-c92-0087",
+  "valid": "clear",
+  "actor": "賈政",
+  "actor_external": [],
+  "recipients": [
+   "賈母"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "賈政著人送與老太太瞧"
+ },
+ {
+  "id": "ev-c92-0088",
+  "valid": "clear",
+  "actor": "賈璉",
+  "actor_external": [],
+  "recipients": [
+   "賈母"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "對老太太一方言，鳳姐接話"
+ },
+ {
+  "id": "ev-c92-0089",
+  "valid": "clear",
+  "actor": "王熙鳳",
+  "actor_external": [],
+  "recipients": [
+   "賈母",
+   "邢夫人",
+   "王夫人"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "問老太太太太們意下"
+ },
+ {
+  "id": "ev-c92-0090",
+  "valid": "clear",
+  "actor": "眾人",
+  "actor_external": [],
+  "recipients": [
+   "王熙鳳"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "賈母與眾人同語，對鳳姐"
+ },
+ {
+  "id": "ev-c92-0091",
+  "valid": "clear",
+  "actor": "賈璉",
+  "actor_external": [],
+  "recipients": [
+   "王熙鳳"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "「你便說」指鳳姐"
+ },
+ {
+  "id": "ev-c92-0092",
+  "valid": "clear",
+  "actor": "賈政",
+  "actor_external": [],
+  "recipients": [
+   "馮紫英"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "「你」指馮紫英"
+ },
+ {
+  "id": "ev-c92-0093",
+  "valid": "clear",
+  "actor": "馮紫英",
+  "actor_external": [],
+  "recipients": [
+   "賈政"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "「老伯」指賈政"
+ },
+ {
+  "id": "ev-c92-0094",
+  "valid": "clear",
+  "actor": "賈政",
+  "actor_external": [],
+  "recipients": [
+   "馮紫英"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "賈政回馮紫英"
+ },
+ {
+  "id": "ev-c92-0095",
+  "valid": "clear",
+  "actor": "馮紫英",
+  "actor_external": [],
+  "recipients": [
+   "賈政",
+   "賈赦"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "尊府兼及赦政二人"
+ },
+ {
+  "id": "ev-c92-0096",
+  "valid": "clear",
+  "actor": "賈政",
+  "actor_external": [],
+  "recipients": [
+   "馮紫英"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "賈政回馮紫英"
+ },
+ {
+  "id": "ev-c92-0097",
+  "valid": "clear",
+  "actor": "賈赦",
+  "actor_external": [],
+  "recipients": [
+   "馮紫英"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "賈赦接馮紫英語"
+ },
+ {
+  "id": "ev-c92-0098",
+  "valid": "clear",
+  "actor": "馮紫英",
+  "actor_external": [],
+  "recipients": [
+   "賈政"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "問東府事，賈政應答"
+ },
+ {
+  "id": "ev-c92-0099",
+  "valid": "clear",
+  "actor": "賈政",
+  "actor_external": [],
+  "recipients": [
+   "馮紫英"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "賈政答馮紫英"
+ },
+ {
+  "id": "ev-c92-0100",
+  "valid": "clear",
+  "actor": "馮紫英",
+  "actor_external": [],
+  "recipients": [
+   "賈政"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "馮紫英接賈政語"
+ },
+ {
+  "id": "ev-c92-0101",
+  "valid": "clear",
+  "actor": "賈璉",
+  "actor_external": [],
+  "recipients": [
+   "賈政",
+   "馮紫英"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "政與紫英皆接話"
+ },
+ {
+  "id": "ev-c92-0102",
+  "valid": "clear",
+  "actor": "賈政",
+  "actor_external": [],
+  "recipients": [
+   "賈璉"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "賈政應賈璉"
+ },
+ {
+  "id": "ev-c92-0103",
+  "valid": "clear",
+  "actor": "賈璉",
+  "actor_external": [],
+  "recipients": [
+   "賈政"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "賈璉應賈政"
+ },
+ {
+  "id": "ev-c92-0104",
+  "valid": "clear",
+  "actor": "馮紫英",
+  "actor_external": [],
+  "recipients": [
+   "賈政"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "問貴本家，賈政答"
+ },
+ {
+  "id": "ev-c92-0105",
+  "valid": "clear",
+  "actor": "賈政",
+  "actor_external": [],
+  "recipients": [
+   "馮紫英"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "賈政答馮紫英"
+ },
+ {
+  "id": "ev-c92-0106",
+  "valid": "clear",
+  "actor": "馮紫英",
+  "actor_external": [],
+  "recipients": [
+   "賈政"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "馮紫英追問賈政"
+ },
+ {
+  "id": "ev-c92-0107",
+  "valid": "clear",
+  "actor": "賈政",
+  "actor_external": [],
+  "recipients": [
+   "馮紫英"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "賈政細說雨村來歷"
+ },
+ {
+  "id": "ev-c92-0108",
+  "valid": "clear",
+  "actor": "賈政",
+  "actor_external": [],
+  "recipients": [
+   "馮紫英"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "因又笑道承前主語賈政"
+ },
+ {
+  "id": "ev-c92-0109",
+  "valid": "clear",
+  "actor": "馮紫英",
+  "actor_external": [],
+  "recipients": [
+   "賈政"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "馮紫英應賈政語"
+ },
+ {
+  "id": "ev-c92-0110",
+  "valid": "clear",
+  "actor": "賈政",
+  "actor_external": [],
+  "recipients": [
+   "馮紫英"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "賈政對馮紫英歎甄家"
+ },
+ {
+  "id": "ev-c92-0111",
+  "valid": "clear",
+  "actor": "賈赦",
+  "actor_external": [],
+  "recipients": [
+   "賈政"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "「咱」指賈政"
+ },
+ {
+  "id": "ev-c92-0112",
+  "valid": "clear",
+  "actor": "馮紫英",
+  "actor_external": [],
+  "recipients": [
+   "賈赦"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "馮紫英應賈赦"
+ },
+ {
+  "id": "ev-c92-0113",
+  "valid": "clear",
+  "actor": "賈政",
+  "actor_external": [],
+  "recipients": [
+   "馮紫英"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "賈政回馮紫英"
+ },
+ {
+  "id": "ev-c92-0114",
+  "valid": "clear",
+  "actor": "賈赦",
+  "actor_external": [],
+  "recipients": [
+   "賈政"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "「咱」指賈政"
+ },
+ {
+  "id": "ev-c92-0115",
+  "valid": "clear",
+  "actor": "眾人",
+  "actor_external": [],
+  "recipients": [
+   "小廝"
+  ],
+  "external": [
+   "小廝"
+  ],
+  "verdict": "fix",
+  "note": "赦政同問馮家小廝"
+ },
+ {
+  "id": "ev-c92-0116",
+  "valid": "clear",
+  "actor": "小廝",
+  "actor_external": [
+   "小廝"
+  ],
+  "recipients": [
+   "賈赦",
+   "賈政"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "小廝回赦政二人"
+ },
+ {
+  "id": "ev-c92-0117",
+  "valid": "clear",
+  "actor": "賈政",
+  "actor_external": [],
+  "recipients": [
+   "馮紫英"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "「你」指馮紫英"
+ },
+ {
+  "id": "ev-c92-0118",
+  "valid": "clear",
+  "actor": "馮紫英",
+  "actor_external": [],
+  "recipients": [
+   "賈政"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "馮紫英答賈政"
+ },
+ {
+  "id": "ev-c92-0119",
+  "valid": "clear",
+  "actor": "賈政",
+  "actor_external": [],
+  "recipients": [
+   "馮紫英"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "賈政應馮紫英"
+ },
+ {
+  "id": "ev-c92-0120",
+  "valid": "clear",
+  "actor": "馮紫英",
+  "actor_external": [],
+  "recipients": [
+   "賈政",
+   "賈赦"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "原文紫英道，別送了對赦政"
+ },
+ {
+  "id": "ev-c92-0121",
+  "valid": "clear",
+  "actor": "眾人",
+  "actor_external": [],
+  "recipients": [
+   "賈璉"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "赦政命賈璉送出"
+ },
+ {
+  "id": "ev-c93-0001",
+  "valid": "clear",
+  "actor": "賈政",
+  "actor_external": [],
+  "recipients": [
+   "門上的人"
+  ],
+  "external": [
+   "門上的人"
+  ],
+  "verdict": "fix",
+  "note": "賈政吩咐門上的人"
+ },
+ {
+  "id": "ev-c93-0002",
+  "valid": "clear",
+  "actor": "門上的人",
+  "actor_external": [
+   "門上的人"
+  ],
+  "recipients": [
+   "賈政"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "門上的人回賈政"
+ },
+ {
+  "id": "ev-c93-0003",
+  "valid": "clear",
+  "actor": "賈赦",
+  "actor_external": [],
+  "recipients": [
+   "賈政"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "二老爺指賈政"
+ },
+ {
+  "id": "ev-c93-0004",
+  "valid": "clear",
+  "actor": "賈政",
+  "actor_external": [],
+  "recipients": [
+   "賈赦"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "賈政答賈赦"
+ },
+ {
+  "id": "ev-c93-0005",
+  "valid": "clear",
+  "actor": "門上的人",
+  "actor_external": [
+   "門上的人"
+  ],
+  "recipients": [
+   "賈政"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "門上的人回賈政衙門事"
+ },
+ {
+  "id": "ev-c93-0006",
+  "valid": "clear",
+  "actor": "賈政",
+  "actor_external": [],
+  "recipients": [
+   "門上的人"
+  ],
+  "external": [
+   "門上的人"
+  ],
+  "verdict": "fix",
+  "note": "賈政應門上的人"
+ },
+ {
+  "id": "ev-c93-0007",
+  "valid": "clear",
+  "actor": "賈政",
+  "actor_external": [],
+  "recipients": [
+   "兩個家人"
+  ],
+  "external": [
+   "兩個家人"
+  ],
+  "verdict": "fix",
+  "note": "你們指兩個家人"
+ },
+ {
+  "id": "ev-c93-0008",
+  "valid": "clear",
+  "actor": "賈政",
+  "actor_external": [],
+  "recipients": [
+   "賈赦"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "賈政與賈赦敘談後散"
+ },
+ {
+  "id": "ev-c93-0009",
+  "valid": "clear",
+  "actor": "賈璉",
+  "actor_external": [],
+  "recipients": [
+   "管租的人"
+  ],
+  "external": [
+   "管租的人"
+  ],
+  "verdict": "fix",
+  "note": "命管租的人回話"
+ },
+ {
+  "id": "ev-c93-0010",
+  "valid": "clear",
+  "actor": "管租的人",
+  "actor_external": [
+   "管租的人"
+  ],
+  "recipients": [
+   "賈璉"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "管租的人回賈璉"
+ },
+ {
+  "id": "ev-c93-0011",
+  "valid": "clear",
+  "actor": "賈璉",
+  "actor_external": [],
+  "recipients": [],
+  "external": [],
+  "verdict": "keep",
+  "note": "憤罵差役，無受话"
+ },
+ {
+  "id": "ev-c93-0012",
+  "valid": "clear",
+  "actor": "賈璉",
+  "actor_external": [],
+  "recipients": [],
+  "external": [],
+  "verdict": "keep",
+  "note": "怒罵僕從未歸，無受话"
+ },
+ {
+  "id": "ev-c93-0013",
+  "valid": "clear",
+  "actor": "賈政",
+  "actor_external": [],
+  "recipients": [
+   "賈赦"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "原文賈政告訴賈赦"
+ },
+ {
+  "id": "ev-c93-0014",
+  "valid": "clear",
+  "actor": "賈赦",
+  "actor_external": [],
+  "recipients": [
+   "賈政"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "賈赦應賈政"
+ },
+ {
+  "id": "ev-c93-0015",
+  "valid": "clear",
+  "actor": "蔣玉菡",
+  "actor_external": [],
+  "recipients": [
+   "賈寶玉"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "掌班蔣玉菡求寶玉點戲"
+ },
+ {
+  "id": "ev-c93-0016",
+  "valid": "clear",
+  "actor": "蔣玉菡",
+  "actor_external": [],
+  "recipients": [
+   "賈寶玉"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "蔣玉菡答寶玉"
+ },
+ {
+  "id": "ev-c93-0017",
+  "valid": "clear",
+  "actor": "眾人",
+  "actor_external": [],
+  "recipients": [
+   "眾人"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "幾個賓客互問"
+ },
+ {
+  "id": "ev-c93-0018",
+  "valid": "clear",
+  "actor": "眾人",
+  "actor_external": [],
+  "recipients": [
+   "眾人"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "有的說係賓客議論"
+ },
+ {
+  "id": "ev-c93-0019",
+  "valid": "clear",
+  "actor": "眾人",
+  "actor_external": [],
+  "recipients": [
+   "眾人"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "賓客續議"
+ },
+ {
+  "id": "ev-c93-0020",
+  "valid": "clear",
+  "actor": "眾人",
+  "actor_external": [],
+  "recipients": [
+   "眾人"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "賓客續議"
+ },
+ {
+  "id": "ev-c93-0021",
+  "valid": "invalid",
+  "actor": "",
+  "actor_external": [],
+  "recipients": [],
+  "external": [],
+  "verdict": "fix",
+  "note": "暗忖度係心理活動，非言"
+ }
+]

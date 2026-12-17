@@ -1,0 +1,5 @@
+﻿event_type,n_sampled,n_correct,precision,corpus_count,corpus_share,weighted_contribution
+對話,20,13,0.65,5398,0.9389,0.6103
+衝突,12,8,0.6667,157,0.0273,0.0182
+贈予/傳話,8,4,0.5,142,0.0247,0.0123
+幫助/合作,10,4,0.4,52,0.009,0.0036

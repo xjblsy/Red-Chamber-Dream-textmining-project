@@ -1,0 +1,174 @@
+{
+  "seed": 20261212,
+  "event_precision": {
+    "n_sampled": 50,
+    "n_correct": 29,
+    "stratified_precision": 0.58,
+    "corpus_weighted_precision": 0.6445,
+    "by_type": [
+      {
+        "event_type": "對話",
+        "n_sampled": 20,
+        "n_correct": 13,
+        "precision": 0.65,
+        "corpus_count": 5398,
+        "corpus_share": 0.9389,
+        "weighted_contribution": 0.6103
+      },
+      {
+        "event_type": "衝突",
+        "n_sampled": 12,
+        "n_correct": 8,
+        "precision": 0.6667,
+        "corpus_count": 157,
+        "corpus_share": 0.0273,
+        "weighted_contribution": 0.0182
+      },
+      {
+        "event_type": "贈予/傳話",
+        "n_sampled": 8,
+        "n_correct": 4,
+        "precision": 0.5,
+        "corpus_count": 142,
+        "corpus_share": 0.0247,
+        "weighted_contribution": 0.0123
+      },
+      {
+        "event_type": "幫助/合作",
+        "n_sampled": 10,
+        "n_correct": 4,
+        "precision": 0.4,
+        "corpus_count": 52,
+        "corpus_share": 0.009,
+        "weighted_contribution": 0.0036
+      }
+    ],
+    "error_categories": {
+      "direction": 4,
+      "recipient": 8,
+      "duplicate": 1,
+      "multi_party": 2,
+      "actor": 4,
+      "unsupported": 2
+    },
+    "note": "分层样本(對話20/衝突12/幫助10/贈予8)，overall 报告语料占比加权值；原始比例仅描述样本。"
+  },
+  "comment_split": {
+    "n_sampled": 32,
+    "n_correct": 29,
+    "accuracy": 0.9062,
+    "by_position": {
+      "侧批": {
+        "n": 7,
+        "correct": 7,
+        "accuracy": 1.0
+      },
+      "眉批": {
+        "n": 7,
+        "correct": 7,
+        "accuracy": 1.0
+      },
+      "未标类型": {
+        "n": 4,
+        "correct": 1,
+        "accuracy": 0.25
+      },
+      "双行夹批": {
+        "n": 7,
+        "correct": 7,
+        "accuracy": 1.0
+      },
+      "回前总批": {
+        "n": 7,
+        "correct": 7,
+        "accuracy": 1.0
+      }
+    },
+    "by_version": {
+      "甲戌本": {
+        "n": 9,
+        "correct": 9,
+        "accuracy": 1.0
+      },
+      "庚辰本(无前缀)": {
+        "n": 3,
+        "correct": 0,
+        "accuracy": 0.0
+      },
+      "庚辰本": {
+        "n": 13,
+        "correct": 13,
+        "accuracy": 1.0
+      },
+      "蒙府本": {
+        "n": 7,
+        "correct": 7,
+        "accuracy": 1.0
+      }
+    },
+    "corpus_artifacts": {
+      "n_comments_total": 4054,
+      "dream_zhengshi_fragments": 3,
+      "embedded_version_markers": 27,
+      "note": "「夢：正是：」残片在语料中恰为3条，均被抽中并判错；内嵌版本标记的拼接批语约28条，未逐条核验。"
+    }
+  },
+  "paragraph_miss": {
+    "n_units_sampled": 20,
+    "sampling_pool_units_with_mention": 1351,
+    "n_events_in_sample": 54,
+    "missed_events_est": 11,
+    "recall_weighted": 0.8308,
+    "recall_macro_informative": 0.6556,
+    "n_informative_units": 15,
+    "units_with_miss": 9,
+    "miss_by_category": {
+      "动词表缺口": 3,
+      "诗联切分": 2,
+      "省略/无引语": 5,
+      "转述": 1
+    },
+    "note": "5/20 段无事件且无漏检，对召回不提供信息；有效样本 15 段，加权召回由高事件段主导，须谨慎解读。"
+  },
+  "mention_normalization": {
+    "n_sampled": 40,
+    "n_correct_v1": 39,
+    "accuracy_v1": 0.975,
+    "by_layer": {
+      "text": {
+        "n": 20,
+        "correct": 20,
+        "accuracy": 1.0
+      },
+      "comment": {
+        "n": 20,
+        "correct": 19,
+        "accuracy": 0.95
+      }
+    },
+    "post_fix": {
+      "n_still_present": 39,
+      "n_still_present_correct": 39,
+      "accuracy": 1.0,
+      "note": "唯一错误（十二釵→宝钗）在修复后不再产生提及；其余39条仍存在且全部正确。"
+    }
+  },
+  "overall": {
+    "precision_corpus_weighted": 0.6445,
+    "precision_stratified_sample": 0.58,
+    "recall_weighted": 0.8308,
+    "recall_macro_informative": 0.6556,
+    "f1": 0.7259,
+    "comment_split_accuracy": 0.9062,
+    "mention_normalization_accuracy_v1": 0.975,
+    "mention_normalization_accuracy_post_fix": 1.0
+  },
+  "limitations": [
+    "单标注者（AI 助手）复核，非独立双标；未计算标注者间一致性（κ）。",
+    "事件证据句在抽样表中未截断，但漏检段样本正文截断至400字，跨段事件可能被低估。",
+    "事件精度按真实类型占比加权后约 0.64；错误集中于受话人取近、施事归属与多人并列场景。",
+    "召回样本中 5/20 段无事件亦无漏检，不提供召回信息；有效样本 15 段，加权召回受高事件段影响大。",
+    "批语切分错误集中于「夢：正是：」回末诗联残片（语料中恰为3条）与内嵌多版本标记的拼接批语（约27条未逐条核验）。",
+    "人物归一仅40条抽样；集合名词/物指误报已修复一类（十二釵等），其余别名歧义风险已记录于 characters.csv。"
+  ]
+}

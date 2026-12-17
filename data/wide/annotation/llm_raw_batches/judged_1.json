@@ -1,0 +1,402 @@
+[
+ {
+  "sample_id": "S001",
+  "event_id": "ev-c03-0013",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "王夫人問熙鳳月錢，對答成立"
+ },
+ {
+  "sample_id": "S002",
+  "event_id": "ev-c05-0002",
+  "verdict": "wrong",
+  "error_type": "说话人+受话人都错",
+  "actor_fix": "秦可卿",
+  "recipient_fix": "賈母",
+  "type_fix": "",
+  "note": "回話者為秦氏，受話為賈母"
+ },
+ {
+  "sample_id": "S003",
+  "event_id": "ev-c07-0019",
+  "verdict": "wrong",
+  "error_type": "受话人错",
+  "actor_fix": "",
+  "recipient_fix": "周瑞家的",
+  "type_fix": "",
+  "note": "囑其帶花者為周瑞家的，非王夫人"
+ },
+ {
+  "sample_id": "S004",
+  "event_id": "ev-c07-0050",
+  "verdict": "wrong",
+  "error_type": "受话人错",
+  "actor_fix": "",
+  "recipient_fix": "林黛玉",
+  "type_fix": "",
+  "note": "開口稱林姑娘，受話為黛玉"
+ },
+ {
+  "sample_id": "S005",
+  "event_id": "ev-c07-0052",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "黛玉問周瑞家的，應答成立"
+ },
+ {
+  "sample_id": "S006",
+  "event_id": "ev-c07-0105",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "鳳姐立眉斷喝寶玉，衝突成立"
+ },
+ {
+  "sample_id": "S007",
+  "event_id": "ev-c08-0012",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "寶釵回頭說鶯兒，互動成立"
+ },
+ {
+  "sample_id": "S008",
+  "event_id": "ev-c08-0068",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "黛玉笑對薛姨媽說話，成立"
+ },
+ {
+  "sample_id": "S009",
+  "event_id": "ev-c10-0001",
+  "verdict": "wrong",
+  "error_type": "非互动事件",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "非事件",
+  "note": "開篇概述舊事，吵鬧對象應為金榮"
+ },
+ {
+  "sample_id": "S010",
+  "event_id": "ev-c10-0018",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "賈蓉向賈珍回話，屬傳話"
+ },
+ {
+  "sample_id": "S011",
+  "event_id": "ev-c11-0064",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "鳳姐假意含笑對賈瑞說話，成立"
+ },
+ {
+  "sample_id": "S012",
+  "event_id": "ev-c11-0068",
+  "verdict": "wrong",
+  "error_type": "事件类型错",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "對話",
+  "note": "句中回話者為婆子；鳳姐對寶玉僅一句閒話"
+ },
+ {
+  "sample_id": "S013",
+  "event_id": "ev-c12-0030",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "賈薔照問並揪住賈瑞，互動成立"
+ },
+ {
+  "sample_id": "S014",
+  "event_id": "ev-c13-0014",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "薛蟠向賈珍薦板，互動成立"
+ },
+ {
+  "sample_id": "S015",
+  "event_id": "ev-c13-0021",
+  "verdict": "wrong",
+  "error_type": "非互动事件",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "非事件",
+  "note": "尤氏患病不能理事，非助賈珍"
+ },
+ {
+  "sample_id": "S016",
+  "event_id": "ev-c13-0037",
+  "verdict": "wrong",
+  "error_type": "说话人错",
+  "actor_fix": "王熙鳳",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "「便向王夫人道」者為鳳姐"
+ },
+ {
+  "sample_id": "S017",
+  "event_id": "ev-c14-0008",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "鳳姐笑迎寶玉並問話，成立"
+ },
+ {
+  "sample_id": "S018",
+  "event_id": "ev-c16-0009",
+  "verdict": "wrong",
+  "error_type": "受话人错",
+  "actor_fix": "",
+  "recipient_fix": "王熙鳳",
+  "type_fix": "",
+  "note": "平兒回話答鳳姐所問，賈璉僅同場"
+ },
+ {
+  "sample_id": "S019",
+  "event_id": "ev-c16-0010",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "平兒向鳳姐回話，屬傳話"
+ },
+ {
+  "sample_id": "S020",
+  "event_id": "ev-c16-0047",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "賈薔陪笑應答鳳姐，互動成立"
+ },
+ {
+  "sample_id": "S021",
+  "event_id": "ev-c17-0001",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "李貴等勸解寶玉，屬幫助"
+ },
+ {
+  "sample_id": "S022",
+  "event_id": "ev-c17-0004",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "賈珍等向賈政回話，互動成立"
+ },
+ {
+  "sample_id": "S023",
+  "event_id": "ev-c17-0016",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "寶玉向賈政回話，屬傳話"
+ },
+ {
+  "sample_id": "S024",
+  "event_id": "ev-c17-0066",
+  "verdict": "wrong",
+  "error_type": "说话人+受话人都错",
+  "actor_fix": "賈政",
+  "recipient_fix": "賈寶玉",
+  "type_fix": "",
+  "note": "「因喝道」者為賈政，對象是寶玉"
+ },
+ {
+  "sample_id": "S025",
+  "event_id": "ev-c17-0083",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "賈政喝令寶玉出去，衝突成立"
+ },
+ {
+  "sample_id": "S026",
+  "event_id": "ev-c18-0016",
+  "verdict": "wrong",
+  "error_type": "受话人错",
+  "actor_fix": "",
+  "recipient_fix": "王夫人",
+  "type_fix": "",
+  "note": "妙玉僅被提及，受話為王夫人"
+ },
+ {
+  "sample_id": "S027",
+  "event_id": "ev-c19-0083",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "寶玉笑對襲人說話，互動成立"
+ },
+ {
+  "sample_id": "S028",
+  "event_id": "ev-c19-0084",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "襲人冷語回寶玉，互動成立"
+ },
+ {
+  "sample_id": "S029",
+  "event_id": "ev-c19-0132",
+  "verdict": "wrong",
+  "error_type": "受话人错",
+  "actor_fix": "",
+  "recipient_fix": "林黛玉",
+  "type_fix": "",
+  "note": "引語內第三人稱提及寶玉，受話為黛玉"
+ },
+ {
+  "sample_id": "S030",
+  "event_id": "ev-c20-0010",
+  "verdict": "wrong",
+  "error_type": "受话人错",
+  "actor_fix": "",
+  "recipient_fix": "李嬤嬤",
+  "type_fix": "",
+  "note": "二人勸說對象為李嬤嬤，非寶釵"
+ },
+ {
+  "sample_id": "S031",
+  "event_id": "ev-c20-0025",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "寶玉替襲人卸簪環，屬幫助"
+ },
+ {
+  "sample_id": "S032",
+  "event_id": "ev-c20-0033",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "寶玉替麝月篦頭，互動成立"
+ },
+ {
+  "sample_id": "S033",
+  "event_id": "ev-c20-0050",
+  "verdict": "wrong",
+  "error_type": "受话人错",
+  "actor_fix": "",
+  "recipient_fix": "賈環",
+  "type_fix": "",
+  "note": "趙姨娘啐罵對象為賈環，鳳姐在窗外"
+ },
+ {
+  "sample_id": "S034",
+  "event_id": "ev-c20-0051",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "趙姨娘啐罵賈環，衝突成立"
+ },
+ {
+  "sample_id": "S035",
+  "event_id": "ev-c21-0026",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "寶玉答湘雲問話，互動成立"
+ },
+ {
+  "sample_id": "S036",
+  "event_id": "ev-c21-0044",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "襲人冷言與寶玉口角，衝突成立"
+ },
+ {
+  "sample_id": "S037",
+  "event_id": "ev-c21-0050",
+  "verdict": "wrong",
+  "error_type": "非互动事件",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "非事件",
+  "note": "叙述襲人心計，句中行動者為寶玉"
+ },
+ {
+  "sample_id": "S038",
+  "event_id": "ev-c21-0060",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "寶玉拉手問襲人，互動成立"
+ },
+ {
+  "sample_id": "S039",
+  "event_id": "ev-c22-0068",
+  "verdict": "wrong",
+  "error_type": "非互动事件",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "非事件",
+  "note": "賈政心內沉思，非對賈母言語"
+ },
+ {
+  "sample_id": "S040",
+  "event_id": "ev-c23-0016",
+  "verdict": "wrong",
+  "error_type": "事件类型错",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "對話",
+  "note": "金釧悄笑戲語挑逗寶玉，非衝突"
+ }
+]

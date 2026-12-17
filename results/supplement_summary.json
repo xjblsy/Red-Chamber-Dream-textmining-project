@@ -1,0 +1,88 @@
+{
+  "retrieved": "2026-12-13",
+  "source": "汇评脂批石头记（国学导航 guoxue123.cn/xiaosuo/jd/hpzphlm，原出 honglm.net）",
+  "base_corpus_chapters_with_comments": 78,
+  "base_missing_chapters": [
+    59,
+    67
+  ],
+  "supplement_comments": 6,
+  "supplement_by_chapter": {
+    "59": {
+      "n": 2,
+      "editions": {
+        "戚序": 2
+      }
+    },
+    "67": {
+      "n": 4,
+      "editions": {
+        "靖藏": 4
+      }
+    }
+  },
+  "supplement_mentions": 2,
+  "supplement_mentions_wide": 4,
+  "editions": [
+    "戚序",
+    "靖藏"
+  ],
+  "disputed_comments": 4,
+  "delta_edges": [
+    {
+      "comment_id": "sup-67-002",
+      "character_id": "baochai",
+      "character": "薛寶釵",
+      "chapter": 67,
+      "mention_count": 1,
+      "edition": "靖藏"
+    },
+    {
+      "comment_id": "sup-67-004",
+      "character_id": "xuepan",
+      "character": "薛蟠",
+      "chapter": 67,
+      "mention_count": 1,
+      "edition": "靖藏"
+    }
+  ],
+  "delta_edges_wide": [
+    {
+      "comment_id": "sup-67-001",
+      "character_id": "liuxianglian",
+      "character": "柳湘蓮",
+      "chapter": 67,
+      "edition": "靖藏"
+    },
+    {
+      "comment_id": "sup-67-001",
+      "character_id": "yousanjie",
+      "character": "尤三姐",
+      "chapter": 67,
+      "edition": "靖藏"
+    },
+    {
+      "comment_id": "sup-67-002",
+      "character_id": "baochai",
+      "character": "薛寶釵",
+      "chapter": 67,
+      "edition": "靖藏"
+    },
+    {
+      "comment_id": "sup-67-004",
+      "character_id": "xuepan",
+      "character": "薛蟠",
+      "chapter": 67,
+      "edition": "靖藏"
+    }
+  ],
+  "impact": {
+    "core_base_edges": 1326,
+    "wide_base_edges": 1540,
+    "core_added": 2,
+    "wide_added": 4,
+    "core_added_share": 0.00151,
+    "wide_added_share": 0.0026
+  },
+  "integration_decision": "不并入主语料：补充批语来自戚序/靖藏，与主语料（庚辰/己卯/甲戌）版本口径不同，且靖藏真伪有争议；仅作覆盖度说明与敏感性核对。"
+}

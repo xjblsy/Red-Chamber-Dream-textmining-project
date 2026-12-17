@@ -1,0 +1,93 @@
+﻿run_at,script,stage,python,params_json,n_records,notes
+2026-12-12 11:35:58,01_stage_a_units.py,A,3.13.5,"{""seed"": 20261212, ""n_characters"": 30}",5882,阶段A：语料审计与单位切分
+2026-12-12 11:36:42,01_stage_a_units.py,A,3.13.5,"{""seed"": 20261212, ""n_characters"": 30}",5882,阶段A：语料审计与单位切分
+2026-12-12 11:37:14,02_stage_b_events.py,B,3.13.5,"{""seed"": 20261212, ""quota"": {""對話"": 20, ""衝突"": 12, ""幫助/合作"": 10, ""贈予/傳話"": 8}}",180,阶段B：事件抽取与边聚合
+2026-12-12 11:37:26,02_stage_b_events.py,B,3.13.5,"{""seed"": 20261212, ""quota"": {""對話"": 20, ""衝突"": 12, ""幫助/合作"": 10, ""贈予/傳話"": 8}}",186,阶段B：事件抽取与边聚合
+2026-12-12 11:37:33,02_stage_b_events.py,B,3.13.5,"{""seed"": 20261212, ""quota"": {""對話"": 20, ""衝突"": 12, ""幫助/合作"": 10, ""贈予/傳話"": 8}}",186,阶段B：事件抽取与边聚合
+2026-12-12 11:37:42,02_stage_b_events.py,B,3.13.5,"{""seed"": 20261212, ""quota"": {""對話"": 20, ""衝突"": 12, ""幫助/合作"": 10, ""贈予/傳話"": 8}}",232,阶段B：事件抽取与边聚合
+2026-12-12 11:37:49,02_stage_b_events.py,B,3.13.5,"{""seed"": 20261212, ""quota"": {""對話"": 20, ""衝突"": 12, ""幫助/合作"": 10, ""贈予/傳話"": 8}}",4011,阶段B：事件抽取与边聚合
+2026-12-12 11:38:25,02_stage_b_events.py,B,3.13.5,"{""seed"": 20261212, ""quota"": {""對話"": 20, ""衝突"": 12, ""幫助/合作"": 10, ""贈予/傳話"": 8}}",4011,阶段B：事件抽取与边聚合
+2026-12-12 11:38:36,02_stage_b_events.py,B,3.13.5,"{""seed"": 20261212, ""quota"": {""對話"": 20, ""衝突"": 12, ""幫助/合作"": 10, ""贈予/傳話"": 8}}",3763,阶段B：事件抽取与边聚合
+2026-12-12 11:39:13,02_stage_b_events.py,B,3.13.5,"{""seed"": 20261212, ""quota"": {""對話"": 20, ""衝突"": 12, ""幫助/合作"": 10, ""贈予/傳話"": 8}}",3904,阶段B：事件抽取与边聚合
+2026-12-12 11:39:46,02_stage_b_events.py,B,3.13.5,"{""seed"": 20261212, ""quota"": {""對話"": 20, ""衝突"": 12, ""幫助/合作"": 10, ""贈予/傳話"": 8}}",5914,阶段B：事件抽取与边聚合
+2026-12-12 11:39:57,02_stage_b_events.py,B,3.13.5,"{""seed"": 20261212, ""quota"": {""對話"": 20, ""衝突"": 12, ""幫助/合作"": 10, ""贈予/傳話"": 8}}",5899,阶段B：事件抽取与边聚合
+2026-12-12 11:40:17,03_stage_c_networks.py,C,3.13.5,"{""seed"": 20261212}",1349,阶段C：二部图与投影
+2026-12-12 11:40:44,04_e1_representation.py,E1,3.13.5,"{""seed"": 20261212}",174,E1 表示对照
+2026-12-12 11:41:17,05_e2_ncag.py,E2,3.13.5,"{""n_perm"": 1000, ""seed"": 20261212}",30,E2 NCAG主实验
+2026-12-12 11:41:51,06_e3_time.py,E3,3.13.5,"{""seed"": 20261212}",80,E3 时间粒度敏感性
+2026-12-12 11:42:28,02_stage_b_events.py,B,3.13.5,"{""seed"": 20261212, ""quota"": {""對話"": 20, ""衝突"": 12, ""幫助/合作"": 10, ""贈予/傳話"": 8}}",5749,阶段B：事件抽取与边聚合
+2026-12-12 11:42:29,03_stage_c_networks.py,C,3.13.5,"{""seed"": 20261212}",1349,阶段C：二部图与投影
+2026-12-12 11:42:30,04_e1_representation.py,E1,3.13.5,"{""seed"": 20261212}",174,E1 表示对照
+2026-12-12 11:42:33,05_e2_ncag.py,E2,3.13.5,"{""n_perm"": 1000, ""seed"": 20261212}",30,E2 NCAG主实验
+2026-12-12 11:42:34,06_e3_time.py,E3,3.13.5,"{""seed"": 20261212}",80,E3 时间粒度敏感性
+2026-12-12 11:48:16,01_stage_a_units.py,A,3.13.5,"{""seed"": 20261212, ""n_characters"": 30}",5882,阶段A：语料审计与单位切分
+2026-12-12 11:48:22,02_stage_b_events.py,B,3.13.5,"{""seed"": 20261212, ""quota"": {""對話"": 20, ""衝突"": 12, ""幫助/合作"": 10, ""贈予/傳話"": 8}}",5749,阶段B：事件抽取与边聚合
+2026-12-12 11:48:41,03_stage_c_networks.py,C,3.13.5,"{""seed"": 20261212}",1326,阶段C：二部图与投影
+2026-12-12 11:48:46,04_e1_representation.py,E1,3.13.5,"{""seed"": 20261212}",170,E1 表示对照
+2026-12-12 11:48:47,06_e3_time.py,E3,3.13.5,"{""seed"": 20261212}",80,E3 时间粒度敏感性
+2026-12-12 11:48:55,05_e2_ncag.py,E2,3.13.5,"{""n_perm"": 1000, ""seed"": 20261212}",30,E2 NCAG主实验
+2026-12-12 11:50:13,08_audit_metrics.py,AUDIT,3.13.5,"{""seed"": 20261212}",142,质量核验指标
+2026-12-12 11:50:32,08_audit_metrics.py,AUDIT,3.13.5,"{""seed"": 20261212}",142,质量核验指标
+2026-12-12 20:08:16,10_wide_pipeline.py,WIDE,3.13.5,"{""seed"": 20261212, ""n_characters"": 80}",13640,宽口径：80人、扩展事件、场景超边
+2026-12-12 20:09:53,10_wide_pipeline.py,WIDE,3.13.5,"{""seed"": 20261212, ""n_characters"": 80}",13380,宽口径：80人、扩展事件、场景超边
+2026-12-12 20:10:25,10_wide_pipeline.py,WIDE,3.13.5,"{""seed"": 20261212, ""n_characters"": 80}",13360,宽口径：80人、扩展事件、场景超边
+2026-12-12 20:10:59,10_wide_pipeline.py,WIDE,3.13.5,"{""seed"": 20261212, ""n_characters"": 80}",13244,宽口径：80人、扩展事件、场景超边
+2026-12-12 20:16:25,11_mgks.py,MGKS,3.13.5,"{""rank"": 8, ""scales"": [0.5, 1.0, 2.0, 4.0, 8.0, 16.0, 32.0], ""n_perm"": 1000, ""n_boot"": 1000, ""seed"": 20261212}",7362,MGKS：多阶 Koopman–谱系动力学
+2026-12-12 20:19:54,11_mgks.py,MGKS,3.13.5,"{""rank"": 16, ""scales"": [0.5, 1.0, 2.0, 4.0, 8.0, 16.0, 32.0], ""n_perm"": 1000, ""n_boot"": 1000, ""seed"": 20261212}",7362,MGKS：多阶 Koopman–谱系动力学
+2026-12-12 20:20:59,11_mgks.py,MGKS,3.13.5,"{""rank"": 16, ""scales"": [0.5, 1.0, 2.0, 4.0, 8.0, 16.0, 32.0], ""n_perm"": 1000, ""n_boot"": 1000, ""seed"": 20261212}",7362,MGKS：多阶 Koopman–谱系动力学
+2026-12-12 20:22:12,11_mgks.py,MGKS,3.13.5,"{""rank"": 16, ""scales"": [0.5, 1.0, 2.0, 4.0, 8.0, 16.0, 32.0], ""n_perm"": 1000, ""n_boot"": 1000, ""seed"": 20261212}",7362,MGKS：多阶 Koopman–谱系动力学
+2026-12-12 20:23:11,11_mgks.py,MGKS,3.13.5,"{""rank"": 16, ""scales"": [0.5, 1.0, 2.0, 4.0, 8.0, 16.0, 32.0], ""n_perm"": 1000, ""n_boot"": 1000, ""seed"": 20261212}",7362,MGKS：多阶 Koopman–谱系动力学
+2026-12-12 20:27:16,12_build_explorer.py,figures,3.13.5,"{""template"": ""mgks_explorer.template.html"", ""bundle"": ""mgks_bundle.json""}",1,单文件 HTML 浏览器，301 KB，含 80 人 / 124 场景 / 16 窗口
+2026-12-12 20:28:34,12_build_explorer.py,figures,3.13.5,"{""template"": ""mgks_explorer.template.html"", ""bundle"": ""mgks_bundle.json""}",1,单文件 HTML 浏览器，301 KB，含 80 人 / 124 场景 / 16 窗口
+2026-12-12 20:29:19,12_build_explorer.py,figures,3.13.5,"{""template"": ""mgks_explorer.template.html"", ""bundle"": ""mgks_bundle.json""}",1,单文件 HTML 浏览器，301 KB，含 80 人 / 124 场景 / 16 窗口
+2026-12-12 20:30:10,12_build_explorer.py,figures,3.13.5,"{""template"": ""mgks_explorer.template.html"", ""bundle"": ""mgks_bundle.json""}",1,单文件 HTML 浏览器，301 KB，含 80 人 / 124 场景 / 16 窗口
+2026-12-12 20:30:50,12_build_explorer.py,figures,3.13.5,"{""template"": ""mgks_explorer.template.html"", ""bundle"": ""mgks_bundle.json""}",1,单文件 HTML 浏览器，301 KB，含 80 人 / 124 场景 / 16 窗口
+2026-12-12 20:31:56,12_build_explorer.py,figures,3.13.5,"{""template"": ""mgks_explorer.template.html"", ""bundle"": ""mgks_bundle.json""}",1,单文件 HTML 浏览器，301 KB，含 80 人 / 124 场景 / 16 窗口
+2026-12-12 20:51:20,12_build_explorer.py,figures,3.13.5,"{""template"": ""mgks_explorer.template.html"", ""bundle"": ""mgks_bundle.json""}",1,单文件 HTML 浏览器，301 KB，含 80 人 / 124 场景 / 16 窗口
+2026-12-13 22:34:13,13_zhipi_supplement.py,supplement,3.13.5,"{""chapters"": [59, 67], ""source"": ""guoxue123""}",6,补充 6 条批语，1 条提及边
+2026-12-13 22:34:35,13_zhipi_supplement.py,supplement,3.13.5,"{""chapters"": [59, 67], ""source"": ""guoxue123""}",6,补充 6 条批语，1 条提及边
+2026-12-13 22:35:10,13_zhipi_supplement.py,supplement,3.13.5,"{""chapters"": [59, 67], ""source"": ""guoxue123""}",6,补充 6 条批语，2 条提及边
+2026-12-13 22:35:18,13_zhipi_supplement.py,supplement,3.13.5,"{""chapters"": [59, 67], ""source"": ""guoxue123""}",6,补充 6 条批语，4 条提及边
+2026-12-13 22:35:32,13_zhipi_supplement.py,supplement,3.13.5,"{""chapters"": [59, 67], ""source"": ""guoxue123""}",6,补充 6 条批语，2 条提及边
+2026-12-13 22:35:54,13_zhipi_supplement.py,supplement,3.13.5,"{""chapters"": [59, 67], ""source"": ""guoxue123""}",6,补充 6 条批语，2 条提及边
+2026-12-13 22:39:48,11_mgks.py,MGKS,3.13.5,"{""rank"": 16, ""scales"": [0.5, 1.0, 2.0, 4.0, 8.0, 16.0, 32.0], ""n_perm"": 1000, ""n_boot"": 1000, ""seed"": 20261212}",7362,MGKS：多阶 Koopman–谱系动力学
+2026-12-13 22:41:32,11_mgks.py,MGKS,3.13.5,"{""rank"": 16, ""scales"": [0.5, 1.0, 2.0, 4.0, 8.0, 16.0, 32.0], ""n_perm"": 1000, ""n_boot"": 1000, ""seed"": 20261212}",7362,MGKS：多阶 Koopman–谱系动力学
+2026-12-13 22:46:24,12_build_explorer.py,figures,3.13.5,"{""template"": ""mgks_explorer.template.html"", ""bundle"": ""mgks_bundle.json""}",1,单文件 HTML 浏览器，339 KB，含 80 人 / 124 场景 / 16 窗口
+2026-12-13 22:53:40,12_build_explorer.py,figures,3.13.5,"{""template"": ""mgks_explorer.template.html"", ""bundle"": ""mgks_bundle.json""}",1,单文件 HTML 浏览器，340 KB，含 80 人 / 124 场景 / 16 窗口
+2026-12-14 12:50:49,11_mgks.py,MGKS,3.13.5,"{""rank"": 16, ""scales"": [0.5, 1.0, 2.0, 4.0, 8.0, 16.0, 32.0], ""n_perm"": 1000, ""n_boot"": 1000, ""seed"": 20261212}",7362,MGKS：多阶 Koopman–谱系动力学
+2026-12-14 12:54:32,12_build_explorer.py,figures,3.13.5,"{""template"": ""mgks_explorer.template.html"", ""bundle"": ""mgks_bundle.json""}",1,单文件 HTML 浏览器，618 KB，含 80 人 / 124 场景 / 16 窗口
+2026-12-14 12:58:42,11_mgks.py,MGKS,3.13.5,"{""rank"": 16, ""scales"": [0.5, 1.0, 2.0, 4.0, 8.0, 16.0, 32.0], ""n_perm"": 1000, ""n_boot"": 1000, ""seed"": 20261212}",7362,MGKS：多阶 Koopman–谱系动力学
+2026-12-14 12:58:55,12_build_explorer.py,figures,3.13.5,"{""template"": ""mgks_explorer.template.html"", ""bundle"": ""mgks_bundle.json""}",1,单文件 HTML 浏览器，601 KB，含 80 人 / 124 场景 / 16 窗口
+2026-12-14 13:01:54,11_mgks.py,MGKS,3.13.5,"{""rank"": 16, ""scales"": [0.5, 1.0, 2.0, 4.0, 8.0, 16.0, 32.0], ""n_perm"": 1000, ""n_boot"": 1000, ""seed"": 20261212}",7362,MGKS：多阶 Koopman–谱系动力学
+2026-12-14 13:02:04,12_build_explorer.py,figures,3.13.5,"{""template"": ""mgks_explorer.template.html"", ""bundle"": ""mgks_bundle.json""}",1,单文件 HTML 浏览器，602 KB，含 80 人 / 124 场景 / 16 窗口
+2026-12-14 13:04:26,11_mgks.py,MGKS,3.13.5,"{""rank"": 16, ""scales"": [0.5, 1.0, 2.0, 4.0, 8.0, 16.0, 32.0], ""n_perm"": 1000, ""n_boot"": 1000, ""seed"": 20261212}",7362,MGKS：多阶 Koopman–谱系动力学
+2026-12-14 13:04:27,12_build_explorer.py,figures,3.13.5,"{""template"": ""mgks_explorer.template.html"", ""bundle"": ""mgks_bundle.json""}",1,单文件 HTML 浏览器，601 KB，含 80 人 / 124 场景 / 16 窗口
+2026-12-14 13:06:22,11_mgks.py,MGKS,3.13.5,"{""rank"": 16, ""scales"": [0.5, 1.0, 2.0, 4.0, 8.0, 16.0, 32.0], ""n_perm"": 1000, ""n_boot"": 1000, ""seed"": 20261212}",7362,MGKS：多阶 Koopman–谱系动力学
+2026-12-14 13:06:23,12_build_explorer.py,figures,3.13.5,"{""template"": ""mgks_explorer.template.html"", ""bundle"": ""mgks_bundle.json""}",1,单文件 HTML 浏览器，601 KB，含 80 人 / 124 场景 / 16 窗口
+2026-12-14 13:29:25,10_wide_pipeline.py,WIDE,3.13.5,"{""seed"": 20261212, ""n_characters"": 80}",13242,宽口径：80人、扩展事件、场景超边
+2026-12-14 13:30:25,11_mgks.py,MGKS,3.13.5,"{""rank"": 16, ""scales"": [0.5, 1.0, 2.0, 4.0, 8.0, 16.0, 32.0], ""n_perm"": 1000, ""n_boot"": 1000, ""seed"": 20261212}",7360,MGKS：多阶 Koopman–谱系动力学
+2026-12-14 13:31:12,12_build_explorer.py,figures,3.13.5,"{""template"": ""mgks_explorer.template.html"", ""bundle"": ""mgks_bundle.json""}",1,单文件 HTML 浏览器，600 KB，含 80 人 / 124 场景 / 16 窗口
+2026-12-14 13:33:40,12_build_explorer.py,figures,3.13.5,"{""template"": ""mgks_explorer.template.html"", ""bundle"": ""mgks_bundle.json""}",1,单文件 HTML 浏览器，605 KB，含 80 人 / 124 场景 / 16 窗口
+2026-12-14 13:37:41,13_build_annotation.py,ANNOT,3.13.5,"{""seed"": 20261212, ""quota"": {""對話"": 100, ""衝突"": 45, ""贈予/傳話"": 35, ""幫助/合作"": 20}, ""exclude_prior"": 46}",200,P0 事件标注样本：200 条分层随机，单文件 HTML
+2026-12-14 13:38:13,13_build_annotation.py,ANNOT,3.13.5,"{""seed"": 20261212, ""quota"": {""對話"": 100, ""衝突"": 45, ""贈予/傳話"": 35, ""幫助/合作"": 20}, ""exclude_prior"": 46}",200,P0 事件标注样本：200 条分层随机，单文件 HTML
+2026-12-14 13:52:41,12_build_explorer.py,figures,3.13.5,"{""template"": ""mgks_explorer.template.html"", ""bundle"": ""mgks_bundle.json""}",1,单文件 HTML 浏览器，605 KB，含 80 人 / 124 场景 / 16 窗口
+2026-12-14 13:53:32,15_build_annotation.py,ANNOT,3.13.5,"{""seed"": 20261212, ""quota"": {""對話"": 100, ""衝突"": 45, ""贈予/傳話"": 35, ""幫助/合作"": 20}, ""exclude_prior"": 46}",200,P0 事件标注样本：200 条分层随机，单文件 HTML
+2026-12-14 18:48:08,10_wide_pipeline.py,WIDE,3.13.5,"{""seed"": 20261212, ""n_characters"": 80}",10967,宽口径：80人、扩展事件、场景超边
+2026-12-14 18:51:09,10_wide_pipeline.py,WIDE,3.13.5,"{""seed"": 20261212, ""n_characters"": 80}",10838,宽口径：80人、扩展事件、场景超边
+2026-12-14 18:53:48,10_wide_pipeline.py,WIDE,3.13.5,"{""seed"": 20261212, ""n_characters"": 80}",10838,宽口径：80人、扩展事件、场景超边
+2026-12-14 18:54:07,10_wide_pipeline.py,WIDE,3.13.5,"{""seed"": 20261212, ""n_characters"": 80}",10838,宽口径：80人、扩展事件、场景超边
+2026-12-14 18:56:09,10_wide_pipeline.py,WIDE,3.13.5,"{""seed"": 20261212, ""n_characters"": 80}",10819,宽口径：80人、扩展事件、场景超边
+2026-12-14 18:57:19,10_wide_pipeline.py,WIDE,3.13.5,"{""seed"": 20261212, ""n_characters"": 80}",10819,宽口径：80人、扩展事件、场景超边
+2026-12-14 22:04:35,10_wide_pipeline.py,WIDE,3.13.5,"{""seed"": 20261212, ""n_characters"": 80}",10330,宽口径：80人、扩展事件、场景超边
+2026-12-14 22:06:37,10_wide_pipeline.py,WIDE,3.13.5,"{""seed"": 20261212, ""n_characters"": 80}",11147,宽口径：80人、扩展事件、场景超边
+2026-12-14 22:18:46,11_mgks.py,MGKS,3.13.5,"{""rank"": 16, ""scales"": [0.5, 1.0, 2.0, 4.0, 8.0, 16.0, 32.0], ""n_perm"": 1000, ""n_boot"": 1000, ""seed"": 20261212}",5265,MGKS：多阶 Koopman–谱系动力学
+2026-12-14 22:20:01,12_build_explorer.py,figures,3.13.5,"{""template"": ""mgks_explorer.template.html"", ""bundle"": ""mgks_bundle.json""}",1,单文件 HTML 浏览器，560 KB，含 80 人 / 124 场景 / 16 窗口
+2026-12-15 14:29:24,10_wide_pipeline.py,WIDE,3.13.5,"{""seed"": 20261212, ""n_characters"": 80}",10741,宽口径：80人、扩展事件、场景超边
+2026-12-15 14:30:33,11_mgks.py,MGKS,3.13.5,"{""rank"": 16, ""scales"": [0.5, 1.0, 2.0, 4.0, 8.0, 16.0, 32.0], ""n_perm"": 1000, ""n_boot"": 1000, ""seed"": 20261212}",4859,MGKS：多阶 Koopman–谱系动力学
+2026-12-15 14:30:43,12_build_explorer.py,figures,3.13.5,"{""template"": ""mgks_explorer.template.html"", ""bundle"": ""mgks_bundle.json""}",1,单文件 HTML 浏览器，551 KB，含 80 人 / 124 场景 / 16 窗口
+2026-12-17 11:19:59,10_wide_pipeline.py,WIDE,3.13.5,"{""seed"": 20261212, ""n_characters"": 80}",10958,宽口径：80人、扩展事件、场景超边
+2026-12-17 11:24:59,11_mgks.py,MGKS,3.13.5,"{""rank"": 16, ""scales"": [0.5, 1.0, 2.0, 4.0, 8.0, 16.0, 32.0], ""n_perm"": 1000, ""n_boot"": 1000, ""seed"": 20261212}",5076,MGKS：多阶 Koopman–谱系动力学
+2026-12-17 11:25:23,12_build_explorer.py,figures,3.13.5,"{""template"": ""mgks_explorer.template.html"", ""bundle"": ""mgks_bundle.json""}",1,单文件 HTML 浏览器，549 KB，含 80 人 / 124 场景 / 16 窗口
+2026-12-17 11:35:42,10_wide_pipeline.py,WIDE,3.13.5,"{""seed"": 20261212, ""n_characters"": 80}",10959,宽口径：80人、扩展事件、场景超边
+2026-12-17 11:37:26,11_mgks.py,MGKS,3.13.5,"{""rank"": 16, ""scales"": [0.5, 1.0, 2.0, 4.0, 8.0, 16.0, 32.0], ""n_perm"": 1000, ""n_boot"": 1000, ""seed"": 20261212}",5077,MGKS：多阶 Koopman–谱系动力学
+2026-12-17 11:37:27,12_build_explorer.py,figures,3.13.5,"{""template"": ""mgks_explorer.template.html"", ""bundle"": ""mgks_bundle.json""}",1,单文件 HTML 浏览器，549 KB，含 80 人 / 124 场景 / 16 窗口

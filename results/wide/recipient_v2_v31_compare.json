@@ -1,0 +1,121 @@
+{
+  "baseline_dir": "results/wide/relation_model_v2_frozen",
+  "current_dir": "results/wide/relation_model",
+  "labels": {
+    "baseline": "v2",
+    "current": "v32"
+  },
+  "event_count": {
+    "v2": 7236,
+    "v32": 4953,
+    "delta": -2283
+  },
+  "pair_count": {
+    "v2": 528,
+    "v32": 401,
+    "common": 377,
+    "only_v2": 151,
+    "only_v32": 24,
+    "jaccard": 0.683
+  },
+  "edge_spearman": {
+    "common_pairs": {
+      "relation_strength": 0.8786,
+      "raw_events": 0.9019,
+      "type_weighted": 0.8834
+    },
+    "union_zero_filled": {
+      "relation_strength": 0.8249,
+      "raw_events": 0.8456,
+      "type_weighted": 0.8296
+    }
+  },
+  "top_k_overlap": {
+    "top20_overlap": 17,
+    "top20_same_set": false,
+    "top50_overlap": 45,
+    "top50_same_set": false,
+    "top100_overlap": 85,
+    "top100_same_set": false
+  },
+  "degree_spearman": {
+    "n_nodes": 79,
+    "value": 0.9808
+  },
+  "communities": {
+    "relation_strength": {
+      "n_nodes": 80,
+      "ari": 0.3869,
+      "nmi": 0.5268,
+      "sizes_base": [
+        18,
+        18,
+        17,
+        12,
+        9,
+        5,
+        1
+      ],
+      "sizes_cur": [
+        27,
+        18,
+        16,
+        11,
+        6,
+        1,
+        1
+      ]
+    },
+    "type_weighted": {
+      "n_nodes": 80,
+      "ari": 0.7174,
+      "nmi": 0.6898,
+      "sizes_base": [
+        32,
+        22,
+        10,
+        8,
+        7,
+        1
+      ],
+      "sizes_cur": [
+        32,
+        23,
+        14,
+        7,
+        2,
+        1,
+        1
+      ]
+    },
+    "baseline": {
+      "n_nodes": 80,
+      "ari": 0.5714,
+      "nmi": 0.5253,
+      "sizes_base": [
+        34,
+        25,
+        9,
+        8,
+        4
+      ],
+      "sizes_cur": [
+        35,
+        28,
+        10,
+        7
+      ]
+    }
+  },
+  "gate": {
+    "spearman_relation_strength": 0.8786,
+    "ari_relation_strength": 0.3869,
+    "thresholds": {
+      "spearman": 0.8,
+      "ari": 0.7
+    },
+    "spearman_pass": true,
+    "ari_pass": false,
+    "pass": false
+  }
+}

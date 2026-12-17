@@ -1,0 +1,402 @@
+[
+ {
+  "sample_id": "S081",
+  "event_id": "ev-c35-0138",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "鶯兒應寶玉之問談打絡子"
+ },
+ {
+  "sample_id": "S082",
+  "event_id": "ev-c36-0001",
+  "verdict": "wrong",
+  "error_type": "说话人错",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "金釧僅被提及且已死，孝敬者為幾家僕人"
+ },
+ {
+  "sample_id": "S083",
+  "event_id": "ev-c36-0037",
+  "verdict": "wrong",
+  "error_type": "受话人错",
+  "actor_fix": "",
+  "recipient_fix": "執事媳婦子",
+  "type_fix": "",
+  "note": "賈母未在場，鳳姐是向廊下媳婦們發作"
+ },
+ {
+  "sample_id": "S084",
+  "event_id": "ev-c36-0047",
+  "verdict": "wrong",
+  "error_type": "说话人+受话人都错",
+  "actor_fix": "薛寶釵",
+  "recipient_fix": "襲人",
+  "type_fix": "",
+  "note": "代刺者是寶釵，受助者為襲人"
+ },
+ {
+  "sample_id": "S085",
+  "event_id": "ev-c36-0067",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "段內寶玉央唱曲，齡官正色拒絕"
+ },
+ {
+  "sample_id": "S086",
+  "event_id": "ev-c37-0086",
+  "verdict": "wrong",
+  "error_type": "受话人错",
+  "actor_fix": "",
+  "recipient_fix": "眾人",
+  "type_fix": "",
+  "note": "抽詩遞與眾人共看，非專予寶釵"
+ },
+ {
+  "sample_id": "S087",
+  "event_id": "ev-c37-0105",
+  "verdict": "wrong",
+  "error_type": "受话人错",
+  "actor_fix": "",
+  "recipient_fix": "眾人",
+  "type_fix": "",
+  "note": "李紈評詩面向眾人，未特指探春"
+ },
+ {
+  "sample_id": "S088",
+  "event_id": "ev-c37-0178",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "湘雲應和寶釵所擬菊題編次"
+ },
+ {
+  "sample_id": "S089",
+  "event_id": "ev-c38-0034",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "鳳姐囑平兒多倒薑醋"
+ },
+ {
+  "sample_id": "S090",
+  "event_id": "ev-c38-0035",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "鳳姐打趣鴛鴦，鴛鴦回啐"
+ },
+ {
+  "sample_id": "S091",
+  "event_id": "ev-c39-0087",
+  "verdict": "wrong",
+  "error_type": "说话人+受话人都错",
+  "actor_fix": "王熙鳳",
+  "recipient_fix": "賈母",
+  "type_fix": "",
+  "note": "鳳姐打發劉姥姥過來，主客顛倒"
+ },
+ {
+  "sample_id": "S092",
+  "event_id": "ev-c39-0117",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "寶玉啐罵茗煙辦事不力"
+ },
+ {
+  "sample_id": "S093",
+  "event_id": "ev-c40-0060",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "賈母論軟煙羅，鳳姐在旁答應"
+ },
+ {
+  "sample_id": "S094",
+  "event_id": "ev-c40-0136",
+  "verdict": "wrong",
+  "error_type": "受话人错",
+  "actor_fix": "",
+  "recipient_fix": "賈母",
+  "type_fix": "",
+  "note": "此是回賈母之問，非回鳳姐"
+ },
+ {
+  "sample_id": "S095",
+  "event_id": "ev-c40-0139",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "賈母向薛姨媽提議坐船喝酒"
+ },
+ {
+  "sample_id": "S096",
+  "event_id": "ev-c40-0141",
+  "verdict": "wrong",
+  "error_type": "受话人错",
+  "actor_fix": "",
+  "recipient_fix": "薛姨媽",
+  "type_fix": "",
+  "note": "探春僅第三人稱被提及，非受話人"
+ },
+ {
+  "sample_id": "S097",
+  "event_id": "ev-c40-0192",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "賈母按鴛鴦酒令應答"
+ },
+ {
+  "sample_id": "S098",
+  "event_id": "ev-c40-0246",
+  "verdict": "wrong",
+  "error_type": "受话人错",
+  "actor_fix": "",
+  "recipient_fix": "劉姥姥",
+  "type_fix": "",
+  "note": "鴛鴦是向劉姥姥行令，非對賈母"
+ },
+ {
+  "sample_id": "S099",
+  "event_id": "ev-c41-0074",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "妙玉譏黛玉嚐不出雪水"
+ },
+ {
+  "sample_id": "S100",
+  "event_id": "ev-c42-0077",
+  "verdict": "wrong",
+  "error_type": "受话人错",
+  "actor_fix": "",
+  "recipient_fix": "賈寶玉",
+  "type_fix": "",
+  "note": "此話是駁寶玉論紙，非對惜春"
+ },
+ {
+  "sample_id": "S101",
+  "event_id": "ev-c42-0090",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "寶釵回應探春，隨即按倒黛玉"
+ },
+ {
+  "sample_id": "S102",
+  "event_id": "ev-c43-0006",
+  "verdict": "wrong",
+  "error_type": "受话人错",
+  "actor_fix": "",
+  "recipient_fix": "賈母",
+  "type_fix": "",
+  "note": "王夫人答賈母，鳳丫頭是被提及"
+ },
+ {
+  "sample_id": "S103",
+  "event_id": "ev-c43-0102",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "賈母打發人來請李紈等赴席"
+ },
+ {
+  "sample_id": "S104",
+  "event_id": "ev-c44-0015",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "鳳姐酒沉，扶平兒而行"
+ },
+ {
+  "sample_id": "S105",
+  "event_id": "ev-c44-0054",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "賈母啐罵賈璉打老婆"
+ },
+ {
+  "sample_id": "S106",
+  "event_id": "ev-c44-0063",
+  "verdict": "wrong",
+  "error_type": "受话人错",
+  "actor_fix": "",
+  "recipient_fix": "平兒",
+  "type_fix": "",
+  "note": "奉命安慰的是平兒，賈母是吩咐者"
+ },
+ {
+  "sample_id": "S107",
+  "event_id": "ev-c44-0067",
+  "verdict": "wrong",
+  "error_type": "受话人错",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "喝斥對象是回話的媳婦，非林之孝家的"
+ },
+ {
+  "sample_id": "S108",
+  "event_id": "ev-c45-0050",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "黛玉問蓑衣來歷，寶玉作答"
+ },
+ {
+  "sample_id": "S109",
+  "event_id": "ev-c46-0014",
+  "verdict": "wrong",
+  "error_type": "受话人错",
+  "actor_fix": "",
+  "recipient_fix": "琥珀",
+  "type_fix": "",
+  "note": "鴛鴦囑咐的是琥珀，邢夫人已去"
+ },
+ {
+  "sample_id": "S110",
+  "event_id": "ev-c46-0028",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "鴛鴦啐罵平兒出餿主意"
+ },
+ {
+  "sample_id": "S111",
+  "event_id": "ev-c46-0054",
+  "verdict": "wrong",
+  "error_type": "受话人错",
+  "actor_fix": "",
+  "recipient_fix": "襲人",
+  "type_fix": "",
+  "note": "寶玉答的是襲人所問，非平兒"
+ },
+ {
+  "sample_id": "S112",
+  "event_id": "ev-c46-0104",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "賈母與鳳姐互相打趣應答"
+ },
+ {
+  "sample_id": "S113",
+  "event_id": "ev-c47-0017",
+  "verdict": "wrong",
+  "error_type": "受话人错",
+  "actor_fix": "",
+  "recipient_fix": "王熙鳳",
+  "type_fix": "",
+  "note": "探春此語是回鳳姐，非對賈母"
+ },
+ {
+  "sample_id": "S114",
+  "event_id": "ev-c47-0020",
+  "verdict": "wrong",
+  "error_type": "说话人错",
+  "actor_fix": "鴛鴦",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "遞暗號者為鴛鴦，賈母僅被提及"
+ },
+ {
+  "sample_id": "S115",
+  "event_id": "ev-c47-0040",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "賈母嗔鴛鴦不洗牌，鴛鴦即應"
+ },
+ {
+  "sample_id": "S116",
+  "event_id": "ev-c47-0043",
+  "verdict": "wrong",
+  "error_type": "受话人错",
+  "actor_fix": "",
+  "recipient_fix": "賈母",
+  "type_fix": "",
+  "note": "鴛鴦是答賈母問，非對薛姨媽"
+ },
+ {
+  "sample_id": "S117",
+  "event_id": "ev-c47-0058",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "賈母問外頭何人，鳳姐即應"
+ },
+ {
+  "sample_id": "S118",
+  "event_id": "ev-c47-0063",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "賈母責問賈璉鬼祟窺探"
+ },
+ {
+  "sample_id": "S119",
+  "event_id": "ev-c47-0072",
+  "verdict": "wrong",
+  "error_type": "说话人+受话人都错",
+  "actor_fix": "賈赦",
+  "recipient_fix": "賈母",
+  "type_fix": "",
+  "note": "打發者是賈赦，往賈母處請安"
+ },
+ {
+  "sample_id": "S120",
+  "event_id": "ev-c49-0009",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "晴雯笑向襲人說所見姐妹"
+ }
+]

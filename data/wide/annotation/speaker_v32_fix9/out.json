@@ -1,0 +1,11 @@
+[
+{"id":"ev-c05-0022","valid":"clear","actor":"秦可卿","actor_external":[],"recipients":[],"external":[],"verdict":"fix","note":"无受话；说话人应为秦可卿"},
+{"id":"ev-c26-0054","valid":"clear","actor":"林黛玉","actor_external":[],"recipients":[],"external":[],"verdict":"fix","note":"无受话；说话人应为林黛玉"},
+{"id":"ev-c26-0114","valid":"clear","actor":"晴雯","actor_external":[],"recipients":[],"external":[],"verdict":"fix","note":"无受话；说话人应为晴雯"},
+{"id":"ev-c29-0010","valid":"clear","actor":"王夫人","actor_external":[],"recipients":[],"external":[],"verdict":"fix","note":"无受话；说话人应为王夫人"},
+{"id":"ev-c36-0044","valid":"clear","actor":"賈寶玉","actor_external":[],"recipients":[],"external":[],"verdict":"fix","note":"无受话；梦话，说话人应为賈寶玉"},
+{"id":"ev-c53-0001","valid":"clear","actor":"小丫头子","actor_external":["小丫头子"],"recipients":["晴雯"],"external":[],"verdict":"fix","note":"捶打者為小丫头子，晴雯為對象"},
+{"id":"ev-c54-0131","valid":"clear","actor":"眾人","actor_external":[],"recipients":[],"external":["諸親友"],"verdict":"fix","note":"三人施動應寫眾人，對象為諸親友"},
+{"id":"ev-c66-0035","valid":"clear","actor":"柳湘蓮","actor_external":[],"recipients":["薛姨媽"],"external":["薛蝌"],"verdict":"fix","note":"施動者應為柳湘蓮，拜見薛姨媽"},
+{"id":"ev-c70-0001","valid":"clear","actor":"眾人","actor_external":[],"recipients":[],"external":[],"verdict":"fix","note":"无受话；李紈探春二人施動應寫眾人"}
+]

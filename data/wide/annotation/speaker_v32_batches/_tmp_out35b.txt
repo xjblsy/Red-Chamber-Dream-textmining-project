@@ -1,0 +1,9 @@
+--- actor=眾人 ---
+{"id": "ev-c54-0015", "valid": "clear", "actor": "眾人", "actor_external": [], "recipients": ["賈母"], "external": [], "verdict": "fix", "note": "眾人笑對賈母"}
+{"id": "ev-c54-0057", "valid": "clear", "actor": "眾人", "actor_external": [], "recipients": ["賈母"], "external": [], "verdict": "fix", "note": "眾人道對賈母"}
+{"id": "ev-c54-0059", "valid": "clear", "actor": "眾人", "actor_external": [], "recipients": ["賈母"], "external": [], "verdict": "fix", "note": "眾人笑對賈母"}
+--- c53-004x ---
+{"id": "ev-c53-0040", "valid": "clear", "actor": "賈母", "actor_external": [], "recipients": [], "external": [], "verdict": "keep", "note": "賈母免眾人行禮"}
+{"id": "ev-c53-0041", "valid": "clear", "actor": "賈母", "actor_external": [], "recipients": [], "external": [], "verdict": "keep", "note": "賈母向薛李二人"}
+{"id": "ev-c53-0042", "valid": "clear", "actor": "賈母", "actor_external": [], "recipients": [], "external": [], "verdict": "keep", "note": "賈母差人請族眾"}
+{"id": "ev-c53-0043", "valid": "clear", "actor": "賈母", "actor_external": [], "recipients": [], "external": [], "verdict": "keep", "note": "賈母命放錢桌"}

@@ -1,0 +1,402 @@
+[
+ {
+  "sample_id": "S041",
+  "event_id": "ev-c24-0054",
+  "verdict": "wrong",
+  "error_type": "说话人+受话人都错",
+  "actor_fix": "賈芸",
+  "recipient_fix": "小紅",
+  "type_fix": "對話",
+  "note": "說話者為賈芸，受話是丫頭紅玉"
+ },
+ {
+  "sample_id": "S042",
+  "event_id": "ev-c25-0014",
+  "verdict": "wrong",
+  "error_type": "说话人+受话人都错",
+  "actor_fix": "王夫人",
+  "recipient_fix": "趙姨娘",
+  "type_fix": "衝突",
+  "note": "罵人者王夫人，被罵者趙姨娘"
+ },
+ {
+  "sample_id": "S043",
+  "event_id": "ev-c25-0021",
+  "verdict": "wrong",
+  "error_type": "事件类型错",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "幫助/合作",
+  "note": "命人送寶玉回房係照應，非贈予傳話"
+ },
+ {
+  "sample_id": "S044",
+  "event_id": "ev-c25-0094",
+  "verdict": "wrong",
+  "error_type": "受话人错",
+  "actor_fix": "",
+  "recipient_fix": "林黛玉",
+  "type_fix": "對話",
+  "note": "又道一句是對黛玉說，非對鳳姐"
+ },
+ {
+  "sample_id": "S045",
+  "event_id": "ev-c25-0112",
+  "verdict": "wrong",
+  "error_type": "受话人错",
+  "actor_fix": "",
+  "recipient_fix": "賈惜春",
+  "type_fix": "對話",
+  "note": "寶釵答惜春之問，黛玉係引語提及"
+ },
+ {
+  "sample_id": "S046",
+  "event_id": "ev-c26-0029",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "賈芸與寶玉席間應答，對話成立"
+ },
+ {
+  "sample_id": "S047",
+  "event_id": "ev-c26-0032",
+  "verdict": "wrong",
+  "error_type": "受话人错",
+  "actor_fix": "",
+  "recipient_fix": "墜兒",
+  "type_fix": "對話",
+  "note": "賈芸問的是墜兒，小紅係引語提及"
+ },
+ {
+  "sample_id": "S048",
+  "event_id": "ev-c26-0067",
+  "verdict": "wrong",
+  "error_type": "非互动事件",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "非事件",
+  "note": "打了個雷係形容受驚，並未打人"
+ },
+ {
+  "sample_id": "S049",
+  "event_id": "ev-c26-0090",
+  "verdict": "wrong",
+  "error_type": "受话人错",
+  "actor_fix": "",
+  "recipient_fix": "馮紫英",
+  "type_fix": "對話",
+  "note": "薛蟠問的是馮紫英臉上青傷"
+ },
+ {
+  "sample_id": "S050",
+  "event_id": "ev-c26-0112",
+  "verdict": "wrong",
+  "error_type": "非互动事件",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "非事件",
+  "note": "黛玉替他憂慮係心理描寫，非互動"
+ },
+ {
+  "sample_id": "S051",
+  "event_id": "ev-c27-0001",
+  "verdict": "wrong",
+  "error_type": "受话人错",
+  "actor_fix": "",
+  "recipient_fix": "薛寶釵",
+  "type_fix": "幫助/合作",
+  "note": "眾人送出的是寶釵；送客屬照應"
+ },
+ {
+  "sample_id": "S052",
+  "event_id": "ev-c27-0024",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "晴雯責紅玉不澆花餵雀，衝突成立"
+ },
+ {
+  "sample_id": "S053",
+  "event_id": "ev-c27-0025",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "紅玉向鳳姐回話，二人應答成立"
+ },
+ {
+  "sample_id": "S054",
+  "event_id": "ev-c27-0058",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "探春與寶玉石榴樹下交談"
+ },
+ {
+  "sample_id": "S055",
+  "event_id": "ev-c28-0011",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "寶玉與黛玉就昨晚叩門事對答"
+ },
+ {
+  "sample_id": "S056",
+  "event_id": "ev-c28-0086",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "寶玉進屋與黛玉說話，黛玉不理"
+ },
+ {
+  "sample_id": "S057",
+  "event_id": "ev-c28-0158",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "寶玉就汗巾事與襲人對答"
+ },
+ {
+  "sample_id": "S058",
+  "event_id": "ev-c29-0012",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "賈母遣人請薛姨媽同往拈香"
+ },
+ {
+  "sample_id": "S059",
+  "event_id": "ev-c29-0080",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "黛玉冷語諷寶釵，寶釵裝沒聽見"
+ },
+ {
+  "sample_id": "S060",
+  "event_id": "ev-c29-0087",
+  "verdict": "wrong",
+  "error_type": "非互动事件",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "非事件",
+  "note": "嗔張道士係鳳姐轉述心理，無當面衝突"
+ },
+ {
+  "sample_id": "S061",
+  "event_id": "ev-c29-0096",
+  "verdict": "wrong",
+  "error_type": "受话人错",
+  "actor_fix": "",
+  "recipient_fix": "賈寶玉、林黛玉",
+  "type_fix": "",
+  "note": "紫鵑雪雁同來解勸，非雪雁勸紫鵑"
+ },
+ {
+  "sample_id": "S062",
+  "event_id": "ev-c30-0002",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "黛玉嗔怪紫鵑替寶玉派她不是"
+ },
+ {
+  "sample_id": "S063",
+  "event_id": "ev-c30-0025",
+  "verdict": "wrong",
+  "error_type": "说话人+受话人都错",
+  "actor_fix": "林黛玉",
+  "recipient_fix": "賈寶玉",
+  "type_fix": "",
+  "note": "摔帕者為黛玉，帕擲向寶玉懷中"
+ },
+ {
+  "sample_id": "S064",
+  "event_id": "ev-c30-0059",
+  "verdict": "wrong",
+  "error_type": "说话人+受话人都错",
+  "actor_fix": "王夫人",
+  "recipient_fix": "金釧兒",
+  "type_fix": "衝突",
+  "note": "打罵者王夫人，受者金釧兒"
+ },
+ {
+  "sample_id": "S065",
+  "event_id": "ev-c31-0005",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "晴雯頂撞寶玉，口角成立"
+ },
+ {
+  "sample_id": "S066",
+  "event_id": "ev-c31-0009",
+  "verdict": "wrong",
+  "error_type": "受话人错",
+  "actor_fix": "",
+  "recipient_fix": "襲人",
+  "type_fix": "衝突",
+  "note": "晴雯冷笑衝襲人而發，非對寶玉"
+ },
+ {
+  "sample_id": "S067",
+  "event_id": "ev-c31-0031",
+  "verdict": "wrong",
+  "error_type": "非互动事件",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "非事件",
+  "note": "吵鬧者為晴雯等，麝月僅在外聽"
+ },
+ {
+  "sample_id": "S068",
+  "event_id": "ev-c31-0044",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "襲人與黛玉互相打趣交談"
+ },
+ {
+  "sample_id": "S069",
+  "event_id": "ev-c31-0074",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "寶玉奪麝月扇遞與晴雯撕"
+ },
+ {
+  "sample_id": "S070",
+  "event_id": "ev-c31-0134",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "寶玉問襲人麒麟可曾收起，襲人答"
+ },
+ {
+  "sample_id": "S071",
+  "event_id": "ev-c31-0136",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "寶玉問襲人麒麟下落，二人應答"
+ },
+ {
+  "sample_id": "S072",
+  "event_id": "ev-c32-0024",
+  "verdict": "wrong",
+  "error_type": "受话人错",
+  "actor_fix": "",
+  "recipient_fix": "史湘雲",
+  "type_fix": "對話",
+  "note": "寶玉之言緊接湘雲，襲人僅插話"
+ },
+ {
+  "sample_id": "S073",
+  "event_id": "ev-c32-0086",
+  "verdict": "wrong",
+  "error_type": "受话人错",
+  "actor_fix": "",
+  "recipient_fix": "賈寶玉",
+  "type_fix": "贈予/傳話",
+  "note": "送扇對象是寶玉，黛玉係旁觀者"
+ },
+ {
+  "sample_id": "S074",
+  "event_id": "ev-c33-0001",
+  "verdict": "wrong",
+  "error_type": "受话人错",
+  "actor_fix": "",
+  "recipient_fix": "賈寶玉",
+  "type_fix": "衝突",
+  "note": "被王夫人數落的是寶玉，非金釧兒"
+ },
+ {
+  "sample_id": "S075",
+  "event_id": "ev-c34-0067",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "黛玉問晴雯來意，對話成立"
+ },
+ {
+  "sample_id": "S076",
+  "event_id": "ev-c35-0052",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "寶玉就疼愛之說與賈母對答"
+ },
+ {
+  "sample_id": "S077",
+  "event_id": "ev-c35-0062",
+  "verdict": "wrong",
+  "error_type": "说话人错",
+  "actor_fix": "賈母",
+  "recipient_fix": "",
+  "type_fix": "幫助/合作",
+  "note": "扶鳳姐者為賈母，寶玉被告知養著"
+ },
+ {
+  "sample_id": "S078",
+  "event_id": "ev-c35-0077",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "賈母扶鳳姐入座，互動成立"
+ },
+ {
+  "sample_id": "S079",
+  "event_id": "ev-c35-0100",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "寶玉求玉釧兒拿湯，對話成立"
+ },
+ {
+  "sample_id": "S080",
+  "event_id": "ev-c35-0122",
+  "verdict": "correct",
+  "error_type": "",
+  "actor_fix": "",
+  "recipient_fix": "",
+  "type_fix": "",
+  "note": "寶玉請鶯兒打絡子，對話成立"
+ }
+]

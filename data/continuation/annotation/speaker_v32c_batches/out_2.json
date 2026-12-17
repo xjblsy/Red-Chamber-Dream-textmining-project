@@ -1,0 +1,1656 @@
+[
+ {
+  "id": "ev-c82-0035",
+  "valid": "clear",
+  "actor": "襲人",
+  "actor_external": [],
+  "recipients": [
+   "賈寶玉"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "襲人摸額覺發燒，囑寶玉"
+ },
+ {
+  "id": "ev-c82-0036",
+  "valid": "clear",
+  "actor": "賈寶玉",
+  "actor_external": [],
+  "recipients": [
+   "襲人"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "寶玉應答襲人"
+ },
+ {
+  "id": "ev-c82-0037",
+  "valid": "clear",
+  "actor": "襲人",
+  "actor_external": [],
+  "recipients": [
+   "賈寶玉"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "襲人驚問寶玉"
+ },
+ {
+  "id": "ev-c82-0038",
+  "valid": "clear",
+  "actor": "賈寶玉",
+  "actor_external": [],
+  "recipients": [
+   "襲人"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "寶玉寬慰襲人勿嚷"
+ },
+ {
+  "id": "ev-c82-0039",
+  "valid": "clear",
+  "actor": "襲人",
+  "actor_external": [],
+  "recipients": [
+   "賈寶玉"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "襲人憐惜，願陪寶玉睡"
+ },
+ {
+  "id": "ev-c82-0040",
+  "valid": "clear",
+  "actor": "賈寶玉",
+  "actor_external": [],
+  "recipients": [
+   "襲人"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "醒來驚呼，襲人在側"
+ },
+ {
+  "id": "ev-c82-0041",
+  "valid": "invalid",
+  "actor": "",
+  "actor_external": [],
+  "recipients": [],
+  "external": [],
+  "verdict": "fix",
+  "note": "心上說係心理活動，非實言"
+ },
+ {
+  "id": "ev-c82-0042",
+  "valid": "clear",
+  "actor": "賈寶玉",
+  "actor_external": [],
+  "recipients": [
+   "代儒"
+  ],
+  "external": [
+   "代儒"
+  ],
+  "verdict": "fix",
+  "note": "寶玉問代儒如何講"
+ },
+ {
+  "id": "ev-c82-0043",
+  "valid": "clear",
+  "actor": "代儒",
+  "actor_external": [
+   "代儒"
+  ],
+  "recipients": [
+   "賈寶玉"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "代儒命寶玉講節旨"
+ },
+ {
+  "id": "ev-c82-0044",
+  "valid": "clear",
+  "actor": "賈寶玉",
+  "actor_external": [],
+  "recipients": [
+   "代儒"
+  ],
+  "external": [
+   "代儒"
+  ],
+  "verdict": "fix",
+  "note": "寶玉念書對代儒講"
+ },
+ {
+  "id": "ev-c82-0045",
+  "valid": "clear",
+  "actor": "賈寶玉",
+  "actor_external": [],
+  "recipients": [
+   "代儒"
+  ],
+  "external": [
+   "代儒"
+  ],
+  "verdict": "fix",
+  "note": "寶玉續講，面朝代儒"
+ },
+ {
+  "id": "ev-c82-0046",
+  "valid": "clear",
+  "actor": "賈寶玉",
+  "actor_external": [],
+  "recipients": [
+   "代儒"
+  ],
+  "external": [
+   "代儒"
+  ],
+  "verdict": "fix",
+  "note": "寶玉串講，對象代儒"
+ },
+ {
+  "id": "ev-c82-0047",
+  "valid": "clear",
+  "actor": "代儒",
+  "actor_external": [
+   "代儒"
+  ],
+  "recipients": [
+   "賈寶玉"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "代儒評講，指點寶玉"
+ },
+ {
+  "id": "ev-c82-0048",
+  "valid": "clear",
+  "actor": "賈寶玉",
+  "actor_external": [],
+  "recipients": [
+   "代儒"
+  ],
+  "external": [
+   "代儒"
+  ],
+  "verdict": "fix",
+  "note": "寶玉答代儒已懂"
+ },
+ {
+  "id": "ev-c82-0049",
+  "valid": "clear",
+  "actor": "代儒",
+  "actor_external": [
+   "代儒"
+  ],
+  "recipients": [
+   "賈寶玉"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "代儒命寶玉再講"
+ },
+ {
+  "id": "ev-c82-0050",
+  "valid": "clear",
+  "actor": "賈寶玉",
+  "actor_external": [],
+  "recipients": [
+   "代儒"
+  ],
+  "external": [
+   "代儒"
+  ],
+  "verdict": "fix",
+  "note": "寶玉陪笑對代儒推託"
+ },
+ {
+  "id": "ev-c82-0051",
+  "valid": "clear",
+  "actor": "代儒",
+  "actor_external": [
+   "代儒"
+  ],
+  "recipients": [
+   "賈寶玉"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "代儒斥寶玉胡說"
+ },
+ {
+  "id": "ev-c82-0052",
+  "valid": "clear",
+  "actor": "賈寶玉",
+  "actor_external": [],
+  "recipients": [
+   "代儒"
+  ],
+  "external": [
+   "代儒"
+  ],
+  "verdict": "fix",
+  "note": "寶玉被迫講書"
+ },
+ {
+  "id": "ev-c82-0053",
+  "valid": "clear",
+  "actor": "代儒",
+  "actor_external": [
+   "代儒"
+  ],
+  "recipients": [
+   "賈寶玉"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "代儒訓誡寶玉"
+ },
+ {
+  "id": "ev-c82-0054",
+  "valid": "clear",
+  "actor": "襲人",
+  "actor_external": [],
+  "recipients": [
+   "林黛玉"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "呼語姑娘指黛玉"
+ },
+ {
+  "id": "ev-c82-0055",
+  "valid": "clear",
+  "actor": "林黛玉",
+  "actor_external": [],
+  "recipients": [
+   "襲人"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "黛玉答襲人並反問"
+ },
+ {
+  "id": "ev-c82-0056",
+  "valid": "clear",
+  "actor": "襲人",
+  "actor_external": [],
+  "recipients": [
+   "林黛玉"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "襲人向黛玉說明來意"
+ },
+ {
+  "id": "ev-c82-0057",
+  "valid": "clear",
+  "actor": "襲人",
+  "actor_external": [],
+  "recipients": [
+   "紫鵑"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "襲人讓座，妹妹指紫鵑"
+ },
+ {
+  "id": "ev-c82-0058",
+  "valid": "clear",
+  "actor": "襲人",
+  "actor_external": [],
+  "recipients": [
+   "紫鵑"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "襲人向紫鵑問話"
+ },
+ {
+  "id": "ev-c82-0059",
+  "valid": "clear",
+  "actor": "紫鵑",
+  "actor_external": [],
+  "recipients": [
+   "襲人"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "紫鵑答襲人，呼姐姐"
+ },
+ {
+  "id": "ev-c82-0060",
+  "valid": "clear",
+  "actor": "襲人",
+  "actor_external": [],
+  "recipients": [
+   "紫鵑"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "襲人對紫鵑提香菱"
+ },
+ {
+  "id": "ev-c82-0061",
+  "valid": "clear",
+  "actor": "襲人",
+  "actor_external": [],
+  "recipients": [
+   "紫鵑"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "襲人續對紫鵑言"
+ },
+ {
+  "id": "ev-c82-0062",
+  "valid": "clear",
+  "actor": "林黛玉",
+  "actor_external": [],
+  "recipients": [
+   "襲人"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "黛玉接話對襲人"
+ },
+ {
+  "id": "ev-c82-0063",
+  "valid": "clear",
+  "actor": "襲人",
+  "actor_external": [],
+  "recipients": [
+   "林黛玉"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "襲人答黛玉"
+ },
+ {
+  "id": "ev-c82-0064",
+  "valid": "clear",
+  "actor": "林黛玉",
+  "actor_external": [],
+  "recipients": [
+   "襲人"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "黛玉對襲人發議論"
+ },
+ {
+  "id": "ev-c82-0065",
+  "valid": "clear",
+  "actor": "襲人",
+  "actor_external": [],
+  "recipients": [
+   "林黛玉"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "襲人答黛玉"
+ },
+ {
+  "id": "ev-c82-0066",
+  "valid": "clear",
+  "actor": "雪雁",
+  "actor_external": [],
+  "recipients": [
+   "婆子"
+  ],
+  "external": [
+   "婆子"
+  ],
+  "verdict": "fix",
+  "note": "雪雁問婆子來意"
+ },
+ {
+  "id": "ev-c82-0067",
+  "valid": "clear",
+  "actor": "婆子",
+  "actor_external": [
+   "婆子"
+  ],
+  "recipients": [
+   "雪雁"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "婆子代薛家回話"
+ },
+ {
+  "id": "ev-c82-0068",
+  "valid": "clear",
+  "actor": "雪雁",
+  "actor_external": [],
+  "recipients": [
+   "婆子"
+  ],
+  "external": [
+   "婆子"
+  ],
+  "verdict": "fix",
+  "note": "雪雁囑婆子稍候"
+ },
+ {
+  "id": "ev-c82-0069",
+  "valid": "clear",
+  "actor": "林黛玉",
+  "actor_external": [],
+  "recipients": [
+   "婆子"
+  ],
+  "external": [
+   "婆子"
+  ],
+  "verdict": "fix",
+  "note": "黛玉問婆子送何物"
+ },
+ {
+  "id": "ev-c82-0070",
+  "valid": "clear",
+  "actor": "婆子",
+  "actor_external": [
+   "婆子"
+  ],
+  "recipients": [
+   "林黛玉"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "婆子回黛玉送荔枝"
+ },
+ {
+  "id": "ev-c82-0071",
+  "valid": "clear",
+  "actor": "婆子",
+  "actor_external": [
+   "婆子"
+  ],
+  "recipients": [
+   "襲人"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "婆子認出襲人便問"
+ },
+ {
+  "id": "ev-c82-0072",
+  "valid": "clear",
+  "actor": "襲人",
+  "actor_external": [],
+  "recipients": [
+   "婆子"
+  ],
+  "external": [
+   "婆子"
+  ],
+  "verdict": "fix",
+  "note": "襲人問婆子怎認得"
+ },
+ {
+  "id": "ev-c82-0073",
+  "valid": "clear",
+  "actor": "婆子",
+  "actor_external": [
+   "婆子"
+  ],
+  "recipients": [
+   "襲人"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "婆子答襲人之問"
+ },
+ {
+  "id": "ev-c82-0074",
+  "valid": "clear",
+  "actor": "婆子",
+  "actor_external": [
+   "婆子"
+  ],
+  "recipients": [
+   "襲人"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "婆子向襲人誇黛玉"
+ },
+ {
+  "id": "ev-c82-0075",
+  "valid": "clear",
+  "actor": "襲人",
+  "actor_external": [],
+  "recipients": [
+   "婆子"
+  ],
+  "external": [
+   "婆子"
+  ],
+  "verdict": "fix",
+  "note": "襲人岔話請婆子吃茶"
+ },
+ {
+  "id": "ev-c82-0076",
+  "valid": "clear",
+  "actor": "婆子",
+  "actor_external": [
+   "婆子"
+  ],
+  "recipients": [
+   "襲人"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "婆子告辭，對襲人言"
+ },
+ {
+  "id": "ev-c82-0077",
+  "valid": "clear",
+  "actor": "襲人",
+  "actor_external": [],
+  "recipients": [
+   "林黛玉"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "襲人對黛玉笑評婆子"
+ },
+ {
+  "id": "ev-c82-0078",
+  "valid": "clear",
+  "actor": "林黛玉",
+  "actor_external": [],
+  "recipients": [
+   "雪雁"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "命雪雁收瓶"
+ },
+ {
+  "id": "ev-c82-0079",
+  "valid": "clear",
+  "actor": "林黛玉",
+  "actor_external": [],
+  "recipients": [
+   "襲人"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "無引語，指又說一回話，對襲人"
+ },
+ {
+  "id": "ev-c82-0080",
+  "valid": "clear",
+  "actor": "林黛玉",
+  "actor_external": [],
+  "recipients": [
+   "小丫頭"
+  ],
+  "external": [
+   "小丫頭"
+  ],
+  "verdict": "fix",
+  "note": "黛玉回絕，對小丫頭說"
+ },
+ {
+  "id": "ev-c82-0081",
+  "valid": "clear",
+  "actor": "小丫頭",
+  "actor_external": [
+   "小丫頭"
+  ],
+  "recipients": [
+   "林黛玉"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "小丫頭回黛玉，稱姑娘"
+ },
+ {
+  "id": "ev-c82-0082",
+  "valid": "clear",
+  "actor": "眾人",
+  "actor_external": [],
+  "recipients": [
+   "林黛玉"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "鳳姐等眾人齊來道喜"
+ },
+ {
+  "id": "ev-c82-0083",
+  "valid": "clear",
+  "actor": "林黛玉",
+  "actor_external": [],
+  "recipients": [
+   "眾人"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "黛玉驚問眾人"
+ },
+ {
+  "id": "ev-c82-0084",
+  "valid": "clear",
+  "actor": "王熙鳳",
+  "actor_external": [],
+  "recipients": [
+   "林黛玉"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "鳳姐向黛玉解釋"
+ },
+ {
+  "id": "ev-c82-0085",
+  "valid": "clear",
+  "actor": "林黛玉",
+  "actor_external": [],
+  "recipients": [
+   "王熙鳳"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "黛玉急駁鳳姐"
+ },
+ {
+  "id": "ev-c82-0086",
+  "valid": "clear",
+  "actor": "林黛玉",
+  "actor_external": [],
+  "recipients": [
+   "邢夫人",
+   "王夫人"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "二位舅母指邢王夫人"
+ },
+ {
+  "id": "ev-c82-0087",
+  "valid": "clear",
+  "actor": "林黛玉",
+  "actor_external": [],
+  "recipients": [
+   "賈母"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "黛玉抱賈母腰求救"
+ },
+ {
+  "id": "ev-c82-0088",
+  "valid": "clear",
+  "actor": "賈母",
+  "actor_external": [],
+  "recipients": [
+   "林黛玉"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "賈母冷語回黛玉"
+ },
+ {
+  "id": "ev-c82-0089",
+  "valid": "clear",
+  "actor": "林黛玉",
+  "actor_external": [],
+  "recipients": [
+   "賈母"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "黛玉哭問，呼老太太"
+ },
+ {
+  "id": "ev-c82-0090",
+  "valid": "clear",
+  "actor": "賈母",
+  "actor_external": [],
+  "recipients": [
+   "林黛玉"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "賈母答黛玉"
+ },
+ {
+  "id": "ev-c82-0091",
+  "valid": "clear",
+  "actor": "林黛玉",
+  "actor_external": [],
+  "recipients": [
+   "賈母"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "黛玉再求賈母"
+ },
+ {
+  "id": "ev-c82-0092",
+  "valid": "clear",
+  "actor": "賈母",
+  "actor_external": [],
+  "recipients": [
+   "林黛玉"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "賈母拒黛玉"
+ },
+ {
+  "id": "ev-c82-0093",
+  "valid": "clear",
+  "actor": "林黛玉",
+  "actor_external": [],
+  "recipients": [
+   "賈母"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "黛玉求賈母作主"
+ },
+ {
+  "id": "ev-c82-0094",
+  "valid": "clear",
+  "actor": "林黛玉",
+  "actor_external": [],
+  "recipients": [
+   "賈母"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "黛玉哭訴，呼老太太"
+ },
+ {
+  "id": "ev-c82-0095",
+  "valid": "clear",
+  "actor": "賈母",
+  "actor_external": [],
+  "recipients": [
+   "鴛鴦"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "賈母呼鴛鴦送客"
+ },
+ {
+  "id": "ev-c82-0096",
+  "valid": "clear",
+  "actor": "賈寶玉",
+  "actor_external": [],
+  "recipients": [
+   "林黛玉"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "寶玉賀黛玉大喜"
+ },
+ {
+  "id": "ev-c82-0097",
+  "valid": "clear",
+  "actor": "林黛玉",
+  "actor_external": [],
+  "recipients": [
+   "賈寶玉"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "黛玉拉寶玉責備"
+ },
+ {
+  "id": "ev-c82-0098",
+  "valid": "clear",
+  "actor": "賈寶玉",
+  "actor_external": [],
+  "recipients": [
+   "林黛玉"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "寶玉答黛玉"
+ },
+ {
+  "id": "ev-c82-0099",
+  "valid": "clear",
+  "actor": "林黛玉",
+  "actor_external": [],
+  "recipients": [
+   "賈寶玉"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "黛玉哭問寶玉"
+ },
+ {
+  "id": "ev-c82-0100",
+  "valid": "clear",
+  "actor": "賈寶玉",
+  "actor_external": [],
+  "recipients": [
+   "林黛玉"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "寶玉勸黛玉留下"
+ },
+ {
+  "id": "ev-c82-0101",
+  "valid": "clear",
+  "actor": "林黛玉",
+  "actor_external": [],
+  "recipients": [
+   "賈寶玉"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "黛玉問寶玉去留"
+ },
+ {
+  "id": "ev-c82-0102",
+  "valid": "clear",
+  "actor": "賈寶玉",
+  "actor_external": [],
+  "recipients": [
+   "林黛玉"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "寶玉示心明志"
+ },
+ {
+  "id": "ev-c82-0103",
+  "valid": "clear",
+  "actor": "林黛玉",
+  "actor_external": [],
+  "recipients": [
+   "賈寶玉"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "黛玉哭對寶玉"
+ },
+ {
+  "id": "ev-c82-0104",
+  "valid": "clear",
+  "actor": "賈寶玉",
+  "actor_external": [],
+  "recipients": [
+   "林黛玉"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "寶玉答黛玉"
+ },
+ {
+  "id": "ev-c82-0105",
+  "valid": "clear",
+  "actor": "賈寶玉",
+  "actor_external": [],
+  "recipients": [
+   "林黛玉"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "寶玉對黛玉說"
+ },
+ {
+  "id": "ev-c82-0106",
+  "valid": "clear",
+  "actor": "紫鵑",
+  "actor_external": [],
+  "recipients": [
+   "林黛玉"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "呼語姑娘指黛玉"
+ },
+ {
+  "id": "ev-c82-0107",
+  "valid": "clear",
+  "actor": "紫鵑",
+  "actor_external": [],
+  "recipients": [
+   "林黛玉"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "紫鵑喚黛玉歇息"
+ },
+ {
+  "id": "ev-c82-0108",
+  "valid": "clear",
+  "actor": "林黛玉",
+  "actor_external": [],
+  "recipients": [
+   "紫鵑"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "黛玉對紫鵑說"
+ },
+ {
+  "id": "ev-c82-0109",
+  "valid": "clear",
+  "actor": "林黛玉",
+  "actor_external": [],
+  "recipients": [
+   "紫鵑"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "黛玉问紫鹃何不睡"
+ },
+ {
+  "id": "ev-c82-0110",
+  "valid": "clear",
+  "actor": "紫鵑",
+  "actor_external": [],
+  "recipients": [
+   "林黛玉"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "紫鹃笑答黛玉"
+ },
+ {
+  "id": "ev-c82-0111",
+  "valid": "clear",
+  "actor": "林黛玉",
+  "actor_external": [],
+  "recipients": [
+   "紫鵑"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "黛玉命紫鹃换痰盒"
+ },
+ {
+  "id": "ev-c82-0112",
+  "valid": "clear",
+  "actor": "紫鵑",
+  "actor_external": [],
+  "recipients": [
+   "林黛玉"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "紫鹃失声惊呼，黛玉接问"
+ },
+ {
+  "id": "ev-c82-0113",
+  "valid": "clear",
+  "actor": "紫鵑",
+  "actor_external": [],
+  "recipients": [
+   "林黛玉"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "改说者是紫鹃，答黛玉之问"
+ },
+ {
+  "id": "ev-c82-0114",
+  "valid": "clear",
+  "actor": "林黛玉",
+  "actor_external": [],
+  "recipients": [
+   "紫鵑"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "黛玉追问紫鹃"
+ },
+ {
+  "id": "ev-c82-0115",
+  "valid": "clear",
+  "actor": "紫鵑",
+  "actor_external": [],
+  "recipients": [
+   "林黛玉"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "紫鹃答黛玉"
+ },
+ {
+  "id": "ev-c82-0116",
+  "valid": "clear",
+  "actor": "林黛玉",
+  "actor_external": [],
+  "recipients": [
+   "紫鵑"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "黛玉见紫鹃拭泪而问"
+ },
+ {
+  "id": "ev-c82-0117",
+  "valid": "clear",
+  "actor": "紫鵑",
+  "actor_external": [],
+  "recipients": [
+   "林黛玉"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "紫鹃答黛玉，称姑娘"
+ },
+ {
+  "id": "ev-c82-0118",
+  "valid": "clear",
+  "actor": "林黛玉",
+  "actor_external": [],
+  "recipients": [
+   "紫鵑"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "黛玉答紫鹃"
+ },
+ {
+  "id": "ev-c82-0119",
+  "valid": "clear",
+  "actor": "紫鵑",
+  "actor_external": [],
+  "recipients": [
+   "林黛玉"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "紫鹃劝黛玉宽心"
+ },
+ {
+  "id": "ev-c82-0120",
+  "valid": "clear",
+  "actor": "翠縷翠墨",
+  "actor_external": [
+   "翠縷翠墨"
+  ],
+  "recipients": [
+   "雪雁"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "翠缕翠墨二人齐问雪雁"
+ },
+ {
+  "id": "ev-c82-0121",
+  "valid": "clear",
+  "actor": "雪雁",
+  "actor_external": [],
+  "recipients": [
+   "翠縷翠墨"
+  ],
+  "external": [
+   "翠縷翠墨"
+  ],
+  "verdict": "fix",
+  "note": "你们指翠缕翠墨"
+ },
+ {
+  "id": "ev-c82-0122",
+  "valid": "clear",
+  "actor": "紫鵑",
+  "actor_external": [],
+  "recipients": [
+   "雪雁",
+   "翠縷翠墨"
+  ],
+  "external": [
+   "翠縷翠墨"
+  ],
+  "verdict": "fix",
+  "note": "紫鹃唤外间三人"
+ },
+ {
+  "id": "ev-c82-0123",
+  "valid": "clear",
+  "actor": "林黛玉",
+  "actor_external": [],
+  "recipients": [
+   "翠縷翠墨"
+  ],
+  "external": [
+   "翠縷翠墨"
+  ],
+  "verdict": "fix",
+  "note": "黛玉问翠缕翠墨"
+ },
+ {
+  "id": "ev-c82-0124",
+  "valid": "clear",
+  "actor": "翠墨",
+  "actor_external": [
+   "翠墨"
+  ],
+  "recipients": [
+   "林黛玉"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "原文翠墨道，回黛玉"
+ },
+ {
+  "id": "ev-c82-0125",
+  "valid": "clear",
+  "actor": "林黛玉",
+  "actor_external": [],
+  "recipients": [
+   "翠縷翠墨"
+  ],
+  "external": [
+   "翠縷翠墨"
+  ],
+  "verdict": "fix",
+  "note": "你们指翠缕翠墨"
+ },
+ {
+  "id": "ev-c82-0126",
+  "valid": "clear",
+  "actor": "翠縷翠墨",
+  "actor_external": [
+   "翠縷翠墨"
+  ],
+  "recipients": [
+   "林黛玉"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "二人即翠缕翠墨，答黛玉"
+ },
+ {
+  "id": "ev-c82-0127",
+  "valid": "clear",
+  "actor": "翠墨",
+  "actor_external": [
+   "翠墨"
+  ],
+  "recipients": [
+   "林黛玉"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "原文翠墨又道，回黛玉"
+ },
+ {
+  "id": "ev-c82-0128",
+  "valid": "clear",
+  "actor": "史湘雲",
+  "actor_external": [],
+  "recipients": [
+   "翠縷翠墨"
+  ],
+  "external": [
+   "翠縷翠墨"
+  ],
+  "verdict": "fix",
+  "note": "湘云问归来的翠缕翠墨"
+ },
+ {
+  "id": "ev-c82-0129",
+  "valid": "clear",
+  "actor": "翠縷",
+  "actor_external": [
+   "翠縷"
+  ],
+  "recipients": [
+   "史湘雲"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "原文翠缕道，答湘云"
+ },
+ {
+  "id": "ev-c82-0130",
+  "valid": "clear",
+  "actor": "賈探春",
+  "actor_external": [],
+  "recipients": [
+   "翠縷"
+  ],
+  "external": [
+   "翠縷"
+  ],
+  "verdict": "fix",
+  "note": "探春疑翠缕之言"
+ },
+ {
+  "id": "ev-c82-0131",
+  "valid": "clear",
+  "actor": "翠縷",
+  "actor_external": [
+   "翠縷"
+  ],
+  "recipients": [
+   "賈探春"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "原文翠缕道，答探春"
+ },
+ {
+  "id": "ev-c82-0132",
+  "valid": "clear",
+  "actor": "翠墨",
+  "actor_external": [
+   "翠墨"
+  ],
+  "recipients": [
+   "賈探春"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "原文翠墨道，答探春"
+ },
+ {
+  "id": "ev-c82-0133",
+  "valid": "clear",
+  "actor": "史湘雲",
+  "actor_external": [],
+  "recipients": [
+   "賈探春"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "湘云对探春叹病重"
+ },
+ {
+  "id": "ev-c82-0134",
+  "valid": "clear",
+  "actor": "賈探春",
+  "actor_external": [],
+  "recipients": [
+   "史湘雲"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "探春怪湘云失口"
+ },
+ {
+  "id": "ev-c82-0135",
+  "valid": "clear",
+  "actor": "賈惜春",
+  "actor_external": [],
+  "recipients": [
+   "賈探春",
+   "史湘雲"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "惜春对探春湘云感慨"
+ },
+ {
+  "id": "ev-c82-0136",
+  "valid": "clear",
+  "actor": "賈探春",
+  "actor_external": [],
+  "recipients": [
+   "賈惜春",
+   "史湘雲"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "咱们含惜春湘云"
+ },
+ {
+  "id": "ev-c82-0137",
+  "valid": "clear",
+  "actor": "史湘雲",
+  "actor_external": [],
+  "recipients": [
+   "賈探春"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "湘云附和探春"
+ },
+ {
+  "id": "ev-c82-0138",
+  "valid": "clear",
+  "actor": "賈惜春",
+  "actor_external": [],
+  "recipients": [
+   "賈探春",
+   "史湘雲"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "姐姐们指探春湘云"
+ },
+ {
+  "id": "ev-c82-0139",
+  "valid": "clear",
+  "actor": "賈探春",
+  "actor_external": [],
+  "recipients": [
+   "林黛玉"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "探春到潇湘馆问黛玉"
+ },
+ {
+  "id": "ev-c82-0140",
+  "valid": "clear",
+  "actor": "林黛玉",
+  "actor_external": [],
+  "recipients": [
+   "賈探春"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "黛玉答探春"
+ },
+ {
+  "id": "ev-c82-0141",
+  "valid": "clear",
+  "actor": "賈探春",
+  "actor_external": [],
+  "recipients": [
+   "林黛玉",
+   "史湘雲"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "慰黛玉兼嗔湘云"
+ },
+ {
+  "id": "ev-c82-0142",
+  "valid": "clear",
+  "actor": "賈探春",
+  "actor_external": [],
+  "recipients": [
+   "林黛玉"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "探春劝黛玉静养"
+ },
+ {
+  "id": "ev-c82-0143",
+  "valid": "clear",
+  "actor": "林黛玉",
+  "actor_external": [],
+  "recipients": [
+   "賈探春",
+   "史湘雲"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "你两位指探春湘云"
+ },
+ {
+  "id": "ev-c83-0001",
+  "valid": "clear",
+  "actor": "老婆子",
+  "actor_external": [
+   "老婆子"
+  ],
+  "recipients": [
+   "毛丫頭"
+  ],
+  "external": [
+   "毛丫頭"
+  ],
+  "verdict": "fix",
+  "note": "窗外婆子骂外孙女"
+ },
+ {
+  "id": "ev-c83-0002",
+  "valid": "clear",
+  "actor": "林黛玉",
+  "actor_external": [],
+  "recipients": [],
+  "external": [],
+  "verdict": "fix",
+  "note": "悲愤失声，無受话"
+ },
+ {
+  "id": "ev-c83-0003",
+  "valid": "clear",
+  "actor": "老婆子",
+  "actor_external": [
+   "老婆子"
+  ],
+  "recipients": [
+   "毛丫頭"
+  ],
+  "external": [
+   "毛丫頭"
+  ],
+  "verdict": "fix",
+  "note": "婆子赶毛丫头道"
+ },
+ {
+  "id": "ev-c83-0004",
+  "valid": "clear",
+  "actor": "賈探春",
+  "actor_external": [],
+  "recipients": [
+   "老婆子"
+  ],
+  "external": [
+   "老婆子"
+  ],
+  "verdict": "fix",
+  "note": "探春斥责老婆子"
+ },
+ {
+  "id": "ev-c83-0005",
+  "valid": "clear",
+  "actor": "老婆子",
+  "actor_external": [
+   "老婆子"
+  ],
+  "recipients": [
+   "賈探春"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "婆子陪笑回探春"
+ },
+ {
+  "id": "ev-c83-0006",
+  "valid": "clear",
+  "actor": "賈探春",
+  "actor_external": [],
+  "recipients": [
+   "老婆子"
+  ],
+  "external": [
+   "老婆子"
+  ],
+  "verdict": "fix",
+  "note": "探春令婆子出去"
+ },
+ {
+  "id": "ev-c83-0007",
+  "valid": "clear",
+  "actor": "賈探春",
+  "actor_external": [],
+  "recipients": [
+   "林黛玉"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "探春开解黛玉"
+ },
+ {
+  "id": "ev-c83-0008",
+  "valid": "clear",
+  "actor": "賈探春",
+  "actor_external": [],
+  "recipients": [
+   "林黛玉"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "探春向黛玉解释"
+ },
+ {
+  "id": "ev-c83-0009",
+  "valid": "clear",
+  "actor": "林黛玉",
+  "actor_external": [],
+  "recipients": [
+   "賈探春"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "黛玉拉探春手唤妹妹"
+ },
+ {
+  "id": "ev-c83-0010",
+  "valid": "clear",
+  "actor": "賈探春",
+  "actor_external": [],
+  "recipients": [
+   "林黛玉"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "探春劝黛玉"
+ },
+ {
+  "id": "ev-c83-0011",
+  "valid": "clear",
+  "actor": "史湘雲",
+  "actor_external": [],
+  "recipients": [
+   "林黛玉"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "湘云借探春语劝黛玉"
+ },
+ {
+  "id": "ev-c83-0012",
+  "valid": "clear",
+  "actor": "林黛玉",
+  "actor_external": [],
+  "recipients": [
+   "賈探春",
+   "史湘雲"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "你们指探春湘云"
+ },
+ {
+  "id": "ev-c83-0013",
+  "valid": "clear",
+  "actor": "賈探春",
+  "actor_external": [],
+  "recipients": [
+   "林黛玉"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "探春劝黛玉歇息"
+ },
+ {
+  "id": "ev-c83-0014",
+  "valid": "clear",
+  "actor": "林黛玉",
+  "actor_external": [],
+  "recipients": [
+   "賈探春"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "好妹妹指探春"
+ },
+ {
+  "id": "ev-c83-0015",
+  "valid": "clear",
+  "actor": "賈探春",
+  "actor_external": [],
+  "recipients": [
+   "林黛玉"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "探春应黛玉"
+ },
+ {
+  "id": "ev-c83-0016",
+  "valid": "clear",
+  "actor": "紫鵑",
+  "actor_external": [],
+  "recipients": [
+   "林黛玉"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "紫鹃扶黛玉躺下"
+ },
+ {
+  "id": "ev-c83-0017",
+  "valid": "clear",
+  "actor": "紫鵑",
+  "actor_external": [],
+  "recipients": [
+   "林黛玉"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "问话者是紫鹃"
+ },
+ {
+  "id": "ev-c83-0018",
+  "valid": "clear",
+  "actor": "紫鵑",
+  "actor_external": [],
+  "recipients": [
+   "雪雁"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "递汤给雪雁者是紫鹃"
+ },
+ {
+  "id": "ev-c83-0019",
+  "valid": "clear",
+  "actor": "紫鵑",
+  "actor_external": [],
+  "recipients": [
+   "雪雁"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "紫鹃将碗递给雪雁"
+ },
+ {
+  "id": "ev-c83-0020",
+  "valid": "clear",
+  "actor": "雪雁",
+  "actor_external": [],
+  "recipients": [
+   "襲人"
+  ],
+  "external": [],
+  "verdict": "fix",
+  "note": "姐姐指袭人"
+ },
+ {
+  "id": "ev-c83-0021",
+  "valid": "clear",
+  "actor": "襲人",
+  "actor_external": [],
+  "recipients": [
+   "雪雁"
+  ],
+  "external": [],
+  "verdict": "keep",
+  "note": "袭人问雪雁"
+ }
+]

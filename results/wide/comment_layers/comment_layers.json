@@ -1,0 +1,2020 @@
+{
+  "version_layers": {
+    "甲戌本": {
+      "name": "甲戌本",
+      "n_comments": 1493,
+      "n_chapters": 16,
+      "mean_chapter": 10.2,
+      "band_dist": {
+        "1-20": 1186,
+        "21-40": 307
+      },
+      "n_characters_mentioned": 46,
+      "prior_mean": 0.0077,
+      "top": [
+        {
+          "name": "賈雨村",
+          "count": 24,
+          "rate": 0.0161,
+          "rate_corrected": 0.0349,
+          "ncag_layer": 73.81
+        },
+        {
+          "name": "甄士隱",
+          "count": 8,
+          "rate": 0.0054,
+          "rate_corrected": 0.0304,
+          "ncag_layer": 69.05
+        },
+        {
+          "name": "秦可卿",
+          "count": 12,
+          "rate": 0.008,
+          "rate_corrected": 0.0202,
+          "ncag_layer": 38.1
+        },
+        {
+          "name": "賈芸",
+          "count": 5,
+          "rate": 0.0033,
+          "rate_corrected": 0.0219,
+          "ncag_layer": 38.1
+        },
+        {
+          "name": "北靜王",
+          "count": 3,
+          "rate": 0.002,
+          "rate_corrected": 0.0144,
+          "ncag_layer": 35.71
+        },
+        {
+          "name": "史湘雲",
+          "count": 5,
+          "rate": 0.0033,
+          "rate_corrected": 0.0758,
+          "ncag_layer": 26.19
+        },
+        {
+          "name": "小紅",
+          "count": 18,
+          "rate": 0.0121,
+          "rate_corrected": 0.0586,
+          "ncag_layer": 23.81
+        },
+        {
+          "name": "林黛玉",
+          "count": 93,
+          "rate": 0.0623,
+          "rate_corrected": 0.0771,
+          "ncag_layer": 23.81
+        }
+      ],
+      "bottom": [
+        {
+          "name": "襲人",
+          "count": 11,
+          "rate": 0.0074,
+          "rate_corrected": 0.0121,
+          "ncag_layer": -40.48
+        },
+        {
+          "name": "李紈",
+          "count": 4,
+          "rate": 0.0027,
+          "rate_corrected": 0.0099,
+          "ncag_layer": -19.05
+        },
+        {
+          "name": "晴雯",
+          "count": 10,
+          "rate": 0.0067,
+          "rate_corrected": 0.0196,
+          "ncag_layer": -19.05
+        },
+        {
+          "name": "平兒",
+          "count": 9,
+          "rate": 0.006,
+          "rate_corrected": 0.0186,
+          "ncag_layer": -14.29
+        },
+        {
+          "name": "劉姥姥",
+          "count": 8,
+          "rate": 0.0054,
+          "rate_corrected": 0.0423,
+          "ncag_layer": -9.52
+        },
+        {
+          "name": "薛蟠",
+          "count": 12,
+          "rate": 0.008,
+          "rate_corrected": 0.0219,
+          "ncag_layer": -7.14
+        },
+        {
+          "name": "賈母",
+          "count": 14,
+          "rate": 0.0094,
+          "rate_corrected": 0.0109,
+          "ncag_layer": -2.38
+        },
+        {
+          "name": "賈珍",
+          "count": 3,
+          "rate": 0.002,
+          "rate_corrected": 0.0039,
+          "ncag_layer": -2.38
+        }
+      ],
+      "top_unfiltered": [
+        {
+          "name": "賈雨村",
+          "count": 24,
+          "ncag_layer": 73.81
+        },
+        {
+          "name": "甄士隱",
+          "count": 8,
+          "ncag_layer": 69.05
+        },
+        {
+          "name": "賴大",
+          "count": 1,
+          "ncag_layer": 50.0
+        },
+        {
+          "name": "賈蘭",
+          "count": 2,
+          "ncag_layer": 40.48
+        },
+        {
+          "name": "秦可卿",
+          "count": 12,
+          "ncag_layer": 38.1
+        },
+        {
+          "name": "賈芸",
+          "count": 5,
+          "ncag_layer": 38.1
+        },
+        {
+          "name": "北靜王",
+          "count": 3,
+          "ncag_layer": 35.71
+        },
+        {
+          "name": "賈元春",
+          "count": 2,
+          "ncag_layer": 30.95
+        }
+      ]
+    },
+    "庚辰本": {
+      "name": "庚辰本",
+      "n_comments": 1966,
+      "n_chapters": 70,
+      "mean_chapter": 30.5,
+      "band_dist": {
+        "1-20": 835,
+        "21-40": 685,
+        "41-60": 188,
+        "61-80": 258
+      },
+      "n_characters_mentioned": 57,
+      "prior_mean": 0.0067,
+      "top": [
+        {
+          "name": "邢岫煙",
+          "count": 3,
+          "rate": 0.0015,
+          "rate_corrected": 0.0455,
+          "ncag_layer": 70.91
+        },
+        {
+          "name": "秦可卿",
+          "count": 8,
+          "rate": 0.0041,
+          "rate_corrected": 0.0755,
+          "ncag_layer": 63.64
+        },
+        {
+          "name": "賈芸",
+          "count": 10,
+          "rate": 0.0051,
+          "rate_corrected": 0.034,
+          "ncag_layer": 43.64
+        },
+        {
+          "name": "賈雨村",
+          "count": 3,
+          "rate": 0.0015,
+          "rate_corrected": 0.0113,
+          "ncag_layer": 41.82
+        },
+        {
+          "name": "賈元春",
+          "count": 4,
+          "rate": 0.002,
+          "rate_corrected": 0.0079,
+          "ncag_layer": 30.91
+        },
+        {
+          "name": "林黛玉",
+          "count": 107,
+          "rate": 0.0544,
+          "rate_corrected": 0.0622,
+          "ncag_layer": 21.82
+        },
+        {
+          "name": "邢夫人",
+          "count": 6,
+          "rate": 0.0031,
+          "rate_corrected": 0.0084,
+          "ncag_layer": 18.18
+        },
+        {
+          "name": "智能兒",
+          "count": 4,
+          "rate": 0.002,
+          "rate_corrected": 0.0342,
+          "ncag_layer": 18.18
+        }
+      ],
+      "bottom": [
+        {
+          "name": "尤氏",
+          "count": 5,
+          "rate": 0.0025,
+          "rate_corrected": 0.0069,
+          "ncag_layer": -43.64
+        },
+        {
+          "name": "鴛鴦",
+          "count": 8,
+          "rate": 0.0041,
+          "rate_corrected": 0.0144,
+          "ncag_layer": -40.0
+        },
+        {
+          "name": "茗煙",
+          "count": 6,
+          "rate": 0.0031,
+          "rate_corrected": 0.0088,
+          "ncag_layer": -23.64
+        },
+        {
+          "name": "薛蟠",
+          "count": 8,
+          "rate": 0.0041,
+          "rate_corrected": 0.0164,
+          "ncag_layer": -21.82
+        },
+        {
+          "name": "麝月",
+          "count": 9,
+          "rate": 0.0046,
+          "rate_corrected": 0.0126,
+          "ncag_layer": -20.0
+        },
+        {
+          "name": "賈璉",
+          "count": 10,
+          "rate": 0.0051,
+          "rate_corrected": 0.0071,
+          "ncag_layer": -20.0
+        },
+        {
+          "name": "晴雯",
+          "count": 17,
+          "rate": 0.0086,
+          "rate_corrected": 0.0223,
+          "ncag_layer": -18.18
+        },
+        {
+          "name": "妙玉",
+          "count": 5,
+          "rate": 0.0025,
+          "rate_corrected": 0.0299,
+          "ncag_layer": -16.36
+        }
+      ],
+      "top_unfiltered": [
+        {
+          "name": "甄士隱",
+          "count": 2,
+          "ncag_layer": 92.73
+        },
+        {
+          "name": "邢岫煙",
+          "count": 3,
+          "ncag_layer": 70.91
+        },
+        {
+          "name": "秦可卿",
+          "count": 8,
+          "ncag_layer": 63.64
+        },
+        {
+          "name": "賈芸",
+          "count": 10,
+          "ncag_layer": 43.64
+        },
+        {
+          "name": "賈雨村",
+          "count": 3,
+          "ncag_layer": 41.82
+        },
+        {
+          "name": "蔣玉菡",
+          "count": 1,
+          "ncag_layer": 32.73
+        },
+        {
+          "name": "賈元春",
+          "count": 4,
+          "ncag_layer": 30.91
+        },
+        {
+          "name": "玉釧兒",
+          "count": 2,
+          "ncag_layer": 25.45
+        }
+      ]
+    },
+    "蒙府本": {
+      "name": "蒙府本",
+      "n_comments": 559,
+      "n_chapters": 72,
+      "mean_chapter": 28.2,
+      "band_dist": {
+        "1-20": 228,
+        "21-40": 193,
+        "41-60": 91,
+        "61-80": 47
+      },
+      "n_characters_mentioned": 46,
+      "prior_mean": 0.0096,
+      "top": [
+        {
+          "name": "薛寶琴",
+          "count": 4,
+          "rate": 0.0072,
+          "rate_corrected": 0.1026,
+          "ncag_layer": 64.44
+        },
+        {
+          "name": "秦可卿",
+          "count": 8,
+          "rate": 0.0143,
+          "rate_corrected": 0.0941,
+          "ncag_layer": 51.11
+        },
+        {
+          "name": "賈環",
+          "count": 3,
+          "rate": 0.0054,
+          "rate_corrected": 0.0278,
+          "ncag_layer": 46.67
+        },
+        {
+          "name": "賈惜春",
+          "count": 3,
+          "rate": 0.0054,
+          "rate_corrected": 0.0203,
+          "ncag_layer": 26.67
+        },
+        {
+          "name": "史湘雲",
+          "count": 11,
+          "rate": 0.0197,
+          "rate_corrected": 0.0487,
+          "ncag_layer": 11.11
+        },
+        {
+          "name": "賈迎春",
+          "count": 3,
+          "rate": 0.0054,
+          "rate_corrected": 0.0147,
+          "ncag_layer": 8.89
+        },
+        {
+          "name": "秦鍾",
+          "count": 4,
+          "rate": 0.0072,
+          "rate_corrected": 0.025,
+          "ncag_layer": 6.67
+        },
+        {
+          "name": "林黛玉",
+          "count": 21,
+          "rate": 0.0376,
+          "rate_corrected": 0.0479,
+          "ncag_layer": 4.44
+        }
+      ],
+      "bottom": [
+        {
+          "name": "晴雯",
+          "count": 4,
+          "rate": 0.0072,
+          "rate_corrected": 0.0179,
+          "ncag_layer": -53.33
+        },
+        {
+          "name": "薛蟠",
+          "count": 4,
+          "rate": 0.0072,
+          "rate_corrected": 0.018,
+          "ncag_layer": -46.67
+        },
+        {
+          "name": "鴛鴦",
+          "count": 5,
+          "rate": 0.0089,
+          "rate_corrected": 0.026,
+          "ncag_layer": -44.44
+        },
+        {
+          "name": "平兒",
+          "count": 6,
+          "rate": 0.0107,
+          "rate_corrected": 0.0237,
+          "ncag_layer": -28.89
+        },
+        {
+          "name": "王夫人",
+          "count": 3,
+          "rate": 0.0054,
+          "rate_corrected": 0.0057,
+          "ncag_layer": -26.67
+        },
+        {
+          "name": "李紈",
+          "count": 4,
+          "rate": 0.0072,
+          "rate_corrected": 0.0187,
+          "ncag_layer": -22.22
+        },
+        {
+          "name": "賈母",
+          "count": 9,
+          "rate": 0.0161,
+          "rate_corrected": 0.0169,
+          "ncag_layer": -22.22
+        },
+        {
+          "name": "賈蓉",
+          "count": 3,
+          "rate": 0.0054,
+          "rate_corrected": 0.0132,
+          "ncag_layer": -20.0
+        }
+      ],
+      "top_unfiltered": [
+        {
+          "name": "張華",
+          "count": 1,
+          "ncag_layer": 80.0
+        },
+        {
+          "name": "秋桐",
+          "count": 1,
+          "ncag_layer": 77.78
+        },
+        {
+          "name": "薛寶琴",
+          "count": 4,
+          "ncag_layer": 64.44
+        },
+        {
+          "name": "尤三姐",
+          "count": 3,
+          "ncag_layer": 64.44
+        },
+        {
+          "name": "邢岫煙",
+          "count": 2,
+          "ncag_layer": 64.44
+        },
+        {
+          "name": "尤二姐",
+          "count": 4,
+          "ncag_layer": 55.56
+        },
+        {
+          "name": "秦可卿",
+          "count": 8,
+          "ncag_layer": 51.11
+        },
+        {
+          "name": "賈環",
+          "count": 3,
+          "ncag_layer": 46.67
+        }
+      ]
+    },
+    "其他/稀见": {
+      "name": "其他/稀见",
+      "n_comments": 36,
+      "n_chapters": 11,
+      "mean_chapter": 14.0,
+      "band_dist": {
+        "1-20": 28,
+        "21-40": 8
+      },
+      "n_characters_mentioned": 8,
+      "prior_mean": 0.059,
+      "top": [
+        {
+          "name": "賈寶玉",
+          "count": 6,
+          "rate": 0.1667,
+          "rate_corrected": 0.1667,
+          "ncag_layer": 0.0
+        }
+      ],
+      "bottom": [],
+      "top_unfiltered": [
+        {
+          "name": "秦鍾",
+          "count": 2,
+          "ncag_layer": 57.14
+        },
+        {
+          "name": "林黛玉",
+          "count": 3,
+          "ncag_layer": 28.57
+        },
+        {
+          "name": "甄士隱",
+          "count": 1,
+          "ncag_layer": 28.57
+        },
+        {
+          "name": "賈雨村",
+          "count": 1,
+          "ncag_layer": 14.29
+        },
+        {
+          "name": "賈寶玉",
+          "count": 6,
+          "ncag_layer": 0.0
+        },
+        {
+          "name": "襲人",
+          "count": 2,
+          "ncag_layer": -28.57
+        },
+        {
+          "name": "薛寶釵",
+          "count": 1,
+          "ncag_layer": -42.86
+        },
+        {
+          "name": "尤氏",
+          "count": 1,
+          "ncag_layer": -57.14
+        }
+      ]
+    }
+  },
+  "position_layers": {
+    "双行夹批": {
+      "name": "双行夹批",
+      "n_comments": 1457,
+      "n_chapters": 69,
+      "mean_chapter": 31.7,
+      "band_dist": {
+        "1-20": 707,
+        "21-40": 315,
+        "41-60": 180,
+        "61-80": 255
+      },
+      "n_characters_mentioned": 55,
+      "prior_mean": 0.0076,
+      "top": [
+        {
+          "name": "賈雨村",
+          "count": 5,
+          "rate": 0.0034,
+          "rate_corrected": 0.0237,
+          "ncag_layer": 54.72
+        },
+        {
+          "name": "秦可卿",
+          "count": 7,
+          "rate": 0.0048,
+          "rate_corrected": 0.04,
+          "ncag_layer": 49.06
+        },
+        {
+          "name": "香菱",
+          "count": 10,
+          "rate": 0.0069,
+          "rate_corrected": 0.0417,
+          "ncag_layer": 32.08
+        },
+        {
+          "name": "賈環",
+          "count": 4,
+          "rate": 0.0027,
+          "rate_corrected": 0.0108,
+          "ncag_layer": 28.3
+        },
+        {
+          "name": "林黛玉",
+          "count": 82,
+          "rate": 0.0563,
+          "rate_corrected": 0.0671,
+          "ncag_layer": 24.53
+        },
+        {
+          "name": "邢夫人",
+          "count": 6,
+          "rate": 0.0041,
+          "rate_corrected": 0.0118,
+          "ncag_layer": 24.53
+        },
+        {
+          "name": "賈蘭",
+          "count": 3,
+          "rate": 0.0021,
+          "rate_corrected": 0.0079,
+          "ncag_layer": 23.58
+        },
+        {
+          "name": "賈迎春",
+          "count": 6,
+          "rate": 0.0041,
+          "rate_corrected": 0.0084,
+          "ncag_layer": 15.09
+        }
+      ],
+      "bottom": [
+        {
+          "name": "尤氏",
+          "count": 4,
+          "rate": 0.0027,
+          "rate_corrected": 0.0061,
+          "ncag_layer": -58.49
+        },
+        {
+          "name": "李紈",
+          "count": 3,
+          "rate": 0.0021,
+          "rate_corrected": 0.0042,
+          "ncag_layer": -47.17
+        },
+        {
+          "name": "鴛鴦",
+          "count": 6,
+          "rate": 0.0041,
+          "rate_corrected": 0.0158,
+          "ncag_layer": -41.51
+        },
+        {
+          "name": "賈璉",
+          "count": 5,
+          "rate": 0.0034,
+          "rate_corrected": 0.005,
+          "ncag_layer": -41.51
+        },
+        {
+          "name": "薛蟠",
+          "count": 4,
+          "rate": 0.0027,
+          "rate_corrected": 0.011,
+          "ncag_layer": -39.62
+        },
+        {
+          "name": "妙玉",
+          "count": 4,
+          "rate": 0.0027,
+          "rate_corrected": 0.0274,
+          "ncag_layer": -20.75
+        },
+        {
+          "name": "麝月",
+          "count": 7,
+          "rate": 0.0048,
+          "rate_corrected": 0.0146,
+          "ncag_layer": -20.75
+        },
+        {
+          "name": "賈探春",
+          "count": 7,
+          "rate": 0.0048,
+          "rate_corrected": 0.0104,
+          "ncag_layer": -20.75
+        }
+      ],
+      "top_unfiltered": [
+        {
+          "name": "甄士隱",
+          "count": 3,
+          "ncag_layer": 88.68
+        },
+        {
+          "name": "邢岫煙",
+          "count": 2,
+          "ncag_layer": 54.72
+        },
+        {
+          "name": "賈雨村",
+          "count": 5,
+          "ncag_layer": 54.72
+        },
+        {
+          "name": "秦可卿",
+          "count": 7,
+          "ncag_layer": 49.06
+        },
+        {
+          "name": "香菱",
+          "count": 10,
+          "ncag_layer": 32.08
+        },
+        {
+          "name": "賈環",
+          "count": 4,
+          "ncag_layer": 28.3
+        },
+        {
+          "name": "賈敬",
+          "count": 1,
+          "ncag_layer": 25.47
+        },
+        {
+          "name": "林黛玉",
+          "count": 82,
+          "ncag_layer": 24.53
+        }
+      ]
+    },
+    "侧批": {
+      "name": "侧批",
+      "n_comments": 2055,
+      "n_chapters": 37,
+      "mean_chapter": 15.6,
+      "band_dist": {
+        "1-20": 1291,
+        "21-40": 714,
+        "41-60": 50
+      },
+      "n_characters_mentioned": 48,
+      "prior_mean": 0.0051,
+      "top": [
+        {
+          "name": "賈雨村",
+          "count": 17,
+          "rate": 0.0083,
+          "rate_corrected": 0.024,
+          "ncag_layer": 71.74
+        },
+        {
+          "name": "甄士隱",
+          "count": 6,
+          "rate": 0.0029,
+          "rate_corrected": 0.0241,
+          "ncag_layer": 71.74
+        },
+        {
+          "name": "賈芸",
+          "count": 10,
+          "rate": 0.0049,
+          "rate_corrected": 0.0283,
+          "ncag_layer": 56.52
+        },
+        {
+          "name": "賈元春",
+          "count": 3,
+          "rate": 0.0015,
+          "rate_corrected": 0.0069,
+          "ncag_layer": 47.83
+        },
+        {
+          "name": "秦可卿",
+          "count": 7,
+          "rate": 0.0034,
+          "rate_corrected": 0.0137,
+          "ncag_layer": 32.61
+        },
+        {
+          "name": "小紅",
+          "count": 14,
+          "rate": 0.0068,
+          "rate_corrected": 0.0283,
+          "ncag_layer": 28.26
+        },
+        {
+          "name": "金釧兒",
+          "count": 3,
+          "rate": 0.0015,
+          "rate_corrected": 0.01,
+          "ncag_layer": 26.09
+        },
+        {
+          "name": "林黛玉",
+          "count": 85,
+          "rate": 0.0414,
+          "rate_corrected": 0.0499,
+          "ncag_layer": 26.09
+        }
+      ],
+      "bottom": [
+        {
+          "name": "平兒",
+          "count": 5,
+          "rate": 0.0024,
+          "rate_corrected": 0.0064,
+          "ncag_layer": -36.96
+        },
+        {
+          "name": "晴雯",
+          "count": 8,
+          "rate": 0.0039,
+          "rate_corrected": 0.0113,
+          "ncag_layer": -26.09
+        },
+        {
+          "name": "賈璉",
+          "count": 5,
+          "rate": 0.0024,
+          "rate_corrected": 0.0044,
+          "ncag_layer": -21.74
+        },
+        {
+          "name": "襲人",
+          "count": 25,
+          "rate": 0.0122,
+          "rate_corrected": 0.0189,
+          "ncag_layer": -15.22
+        },
+        {
+          "name": "薛蟠",
+          "count": 14,
+          "rate": 0.0068,
+          "rate_corrected": 0.0187,
+          "ncag_layer": -10.87
+        },
+        {
+          "name": "李紈",
+          "count": 4,
+          "rate": 0.0019,
+          "rate_corrected": 0.0068,
+          "ncag_layer": -6.52
+        },
+        {
+          "name": "賈珍",
+          "count": 3,
+          "rate": 0.0015,
+          "rate_corrected": 0.0029,
+          "ncag_layer": -2.17
+        },
+        {
+          "name": "王夫人",
+          "count": 7,
+          "rate": 0.0034,
+          "rate_corrected": 0.0042,
+          "ncag_layer": 0.0
+        }
+      ],
+      "top_unfiltered": [
+        {
+          "name": "邢岫煙",
+          "count": 1,
+          "ncag_layer": 81.52
+        },
+        {
+          "name": "薛寶琴",
+          "count": 1,
+          "ncag_layer": 77.17
+        },
+        {
+          "name": "賈雨村",
+          "count": 17,
+          "ncag_layer": 71.74
+        },
+        {
+          "name": "甄士隱",
+          "count": 6,
+          "ncag_layer": 71.74
+        },
+        {
+          "name": "賈芸",
+          "count": 10,
+          "ncag_layer": 56.52
+        },
+        {
+          "name": "賈元春",
+          "count": 3,
+          "ncag_layer": 47.83
+        },
+        {
+          "name": "賈蘭",
+          "count": 2,
+          "ncag_layer": 34.78
+        },
+        {
+          "name": "秦可卿",
+          "count": 7,
+          "ncag_layer": 32.61
+        }
+      ]
+    },
+    "眉批": {
+      "name": "眉批",
+      "n_comments": 257,
+      "n_chapters": 28,
+      "mean_chapter": 14.8,
+      "band_dist": {
+        "1-20": 180,
+        "21-40": 74,
+        "41-60": 2,
+        "61-80": 1
+      },
+      "n_characters_mentioned": 30,
+      "prior_mean": 0.0187,
+      "top": [
+        {
+          "name": "賈雨村",
+          "count": 5,
+          "rate": 0.0195,
+          "rate_corrected": 0.0556,
+          "ncag_layer": 76.79
+        },
+        {
+          "name": "秦可卿",
+          "count": 4,
+          "rate": 0.0156,
+          "rate_corrected": 0.0556,
+          "ncag_layer": 58.93
+        },
+        {
+          "name": "林黛玉",
+          "count": 26,
+          "rate": 0.1012,
+          "rate_corrected": 0.1209,
+          "ncag_layer": 28.57
+        },
+        {
+          "name": "小紅",
+          "count": 4,
+          "rate": 0.0156,
+          "rate_corrected": 0.0833,
+          "ncag_layer": 28.57
+        },
+        {
+          "name": "秦鍾",
+          "count": 3,
+          "rate": 0.0117,
+          "rate_corrected": 0.038,
+          "ncag_layer": 21.43
+        },
+        {
+          "name": "王夫人",
+          "count": 3,
+          "rate": 0.0117,
+          "rate_corrected": 0.0147,
+          "ncag_layer": 14.29
+        },
+        {
+          "name": "賈政",
+          "count": 4,
+          "rate": 0.0156,
+          "rate_corrected": 0.0256,
+          "ncag_layer": 14.29
+        },
+        {
+          "name": "王熙鳳",
+          "count": 17,
+          "rate": 0.0661,
+          "rate_corrected": 0.0929,
+          "ncag_layer": 3.57
+        }
+      ],
+      "bottom": [
+        {
+          "name": "襲人",
+          "count": 6,
+          "rate": 0.0233,
+          "rate_corrected": 0.039,
+          "ncag_layer": -32.14
+        },
+        {
+          "name": "晴雯",
+          "count": 3,
+          "rate": 0.0117,
+          "rate_corrected": 0.04,
+          "ncag_layer": -25.0
+        },
+        {
+          "name": "薛寶釵",
+          "count": 8,
+          "rate": 0.0311,
+          "rate_corrected": 0.0526,
+          "ncag_layer": 0.0
+        },
+        {
+          "name": "賈母",
+          "count": 5,
+          "rate": 0.0195,
+          "rate_corrected": 0.0219,
+          "ncag_layer": 3.57
+        },
+        {
+          "name": "賈寶玉",
+          "count": 35,
+          "rate": 0.1362,
+          "rate_corrected": 0.1394,
+          "ncag_layer": 3.57
+        }
+      ],
+      "top_unfiltered": [
+        {
+          "name": "賈雨村",
+          "count": 5,
+          "ncag_layer": 76.79
+        },
+        {
+          "name": "秦可卿",
+          "count": 4,
+          "ncag_layer": 58.93
+        },
+        {
+          "name": "甄士隱",
+          "count": 1,
+          "ncag_layer": 46.43
+        },
+        {
+          "name": "賈芸",
+          "count": 2,
+          "ncag_layer": 42.86
+        },
+        {
+          "name": "林黛玉",
+          "count": 26,
+          "ncag_layer": 28.57
+        },
+        {
+          "name": "賈元春",
+          "count": 1,
+          "ncag_layer": 28.57
+        },
+        {
+          "name": "小紅",
+          "count": 4,
+          "ncag_layer": 28.57
+        },
+        {
+          "name": "秦鍾",
+          "count": 3,
+          "ncag_layer": 21.43
+        }
+      ]
+    },
+    "回前总批": {
+      "name": "回前总批",
+      "n_comments": 133,
+      "n_chapters": 63,
+      "mean_chapter": 47.3,
+      "band_dist": {
+        "1-20": 14,
+        "21-40": 39,
+        "41-60": 35,
+        "61-80": 45
+      },
+      "n_characters_mentioned": 42,
+      "prior_mean": 0.0272,
+      "top": [
+        {
+          "name": "賈惜春",
+          "count": 3,
+          "rate": 0.0226,
+          "rate_corrected": 0.0469,
+          "ncag_layer": 12.2
+        },
+        {
+          "name": "賈迎春",
+          "count": 3,
+          "rate": 0.0226,
+          "rate_corrected": 0.04,
+          "ncag_layer": 7.32
+        },
+        {
+          "name": "林黛玉",
+          "count": 13,
+          "rate": 0.0977,
+          "rate_corrected": 0.113,
+          "ncag_layer": 4.88
+        },
+        {
+          "name": "史湘雲",
+          "count": 6,
+          "rate": 0.0451,
+          "rate_corrected": 0.0984,
+          "ncag_layer": 2.44
+        },
+        {
+          "name": "王熙鳳",
+          "count": 17,
+          "rate": 0.1278,
+          "rate_corrected": 0.1405,
+          "ncag_layer": -2.44
+        },
+        {
+          "name": "賈寶玉",
+          "count": 20,
+          "rate": 0.1504,
+          "rate_corrected": 0.1538,
+          "ncag_layer": -7.32
+        },
+        {
+          "name": "賈探春",
+          "count": 6,
+          "rate": 0.0451,
+          "rate_corrected": 0.0769,
+          "ncag_layer": -8.54
+        },
+        {
+          "name": "賈母",
+          "count": 6,
+          "rate": 0.0451,
+          "rate_corrected": 0.0462,
+          "ncag_layer": -21.95
+        }
+      ],
+      "bottom": [
+        {
+          "name": "鴛鴦",
+          "count": 5,
+          "rate": 0.0376,
+          "rate_corrected": 0.0735,
+          "ncag_layer": -48.78
+        },
+        {
+          "name": "平兒",
+          "count": 4,
+          "rate": 0.0301,
+          "rate_corrected": 0.0494,
+          "ncag_layer": -46.34
+        },
+        {
+          "name": "晴雯",
+          "count": 3,
+          "rate": 0.0226,
+          "rate_corrected": 0.0566,
+          "ncag_layer": -46.34
+        },
+        {
+          "name": "李紈",
+          "count": 3,
+          "rate": 0.0226,
+          "rate_corrected": 0.0345,
+          "ncag_layer": -43.9
+        },
+        {
+          "name": "薛寶釵",
+          "count": 8,
+          "rate": 0.0602,
+          "rate_corrected": 0.0684,
+          "ncag_layer": -29.27
+        },
+        {
+          "name": "襲人",
+          "count": 9,
+          "rate": 0.0677,
+          "rate_corrected": 0.0918,
+          "ncag_layer": -24.39
+        },
+        {
+          "name": "薛蟠",
+          "count": 3,
+          "rate": 0.0226,
+          "rate_corrected": 0.0882,
+          "ncag_layer": -21.95
+        }
+      ],
+      "top_unfiltered": [
+        {
+          "name": "秋桐",
+          "count": 1,
+          "ncag_layer": 73.17
+        },
+        {
+          "name": "張華",
+          "count": 1,
+          "ncag_layer": 69.51
+        },
+        {
+          "name": "秦可卿",
+          "count": 2,
+          "ncag_layer": 68.29
+        },
+        {
+          "name": "尤三姐",
+          "count": 3,
+          "ncag_layer": 60.98
+        },
+        {
+          "name": "賈敬",
+          "count": 1,
+          "ncag_layer": 56.1
+        },
+        {
+          "name": "尤二姐",
+          "count": 4,
+          "ncag_layer": 51.22
+        },
+        {
+          "name": "薛寶琴",
+          "count": 3,
+          "ncag_layer": 46.34
+        },
+        {
+          "name": "邢岫煙",
+          "count": 1,
+          "ncag_layer": 43.9
+        }
+      ]
+    },
+    "其他/未标": {
+      "name": "其他/未标",
+      "n_comments": 152,
+      "n_chapters": 43,
+      "mean_chapter": 20.7,
+      "band_dist": {
+        "1-20": 85,
+        "21-40": 51,
+        "41-60": 12,
+        "61-80": 4
+      },
+      "n_characters_mentioned": 33,
+      "prior_mean": 0.0263,
+      "top": [
+        {
+          "name": "北靜王",
+          "count": 4,
+          "rate": 0.0263,
+          "rate_corrected": 0.1111,
+          "ncag_layer": 66.67
+        },
+        {
+          "name": "秦可卿",
+          "count": 8,
+          "rate": 0.0526,
+          "rate_corrected": 0.1905,
+          "ncag_layer": 66.67
+        },
+        {
+          "name": "賈珍",
+          "count": 4,
+          "rate": 0.0263,
+          "rate_corrected": 0.0444,
+          "ncag_layer": 30.0
+        },
+        {
+          "name": "秦鍾",
+          "count": 5,
+          "rate": 0.0329,
+          "rate_corrected": 0.102,
+          "ncag_layer": 30.0
+        },
+        {
+          "name": "林黛玉",
+          "count": 18,
+          "rate": 0.1184,
+          "rate_corrected": 0.1406,
+          "ncag_layer": 20.0
+        },
+        {
+          "name": "小紅",
+          "count": 4,
+          "rate": 0.0263,
+          "rate_corrected": 0.1143,
+          "ncag_layer": 20.0
+        },
+        {
+          "name": "王熙鳳",
+          "count": 20,
+          "rate": 0.1316,
+          "rate_corrected": 0.1739,
+          "ncag_layer": 6.67
+        },
+        {
+          "name": "薛寶釵",
+          "count": 10,
+          "rate": 0.0658,
+          "rate_corrected": 0.1064,
+          "ncag_layer": 3.33
+        }
+      ],
+      "bottom": [
+        {
+          "name": "平兒",
+          "count": 3,
+          "rate": 0.0197,
+          "rate_corrected": 0.0385,
+          "ncag_layer": -36.67
+        },
+        {
+          "name": "襲人",
+          "count": 6,
+          "rate": 0.0395,
+          "rate_corrected": 0.0667,
+          "ncag_layer": -36.67
+        },
+        {
+          "name": "賈寶玉",
+          "count": 19,
+          "rate": 0.125,
+          "rate_corrected": 0.1301,
+          "ncag_layer": -13.33
+        }
+      ],
+      "top_unfiltered": [
+        {
+          "name": "邢岫煙",
+          "count": 1,
+          "ncag_layer": 83.33
+        },
+        {
+          "name": "北靜王",
+          "count": 4,
+          "ncag_layer": 66.67
+        },
+        {
+          "name": "蔣玉菡",
+          "count": 2,
+          "ncag_layer": 66.67
+        },
+        {
+          "name": "秦可卿",
+          "count": 8,
+          "ncag_layer": 66.67
+        },
+        {
+          "name": "甄士隱",
+          "count": 1,
+          "ncag_layer": 61.67
+        },
+        {
+          "name": "賈珍",
+          "count": 4,
+          "ncag_layer": 30.0
+        },
+        {
+          "name": "賈雨村",
+          "count": 1,
+          "ncag_layer": 30.0
+        },
+        {
+          "name": "秦鍾",
+          "count": 5,
+          "ncag_layer": 30.0
+        }
+      ]
+    }
+  },
+  "version_stability": {
+    "甲戌本 vs 庚辰本": {
+      "n_common": 38,
+      "spearman_rate": 0.6686,
+      "spearman_ncag": 0.7628,
+      "top8_jaccard": 0.3333,
+      "bottom8_jaccard": 0.1429
+    },
+    "甲戌本 vs 蒙府本": {
+      "n_common": 33,
+      "spearman_rate": 0.5645,
+      "spearman_ncag": 0.5384,
+      "top8_jaccard": 0.2308,
+      "bottom8_jaccard": 0.4545
+    },
+    "甲戌本 vs 其他/稀见": {
+      "n_common": 7,
+      "spearman_rate": 0.4865,
+      "spearman_ncag": 0.5357,
+      "top8_jaccard": 0.0,
+      "bottom8_jaccard": 0.0
+    },
+    "庚辰本 vs 蒙府本": {
+      "n_common": 37,
+      "spearman_rate": 0.5541,
+      "spearman_ncag": 0.5199,
+      "top8_jaccard": 0.1429,
+      "bottom8_jaccard": 0.2308
+    },
+    "庚辰本 vs 其他/稀见": {
+      "n_common": 8,
+      "spearman_rate": 0.7024,
+      "spearman_ncag": 0.7143,
+      "top8_jaccard": 0.0,
+      "bottom8_jaccard": 0.0
+    },
+    "蒙府本 vs 其他/稀见": {
+      "n_common": 5,
+      "spearman_rate": 0.7632,
+      "spearman_ncag": 0.9,
+      "top8_jaccard": 0.0,
+      "bottom8_jaccard": 0.0
+    }
+  },
+  "position_stability": {
+    "双行夹批 vs 侧批": {
+      "n_common": 40,
+      "spearman_rate": 0.5827,
+      "spearman_ncag": 0.7255,
+      "top8_jaccard": 0.2308,
+      "bottom8_jaccard": 0.2308
+    },
+    "双行夹批 vs 眉批": {
+      "n_common": 29,
+      "spearman_rate": 0.6737,
+      "spearman_ncag": 0.8171,
+      "top8_jaccard": 0.2308,
+      "bottom8_jaccard": 0.0
+    },
+    "双行夹批 vs 回前总批": {
+      "n_common": 36,
+      "spearman_rate": 0.5265,
+      "spearman_ncag": 0.5539,
+      "top8_jaccard": 0.1429,
+      "bottom8_jaccard": 0.25
+    },
+    "双行夹批 vs 其他/未标": {
+      "n_common": 29,
+      "spearman_rate": 0.4527,
+      "spearman_ncag": 0.6143,
+      "top8_jaccard": 0.1429,
+      "bottom8_jaccard": 0.0
+    },
+    "侧批 vs 眉批": {
+      "n_common": 26,
+      "spearman_rate": 0.8922,
+      "spearman_ncag": 0.9228,
+      "top8_jaccard": 0.3333,
+      "bottom8_jaccard": 0.1818
+    },
+    "侧批 vs 回前总批": {
+      "n_common": 31,
+      "spearman_rate": 0.5003,
+      "spearman_ncag": 0.6184,
+      "top8_jaccard": 0.0667,
+      "bottom8_jaccard": 0.5
+    },
+    "侧批 vs 其他/未标": {
+      "n_common": 29,
+      "spearman_rate": 0.4915,
+      "spearman_ncag": 0.6844,
+      "top8_jaccard": 0.2308,
+      "bottom8_jaccard": 0.2222
+    },
+    "眉批 vs 回前总批": {
+      "n_common": 21,
+      "spearman_rate": 0.5686,
+      "spearman_ncag": 0.5275,
+      "top8_jaccard": 0.1429,
+      "bottom8_jaccard": 0.3333
+    },
+    "眉批 vs 其他/未标": {
+      "n_common": 22,
+      "spearman_rate": 0.6831,
+      "spearman_ncag": 0.7986,
+      "top8_jaccard": 0.4545,
+      "bottom8_jaccard": 0.3333
+    },
+    "回前总批 vs 其他/未标": {
+      "n_common": 22,
+      "spearman_rate": 0.5827,
+      "spearman_ncag": 0.7417,
+      "top8_jaccard": 0.1429,
+      "bottom8_jaccard": 0.25
+    }
+  },
+  "band_controlled": {
+    "1-20": {
+      "甲戌本": {
+        "n_comments": 1186,
+        "top": [
+          "賈雨村",
+          "甄士隱",
+          "秦可卿",
+          "香菱",
+          "林黛玉"
+        ],
+        "bottom": [
+          "襲人",
+          "薛蟠",
+          "晴雯",
+          "賈母",
+          "劉姥姥"
+        ]
+      },
+      "庚辰本": {
+        "n_comments": 835,
+        "top": [
+          "秦可卿",
+          "賈雨村",
+          "麝月",
+          "林黛玉",
+          "智能兒"
+        ],
+        "bottom": [
+          "賈璉",
+          "妙玉",
+          "晴雯",
+          "茗煙",
+          "平兒"
+        ]
+      },
+      "蒙府本": {
+        "n_comments": 228,
+        "top": [
+          "秦可卿",
+          "秦鍾",
+          "林黛玉",
+          "賈瑞",
+          "賈寶玉"
+        ],
+        "bottom": []
+      },
+      "甲戌本 vs 庚辰本": {
+        "n_common": 25,
+        "spearman_rate": 0.7375,
+        "spearman_ncag": 0.8102
+      },
+      "甲戌本 vs 蒙府本": {
+        "n_common": 16,
+        "spearman_rate": 0.6518,
+        "spearman_ncag": 0.3277
+      },
+      "庚辰本 vs 蒙府本": {
+        "n_common": 16,
+        "spearman_rate": 0.661,
+        "spearman_ncag": 0.7242
+      }
+    },
+    "21-40": {
+      "甲戌本": {
+        "n_comments": 307,
+        "top": [
+          "小紅",
+          "賈芸",
+          "林黛玉",
+          "薛寶釵",
+          "賈寶玉"
+        ],
+        "bottom": [
+          "襲人"
+        ]
+      },
+      "庚辰本": {
+        "n_comments": 685,
+        "top": [
+          "賈芸",
+          "林黛玉",
+          "賈母",
+          "賈政",
+          "賈環"
+        ],
+        "bottom": [
+          "鴛鴦",
+          "晴雯",
+          "麝月",
+          "賈探春",
+          "薛蟠"
+        ]
+      },
+      "蒙府本": {
+        "n_comments": 193,
+        "top": [
+          "史湘雲",
+          "平兒",
+          "林黛玉",
+          "薛寶釵",
+          "襲人"
+        ],
+        "bottom": []
+      },
+      "甲戌本 vs 庚辰本": {
+        "n_common": 16,
+        "spearman_rate": 0.655,
+        "spearman_ncag": 0.5269
+      },
+      "甲戌本 vs 蒙府本": {
+        "n_common": 13,
+        "spearman_rate": 0.5202,
+        "spearman_ncag": 0.1496
+      },
+      "庚辰本 vs 蒙府本": {
+        "n_common": 15,
+        "spearman_rate": 0.854,
+        "spearman_ncag": 0.3309
+      }
+    },
+    "41-60": {
+      "庚辰本": {
+        "n_comments": 188,
+        "top": [
+          "香菱",
+          "林黛玉",
+          "薛寶釵",
+          "王熙鳳",
+          "賈母"
+        ],
+        "bottom": []
+      },
+      "蒙府本": {
+        "n_comments": 91,
+        "top": [
+          "史湘雲",
+          "王熙鳳",
+          "林黛玉",
+          "賈母",
+          "賈寶玉"
+        ],
+        "bottom": []
+      },
+      "庚辰本 vs 蒙府本": {
+        "n_common": 17,
+        "spearman_rate": 0.4878,
+        "spearman_ncag": 0.6827
+      }
+    },
+    "61-80": {
+      "庚辰本": {
+        "n_comments": 258,
+        "top": [
+          "邢夫人",
+          "香菱",
+          "賈迎春",
+          "王夫人",
+          "賈探春"
+        ],
+        "bottom": [
+          "王熙鳳",
+          "林黛玉",
+          "晴雯"
+        ]
+      },
+      "蒙府本": {
+        "n_comments": 47,
+        "top": [
+          "賈迎春",
+          "王熙鳳",
+          "林黛玉",
+          "賈母",
+          "賈寶玉"
+        ],
+        "bottom": []
+      },
+      "庚辰本 vs 蒙府本": {
+        "n_common": 19,
+        "spearman_rate": 0.534,
+        "spearman_ncag": 0.5308
+      }
+    }
+  },
+  "bayes_ncag": {
+    "prior_mean": 0.02066,
+    "prior_strength": 20.0,
+    "n_common": 67,
+    "n_ranked": 45,
+    "min_count": 3,
+    "min_opportunity": 50,
+    "top10": [
+      {
+        "name": "甄士隱",
+        "c": 11,
+        "opp": 301,
+        "p_post": 0.036,
+        "n_rate": 0.688,
+        "ncag_orig": 54.55,
+        "ncag_corr": 72.73,
+        "ncag_bayes": 72.727,
+        "rank_bayes": 1,
+        "rank_orig": 2,
+        "rank_change": 1
+      },
+      {
+        "name": "邢岫煙",
+        "c": 5,
+        "opp": 88,
+        "p_post": 0.05,
+        "n_rate": 1.13,
+        "ncag_orig": 18.94,
+        "ncag_corr": 68.18,
+        "ncag_bayes": 68.182,
+        "rank_bayes": 2,
+        "rank_orig": 12,
+        "rank_change": 10
+      },
+      {
+        "name": "賈雨村",
+        "c": 28,
+        "opp": 1065,
+        "p_post": 0.026,
+        "n_rate": 0.535,
+        "ncag_orig": 65.15,
+        "ncag_corr": 59.09,
+        "ncag_bayes": 59.091,
+        "rank_bayes": 3,
+        "rank_orig": 1,
+        "rank_change": -2
+      },
+      {
+        "name": "尤二姐",
+        "c": 4,
+        "opp": 61,
+        "p_post": 0.054,
+        "n_rate": 1.652,
+        "ncag_orig": -14.39,
+        "ncag_corr": 54.55,
+        "ncag_bayes": 53.03,
+        "rank_bayes": 4,
+        "rank_orig": 40,
+        "rank_change": 36
+      },
+      {
+        "name": "秦可卿",
+        "c": 28,
+        "opp": 800,
+        "p_post": 0.035,
+        "n_rate": 1.378,
+        "ncag_orig": 43.94,
+        "ncag_corr": 46.97,
+        "ncag_bayes": 48.485,
+        "rank_bayes": 5,
+        "rank_orig": 3,
+        "rank_change": -2
+      },
+      {
+        "name": "薛寶琴",
+        "c": 5,
+        "opp": 180,
+        "p_post": 0.027,
+        "n_rate": 1.294,
+        "ncag_orig": -14.39,
+        "ncag_corr": 43.94,
+        "ncag_bayes": 43.939,
+        "rank_bayes": 6,
+        "rank_orig": 41,
+        "rank_change": 35
+      },
+      {
+        "name": "賈芸",
+        "c": 16,
+        "opp": 552,
+        "p_post": 0.029,
+        "n_rate": 1.686,
+        "ncag_orig": 29.55,
+        "ncag_corr": 33.33,
+        "ncag_bayes": 33.333,
+        "rank_bayes": 7,
+        "rank_orig": 8,
+        "rank_change": 1
+      },
+      {
+        "name": "賈蘭",
+        "c": 6,
+        "opp": 882,
+        "p_post": 0.007,
+        "n_rate": 0.318,
+        "ncag_orig": 40.15,
+        "ncag_corr": 31.82,
+        "ncag_bayes": 30.303,
+        "rank_bayes": 8,
+        "rank_orig": 5,
+        "rank_change": -3
+      },
+      {
+        "name": "北靜王",
+        "c": 6,
+        "opp": 664,
+        "p_post": 0.009,
+        "n_rate": 1.0,
+        "ncag_orig": 34.09,
+        "ncag_corr": 30.3,
+        "ncag_bayes": 30.303,
+        "rank_bayes": 9,
+        "rank_orig": 6,
+        "rank_change": -3
+      },
+      {
+        "name": "賈環",
+        "c": 8,
+        "opp": 955,
+        "p_post": 0.009,
+        "n_rate": 0.784,
+        "ncag_orig": 20.45,
+        "ncag_corr": 30.3,
+        "ncag_bayes": 28.788,
+        "rank_bayes": 10,
+        "rank_orig": 10,
+        "rank_change": 0
+      }
+    ],
+    "bottom10": [
+      {
+        "name": "尤氏",
+        "c": 6,
+        "opp": 1418,
+        "p_post": 0.004,
+        "n_rate": 2.746,
+        "ncag_orig": -35.61,
+        "ncag_corr": -54.55,
+        "ncag_bayes": -56.061,
+        "rank_bayes": 45,
+        "rank_orig": 45,
+        "rank_change": 0
+      },
+      {
+        "name": "鶯兒",
+        "c": 3,
+        "opp": 745,
+        "p_post": 0.004,
+        "n_rate": 2.658,
+        "ncag_orig": -28.79,
+        "ncag_corr": -54.55,
+        "ncag_bayes": -53.03,
+        "rank_bayes": 44,
+        "rank_orig": 44,
+        "rank_change": 0
+      },
+      {
+        "name": "鴛鴦",
+        "c": 14,
+        "opp": 998,
+        "p_post": 0.014,
+        "n_rate": 4.028,
+        "ncag_orig": -9.85,
+        "ncag_corr": -39.39,
+        "ncag_bayes": -39.394,
+        "rank_bayes": 43,
+        "rank_orig": 35,
+        "rank_change": -8
+      },
+      {
+        "name": "麝月",
+        "c": 9,
+        "opp": 1158,
+        "p_post": 0.008,
+        "n_rate": 2.776,
+        "ncag_orig": -12.88,
+        "ncag_corr": -39.39,
+        "ncag_bayes": -37.879,
+        "rank_bayes": 42,
+        "rank_orig": 39,
+        "rank_change": -3
+      },
+      {
+        "name": "李紈",
+        "c": 10,
+        "opp": 1529,
+        "p_post": 0.007,
+        "n_rate": 2.39,
+        "ncag_orig": -23.48,
+        "ncag_corr": -28.79,
+        "ncag_bayes": -31.818,
+        "rank_bayes": 41,
+        "rank_orig": 42,
+        "rank_change": 1
+      },
+      {
+        "name": "賈璉",
+        "c": 14,
+        "opp": 2486,
+        "p_post": 0.006,
+        "n_rate": 2.224,
+        "ncag_orig": -11.36,
+        "ncag_corr": -28.79,
+        "ncag_bayes": -30.303,
+        "rank_bayes": 40,
+        "rank_orig": 38,
+        "rank_change": -2
+      },
+      {
+        "name": "茗煙",
+        "c": 9,
+        "opp": 1107,
+        "p_post": 0.008,
+        "n_rate": 2.59,
+        "ncag_orig": -1.52,
+        "ncag_corr": -27.27,
+        "ncag_bayes": -28.788,
+        "rank_bayes": 39,
+        "rank_orig": 30,
+        "rank_change": -9
+      },
+      {
+        "name": "賈蓉",
+        "c": 4,
+        "opp": 1551,
+        "p_post": 0.003,
+        "n_rate": 1.404,
+        "ncag_orig": -28.03,
+        "ncag_corr": -21.21,
+        "ncag_bayes": -22.727,
+        "rank_bayes": 38,
+        "rank_orig": 43,
+        "rank_change": 5
+      },
+      {
+        "name": "薛蟠",
+        "c": 24,
+        "opp": 1271,
+        "p_post": 0.019,
+        "n_rate": 3.121,
+        "ncag_orig": 3.79,
+        "ncag_corr": -21.21,
+        "ncag_bayes": -21.212,
+        "rank_bayes": 37,
+        "rank_orig": 21,
+        "rank_change": -16
+      },
+      {
+        "name": "晴雯",
+        "c": 31,
+        "opp": 1502,
+        "p_post": 0.021,
+        "n_rate": 3.196,
+        "ncag_orig": 4.55,
+        "ncag_corr": -21.21,
+        "ncag_bayes": -21.212,
+        "rank_bayes": 36,
+        "rank_orig": 20,
+        "rank_change": -16
+      }
+    ],
+    "largest_shifts": [
+      {
+        "name": "尤二姐",
+        "ncag_orig": -14.39,
+        "ncag_bayes": 53.03,
+        "rank_change": 36
+      },
+      {
+        "name": "薛寶琴",
+        "ncag_orig": -14.39,
+        "ncag_bayes": 43.94,
+        "rank_change": 35
+      },
+      {
+        "name": "妙玉",
+        "ncag_orig": 14.39,
+        "ncag_bayes": -19.7,
+        "rank_change": -20
+      },
+      {
+        "name": "智能兒",
+        "ncag_orig": 15.91,
+        "ncag_bayes": -13.64,
+        "rank_change": -19
+      },
+      {
+        "name": "王夫人",
+        "ncag_orig": -10.61,
+        "ncag_bayes": 9.09,
+        "rank_change": 16
+      },
+      {
+        "name": "晴雯",
+        "ncag_orig": 4.55,
+        "ncag_bayes": -21.21,
+        "rank_change": -16
+      },
+      {
+        "name": "薛蟠",
+        "ncag_orig": 3.79,
+        "ncag_bayes": -21.21,
+        "rank_change": -16
+      },
+      {
+        "name": "賈瑞",
+        "ncag_orig": 9.09,
+        "ncag_bayes": -3.03,
+        "rank_change": -12
+      },
+      {
+        "name": "林黛玉",
+        "ncag_orig": 1.52,
+        "ncag_bayes": 27.27,
+        "rank_change": 11
+      },
+      {
+        "name": "邢岫煙",
+        "ncag_orig": 18.94,
+        "ncag_bayes": 68.18,
+        "rank_change": 10
+      }
+    ]
+  },
+  "caveats": [
+    "版本字段是批语保存于哪种抄本，不是写作年代；甲戌/庚辰/蒙府只能作历时代理。",
+    "版本与回目位置高度混淆：甲戌本集中在前二十回，必须看同回目带控制结果。",
+    "批型层（双行夹批/侧批/眉批/回前总批）是文本层次，不是严格时间序列。",
+    "机会校正只按人物出场回目的批语数，未控制批语长度与批者身份。"
+  ]
+}

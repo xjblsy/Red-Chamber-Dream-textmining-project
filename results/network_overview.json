@@ -1,0 +1,38 @@
+{
+  "n_characters": 30,
+  "narrative_event_graph": {
+    "nodes": 30,
+    "edges": 235,
+    "density": 0.5402,
+    "isolates": [],
+    "total_weight": 5749
+  },
+  "narrative_cooccurrence_graph": {
+    "edges": 387,
+    "density": 0.8897,
+    "isolates": [],
+    "total_weight": 10764
+  },
+  "critical_bipartite": {
+    "n_comments": 4054,
+    "n_edges": 1326,
+    "comments_with_any_mention": 960,
+    "comments_multi_person_ge3": 69
+  },
+  "critical_direct_projection": {
+    "edges": 170,
+    "density": 0.3908,
+    "isolates": []
+  },
+  "critical_jaccard_projection": {
+    "edges": 170,
+    "density": 0.3908,
+    "isolates": []
+  },
+  "projection_pair_weight_contribution": {
+    "pairs_from_multi_person_comments_ge3": 407,
+    "pairs_from_all_co_mention_comments": 584,
+    "multi_share": 0.6969
+  },
+  "seed": 20261212
+}

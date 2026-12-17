@@ -1,0 +1,61 @@
+{
+  "common_set_size": 30,
+  "spearman_N_C_observed": 0.7506,
+  "p_two_sided": 0.0,
+  "p_corrected": 0.001,
+  "p_stratified": 0.025,
+  "p_stratified_corrected": 0.001,
+  "null_spearman_mean": -0.0041,
+  "null_spearman_sd": 0.1893,
+  "null_spearman_q025": -0.3779,
+  "null_spearman_q975": 0.357,
+  "observed_max_ncag": 50.0,
+  "observed_max_character": "秦可卿",
+  "p_max_ncag": 0.999,
+  "observed_min_ncag": -46.55,
+  "observed_min_character": "薛姨媽",
+  "p_min_ncag": 1.0,
+  "stability": {
+    "NCAG_vs_corrected": 0.5541,
+    "NCAG_vs_betweenness": 0.5251,
+    "NCAG_vs_jaccard": 0.5381,
+    "NCAG_vs_cooc": 0.8035,
+    "NCAG_vs_dialog": 0.9923,
+    "N_event_vs_cooc": 0.8628,
+    "N_event_vs_dialog": 0.9977,
+    "P_N_vs_betweenness_pct": 0.6831,
+    "top3_pos_overlap_corrected": 1,
+    "top3_neg_overlap_corrected": 1,
+    "top3_pos_overlap_cooc": 2,
+    "top3_neg_overlap_cooc": 3,
+    "top3_pos_overlap_dialog": 3,
+    "top3_neg_overlap_dialog": 3
+  },
+  "edge_overlap": {
+    "narrative_vs_direct": {
+      "common": 87,
+      "only_narrative": 148,
+      "only_critical": 83,
+      "binary_jaccard": 0.2736
+    },
+    "narrative_vs_jaccard": {
+      "common": 87,
+      "only_narrative": 148,
+      "only_critical": 83,
+      "binary_jaccard": 0.2736
+    },
+    "direct_vs_jaccard": {
+      "common": 170,
+      "only_narrative": 0,
+      "only_critical": 0,
+      "binary_jaccard": 1.0
+    }
+  },
+  "weighted_overlap": {
+    "weighted_jaccard_common_support_narrative_vs_direct": 0.4746,
+    "weighted_jaccard_common_support_narrative_vs_jaccard": 0.3475
+  },
+  "n_perm": 1000,
+  "n_bootstrap": 1000,
+  "seed": 20261212
+}
