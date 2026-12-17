@@ -18,6 +18,8 @@
 
 **统一站点入口**：[`figures/site.html`](figures/site.html) 把分析台、MGKS 交互浏览器与带符号网络三页融合为一个离线单文件网站（773.2 KB）：总览首页（研究问题 + 三条主张与证据等级 + 迷你社群网络 + KPI + 11 个模块入口）+ 正文图谱 / 双视角 Dual / 动力学 / 谱系 / 反事实 / 验证 + 关系强度 / 后四十回 / 脂批分层 / 外部研究 / 带符号网络共 12 个视图，统一导航与 `#hash` 深链；全站已按受话判定 v3.2 重算（后四十回对照升级为 v3.2c 统一口径），`#rel` 页含受话 v3/v3.1/v3.2 对照与守门、200 条评估与随机盲审区块。各页 CSS 分别作用域化到 `#suite-analysis` / `#suite-signed`，脚本以 IIFE + `window.MGKS` / `window.ANALYSIS` 暴露接口，互不污染。由 `scripts/22_build_site.py` 从三页自动拼装，不手工复制。
 
+**在线部署（GitHub Pages）**：仓库根目录的 `index.html` 与伴生页（`analysis_v2.html` / `mgks_explorer.html` / `signed_network.html` / `annotation_events.html` / `recipient_review.html`）由 `scripts/37_deploy_pages.py` 从 `figures/` 生成——指向仓库文件的链接重写为 GitHub blob URL，并写 `.nojekyll` 禁用 Jekyll（静态文件原样提供）。在仓库 Settings → Pages 选择 Source: Deploy from a branch → main / (root)，站点即发布在 <https://xjblsy.github.io/Red-Chamber-Dream-textmining-project/>。
+
 核心记号：`NCAG = percentile(C) − percentile(N)`，即人物在批语关注层的百分位减去在正文互动层的百分位；同时报告机会校正版 `NCAG_rate`（用出场单元/在场批语数归一后的 N_rate、C_rate 重算百分位）。
 
 ## 目录结构
@@ -66,6 +68,7 @@
 │   ├── 34_edge_polarity.py        LLM 边极性判定（112 对高争议边；build/merge）
 │   ├── 35_embedding_alignment.py  嵌入语义对齐：正文↔脂批语义通道（bge-small-zh-v1.5）
 │   ├── 36_signed_figure.py        生成带符号网络单文件可视化 figures/signed_network.html
+│   ├── 37_deploy_pages.py         GitHub Pages 部署：figures/ 交付页 → 根目录 index.html 等（仓库链接重写 + .nojekyll）
 │   ├── recipient_rules.py         受话人 v3/v3.1/v3.2 规则层（hearer/target、轮次继承、置信度）
 │   ├── lib_recipient_eval.py      200 条评估对齐与解析工具
 │   └── lib_recipient_llm.py       受话 LLM 批次/合并共享工具
@@ -191,6 +194,7 @@ python scripts/28_recipient_human_review.py # 人工回交统计 -> results/wide
 python scripts/30_recipient_v31_audit.py merge  # 随机盲审合并（56+44+45+30+25 = 200；含 v3.2 重放）-> recipient_v32_random_audit.json
 python scripts/21_build_analysis_page.py # -> figures/analysis_v2.html（v3.2 版）
 python scripts/22_build_site.py         # 融合三页 -> figures/site.html（依赖 12、21、36 的产物）
+python scripts/37_deploy_pages.py      # GitHub Pages 部署：figures/ -> 根目录 index.html 等（+ .nojekyll）
 python scripts/23_llm_annotation.py     # 汇总已落盘的 LLM 判定 -> 校准/重测/可导入 JSON
 ```
 
