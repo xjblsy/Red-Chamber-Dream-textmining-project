@@ -1175,6 +1175,9 @@ function renderSidebar(){
       const nm = ce("span",null,it); nm.textContent = COMM_NAMES[co.id]||("社群 "+co.id);
       const ct = ce("span","ct",it); ct.textContent = co.size+" 人";
     });
+    const commNote = ce("p","note",card);
+    commNote.style.marginTop = "8px";
+    commNote.innerHTML = '社群怎么读：两轴三附——<b>权力轴</b>（贾母—王熙鳳—賈璉—王夫人为核心的荣宁亲缘圈）与<b>情感轴</b>（寶黛釵＋怡紅院丫鬟圈），另附三个弱残余（政房庶支、薛蟠外路男性、理家诗社）。与直读一致的是两轴的构成；三处偏离：賈政的制度权威被降级（他的互动以训斥与朝堂为主、对话量低）；宁荣两府界被抹平（两府频繁走动而合并）；探春/李紈被压成弱社群（理家与诗社场景占比小）。注意：社群只回答“谁和谁常出现在同一场对话/场景”，<b>不是阵营、不是亲疏</b>。';
     const hint = ce("p","hint",card);
     hint.style.marginTop = "8px";
     hint.textContent = "提示：切到「5 回窗口」可播放时间轴，观察场景超边与事件边的迁移。";

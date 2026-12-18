@@ -91,3 +91,4 @@
 2026-12-17 11:35:42,10_wide_pipeline.py,WIDE,3.13.5,"{""seed"": 20261212, ""n_characters"": 80}",10959,宽口径：80人、扩展事件、场景超边
 2026-12-17 11:37:26,11_mgks.py,MGKS,3.13.5,"{""rank"": 16, ""scales"": [0.5, 1.0, 2.0, 4.0, 8.0, 16.0, 32.0], ""n_perm"": 1000, ""n_boot"": 1000, ""seed"": 20261212}",5077,MGKS：多阶 Koopman–谱系动力学
 2026-12-17 11:37:27,12_build_explorer.py,figures,3.13.5,"{""template"": ""mgks_explorer.template.html"", ""bundle"": ""mgks_bundle.json""}",1,单文件 HTML 浏览器，549 KB，含 80 人 / 124 场景 / 16 窗口
+2026-12-18 23:43:44,12_build_explorer.py,figures,3.13.5,"{""template"": ""mgks_explorer.template.html"", ""bundle"": ""mgks_bundle.json""}",1,单文件 HTML 浏览器，549 KB，含 80 人 / 124 场景 / 16 窗口
