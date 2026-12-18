@@ -65,12 +65,14 @@ S09 = "09 · 参考文献、代码仓库与复现链条"
 
 slides.append(f'''
 <section class="slide title-slide" id="s1" data-sec="课程期末汇报">
-  <p class="kicker">课程期末汇报 · 文本挖掘项目 · 2026-12-17</p>
+  <div class="seal">石<br>頭<br>記</div>
+  <p class="kicker">文本挖掘项目 · 课程期末汇报</p>
   <h1>一个世界，两条观测通道</h1>
   <p class="title-sub">《红楼梦》正文互动 × 脂批关注的双视角网络文本挖掘</p>
-  <p class="title-q">正文里的互动与评点里的关注，多大程度一致？差异集中在谁身上？</p>
-  <p class="title-meta">前八十回 80 回 / 586,870 字正文 · 4,054 条脂批 · 80 人固定表 · 20,587 条 LLM 判定<br>
-  单文件离线汇报（←/→ 翻页，T 目录，F 全屏）· 配套讲稿：报告/汇报讲稿.md</p>
+  <p class="title-q">正文里的互动与评点里的关注，多大程度一致？差异又落在谁身上？</p>
+  <p class="epigraph">「字字看来皆是血，十年辛苦不寻常」</p>
+  <p class="title-meta">前八十回 80 回 · 586,870 字 · 4,054 条脂批 · 80 人固定表 · 20,587 条 LLM 判定<br>
+  ←/→ 翻页 · T 目录 · F 全屏 · <a href="site.html" target="_blank">总展示站（12 视图，点击边可回查原文）</a> · 讲稿：报告/汇报讲稿.md</p>
 </section>''')
 
 slide(S01, 2, "研究背景：脂批是早期读者注意力的现场记录", "为什么值得把正文与脂批放进同一张网络里对照", f'''
@@ -123,7 +125,7 @@ slide(S01, 3, "研究现状与缺口：五条文献线、五个缺口", "补全�
     <tr><td>4</td><td>单层（评点层从未进入计算视野）</td><td>正文 × 脂批双通道 NCAG + 脂批分层 + 语义对齐独立复核</td></tr>
     <tr><td>5</td><td>远读无闭环（Moretti 式分析停在描述）</td><td>每个计算发现回原文取证；负结果与边界同等报告</td></tr>
   </table></div>
-<p class="note">全局事实（检索再次确认）：<b>没有公开的逐对人物关系金标</b>——验证必须自建协议，这是难点，也是方法贡献的起点。完整分层综述与逐条核验级别见 `报告/文献综述_研究现状与缺口.md`。</p>''')
+<p class="note">全局事实（检索再次确认）：<b>没有公开的逐对人物关系金标</b>——验证必须自建协议，这是难点，也是方法贡献的起点。完整分层综述与逐条核验级别见 `报告/文献综述_研究现状与缺口.md`。下文的 NCAG 是本组自建指标，全称「批语—正文注意力差」（Net–Comment Attention Gap）= 批语关注百分位 − 正文互动百分位，第 15 页给出正式定义。</p>''')
 
 slide(S01, 4, "方法学定位：站在哪条文献线上", "从属网络 × 远读 × 人物网络抽取", f'''
 <div class="cols">
@@ -186,7 +188,7 @@ slide(S03, 7, "数据来源：语料、人物表与现行事件层", "三份语�
   <tr><td>脂批</td><td>维基文库《脂砚斋重评石头记》庚辰/己卯/甲戌合璧</td><td>4,054 条，覆盖 78 回</td><td>3,800 条有锚点中 2,872 条可定位（75.6%）</td></tr>
   <tr><td>续书对照</td><td>维基文库 120 回汇校本</td><td>81–120 回</td><td>1–80 庚辰本、81–120 程甲本；仅作独立层</td></tr>
   <tr><td>人物表</td><td>手工整理核心 30 人 + 扩展 50 人</td><td>80 人固定表</td><td>别名最长匹配 + 歧义排除；别名审计 99/100</td></tr>
-  <tr><td class="me">现行事件层 v3.2</td><td class="me">规则层候选 + 55 批 LLM 复核 + 9 条补判</td><td class="me">全事件 6,800 / person 4,953 / 401 边</td><td class="me">對話 4,610 · 衝突 154 · 贈予傳話 140 · 幫助合作 49；needs_llm=0</td></tr>
+  <tr><td class="me">现行事件层</td><td class="me">规则层候选 + 55 批 LLM 复核 + 9 条补判</td><td class="me">全事件 6,800 / person 4,953 / 401 边</td><td class="me">對話 4,610 · 衝突 154 · 贈予傳話 140 · 幫助合作 49；needs_llm=0</td></tr>
 </table>
 <div class="cols">
   <div class="card"><h3>批语构成</h3>
@@ -197,7 +199,7 @@ slide(S03, 7, "数据来源：语料、人物表与现行事件层", "三份语�
 
 slide(S03, 8, "版本与底本控制：把「换底本」的影响量化到可忽略", "后四十回对照前必须先回答底本纯不纯", f'''
 <div class="cols">
-  <div class="card"><h3>版本控制实验（v3.2c 三范围统一口径）</h3>
+  <div class="card"><h3>版本控制实验（三范围统一口径）</h3>
     <ul>
       <li>庚辰本 1–80 与程本 1–80 复用同一主链判定：<b>4,953 事件 / 401 边 / 8 群逐位一致</b>；</li>
       <li>度秩 Spearman <b>1.0</b>、社群 ARI 1.0、Top10 重合 10/10——"换底本"本身可忽略；</li>
@@ -274,9 +276,10 @@ slide(S04, 11, "质量核验底座：能数出来的可信度", "人工审计 + 
   <tr class="me"><td>受话/说话人 200 条评估（LLM 参照）</td><td>184 可评估</td><td><b>strict 78.8% / selective 91.19%</b></td><td>分类型 對話 90.8% → 幫助合作 47.1%（叙述型最难）</td></tr>
   <tr class="me"><td>随机盲审（LLM 参照）</td><td>200（clear 160）</td><td><b>157/160 = 98.12%</b></td><td>CI 94.63–99.36；非人工金标</td></tr>
 </table>
-<p class="note">读法：早期规则事件精度 52–64% 说明<b>事件层是噪声最大的一层</b>，所以图结论按"结构性趋势"解读；协议化通道把受话/说话人归属提升到盲审一致 98.12%，但验证参照本身是 LLM——两点必须一起读。</p>''')
+<p class="note">读法：早期规则事件精度 52–64% 说明<b>事件层是噪声最大的一层</b>，所以图结论按"结构性趋势"解读；协议化通道把受话/说话人归属提升到盲审一致 98.12%，但验证参照本身是 LLM——两点必须一起读。</p>
+<p class="go"><a href="site.html#validation" target="_blank">站内演示：验证视图（评估 / 盲审 / 守门数据面板）→</a></p>''')
 
-slide(S04, 12, "验证链的误差边界与复现机制", "LLM 参照不是金标——就把误差钉在代数区间里（评委缺漏补齐 #67）", f'''
+slide(S04, 12, "验证链的误差边界与复现机制", "LLM 参照不是金标——就把误差钉在代数区间里", f'''
 <h3 class="mt">测量误差代数界（以人工锚 r=0.848/0.864 定参照准确率）</h3>
 <table class="dt">
   <tr><th>口径</th><th>观测一致 a</th><th>真实精度下界</th><th>上界</th><th>独立点估计</th><th>独立假设</th></tr>
@@ -321,7 +324,7 @@ slide(S05, 14, "技术创新 1：协议化 LLM 标注通道", "把最大的误�
   <div class="card"><h3>问题有多痛</h3>
     <ul>
       <li>早期规则层受话错误占全部错误的 <b>80.2%</b>；</li>
-      <li>只复核残差的 v3.0 被 118 条人工回交证明门槛假阴性 17/52（残差里看不出错误）；</li>
+      <li>只复核残差的早期版本被 118 条人工回交证明门槛假阴性 17/52（残差里看不出错误）；</li>
       <li>没有公开逐对金标，"标注对不对"本身要自己证。</li>
     </ul>
   </div>
@@ -337,7 +340,7 @@ slide(S05, 14, "技术创新 1：协议化 LLM 标注通道", "把最大的误�
 <div class="cols">
   <div class="card"><h3>量化效果</h3>
     <ul>
-      <li>盲审一致：78.75%（v3.0 残差层）→ 97.50%（v3.1 全量）→ <b>98.12%</b>（v3.2）；</li>
+      <li>盲审一致：78.75%（早期只挑残差）→ 97.50%（全量复核）→ <b>98.12%</b>（现行）；</li>
       <li>selective 评估 91.19% 为历轮最高；受话可比子集两轮持平 84.3%（说明 strict 下降是施动者重锚定口径变化，不是受话回归）；</li>
       <li>needs_llm 归零；49 条 invalid 出清（保留在 dropped 清单）。</li>
     </ul>
@@ -350,13 +353,13 @@ slide(S05, 15, "技术创新 2：NCAG 指标与「先选表示、再谈差异」
 <div class="cols">
   <div class="card"><h3>E1 表示选型：六种表示先互比（核心 30 人）</h3>
     <ul>
-      <li>N2 事件网络 × C0 批语二部参与：ρ=0.7506（主实验选择）；</li>
-      <li>C0 vs C1 直接投影 ρ=0.9776——直接投影几乎不改排序，但 <b>Jaccard/余弦把边缘人物大幅翻转</b>（賈政 55.2→3.4、巧姐 20.7→72.4）；</li>
-      <li>选 C0 的理由正是从属网络文献的标准建议：能留在二部表示就留在二部表示；</li>
+      <li>事件网络 × 批语二部参与：ρ=0.7506（主实验选择）；</li>
+      <li>批语二部参与 vs 直接投影 ρ=0.9776——直接投影几乎不改排序，但 <b>Jaccard/余弦投影把边缘人物大幅翻转</b>（賈政 55.2→3.4、巧姐 20.7→72.4）；</li>
+      <li>选二部参与的理由正是从属网络文献的标准建议：能留在二部表示就留在二部表示；</li>
       <li>附带发现：<b>69.69% 的批语对边贡献来自多人批语</b>——批语层天然是多体而非成对。</li>
     </ul>
   </div>
-  <div class="card"><h3>NCAG = 批语百分位 − 正文百分位</h3>
+  <div class="card"><h3>NCAG（批语—正文注意力差）= 批语百分位 − 正文百分位</h3>
     <ul>
       <li>对度量单调变换稳健（量纲不同的两通道可直接相减）；</li>
       <li><b>机会校正</b>：按"出场段落数/在场批语数"归一后重算百分位，剥离"戏份多→提及多"的机械相关；</li>
@@ -384,7 +387,7 @@ slide(S05, 16, "技术创新 3：多分量关系强度、带符号网络与语�
   </div>
 </div>
 <div class="card wide"><h3>嵌入语义对齐（方法选择的并置对照）</h3>
-  <p>用 bge-small-zh-v1.5 把 1,828 个叙事段与 4,054 条批语各自嵌入，按语义相似度重算"关注强度"，与统计通道同口径并置——回答"词频/共现统计是否漏掉了语义"。结果：语义通道给出<b>同向更强</b>的 N–C 一致性（ρ 0.767 vs 0.651），构成对主结果的独立复核；同时如实报告语义注意力与字面频次相关 0.77–0.78——语义通道是复核，不是革命。</p></div>''')
+  <p>用 bge-small-zh-v1.5 把 1,828 个叙事段与 4,054 条批语各自嵌入，按语义相似度重算"关注强度"，与统计通道同口径并置——回答"词频/共现统计是否漏掉了语义"。结果：语义通道给出<b>同向更强</b>的正文—批语一致性（ρ 0.767 vs 0.651），构成对主结果的独立复核；同时如实报告语义注意力与字面频次相关 0.77–0.78——语义通道是复核，不是革命。</p></div>''')
 
 # ================================================================ 06 核心实验与结果
 
@@ -394,16 +397,16 @@ slide(S06, 17, "实验 E1：网络表示对照", "主结论必须不依赖某一
   <div class="card"><h3>六种表示两两 Spearman ρ（核心 30 人）</h3>
     <table class="mini">
       <tr><th>表示对</th><th>ρ</th><th>读法</th></tr>
-      <tr><td>N1 段落共现 vs N2 事件网络</td><td>0.8628</td><td>两种正文表示高度一致</td></tr>
-      <tr><td>N2 事件网络 vs C0 二部参与</td><td class="ok"><b>0.7506</b></td><td>主实验选择</td></tr>
-      <tr><td>C0 vs C1 直接投影</td><td>0.9776</td><td>直接投影几乎不改排序</td></tr>
-      <tr><td>C0 vs C2 Jaccard</td><td>0.6719</td><td>归一化影响边缘人物</td></tr>
-      <tr><td>N2 vs C2 Jaccard</td><td>0.5660</td><td>归一化后相关下降</td></tr>
-      <tr><td>N2 vs C3 余弦</td><td>0.4510</td><td>余弦投影最弱</td></tr>
+      <tr><td>段落共现 vs 事件网络（正文侧）</td><td>0.8628</td><td>两种正文表示高度一致</td></tr>
+      <tr><td>事件网络 vs 批语二部参与</td><td class="ok"><b>0.7506</b></td><td>主实验选择</td></tr>
+      <tr><td>批语二部参与 vs 直接投影</td><td>0.9776</td><td>直接投影几乎不改排序</td></tr>
+      <tr><td>批语二部参与 vs Jaccard 投影</td><td>0.6719</td><td>归一化影响边缘人物</td></tr>
+      <tr><td>事件网络 vs Jaccard 投影</td><td>0.5660</td><td>归一化后相关下降</td></tr>
+      <tr><td>事件网络 vs 余弦投影</td><td>0.4510</td><td>余弦投影最弱</td></tr>
     </table>
   </div>
 </div>
-<p class="note">选型结论：核心人物各表示稳定居前；二线/边缘人物对投影归一化敏感——<b>主实验用 N2 × C0</b>，投影只作敏感性。这张表是后面所有结论的"表示前提"。</p>''')
+<p class="note">六种表示：正文侧两种（段落共现、事件网络），批语侧四种（二部参与不投影、直接投影、Jaccard 投影、余弦投影）。选型结论：核心人物各表示稳定居前；二线/边缘人物对投影归一化敏感——<b>主实验用事件网络 × 批语二部参与</b>，投影只作敏感性。这张表是后面所有结论的"表示前提"。</p>''')
 
 slide(S06, 18, "实验 E2（主实验）：NCAG 双视角相关但不等同", "人物重要性排序显著相关，但边结构大不相同", f'''
 <div class="cols">
@@ -420,9 +423,10 @@ slide(S06, 18, "实验 E2（主实验）：NCAG 双视角相关但不等同", "�
   </div>
   <div class="figs"><img src="{F3}" alt="NCAG 散点"><img src="{F4}" alt="置换分布"></div>
 </div>
-<p class="note">结论三句：总体相关<b>经过机会校正、分层置换、章节块零模型全部存活</b>；但共同边只有 87 条——两个视角看的是同一批核心人物、连的边很不一样；极端值（核心 秦可卿 +50.0、薛姨媽 −46.55；宽口径 賈雨村 +69.23、薛姨媽 −59.23）不作离群宣称。效应量锚点：置换零分布 95% 区间核心 [−0.38, 0.36]、宽口径 [−0.23, 0.25]，观测值远在其外。</p>''')
+<p class="note">结论三句：总体相关<b>经过机会校正、分层置换、章节块零模型全部存活</b>；但共同边只有 87 条——两个视角看的是同一批核心人物、连的边很不一样；极端值（核心 秦可卿 +50.0、薛姨媽 −46.55；宽口径 賈雨村 +69.23、薛姨媽 −59.23）不作离群宣称。效应量锚点：置换零分布 95% 区间核心 [−0.38, 0.36]、宽口径 [−0.23, 0.25]，观测值远在其外。</p>
+<p class="go"><a href="site.html#dual" target="_blank">站内演示：双视角对照视图（正文 × 脂批并排，点击人物看两侧差异）→</a></p>''')
 
-slide(S06, 19, "双视角注意力偏移：评点者额外关注谁、忽略谁", "宽口径 66 人 NCAG（现行层 v3.2）——每个端点都回原文取证", f'''
+slide(S06, 19, "双视角注意力偏移：评点者额外关注谁、忽略谁", "宽口径 66 人 NCAG（现行事件层）——每个端点都回原文取证", f'''
 <div class="cols">
   <div class="card"><h3>正端（批语关注 &gt; 正文戏份）：结构与伏笔人物</h3>
     <ul>
@@ -440,9 +444,9 @@ slide(S06, 19, "双视角注意力偏移：评点者额外关注谁、忽略谁"
     </ul>
   </div>
 </div>
-<div class="fig1"><img src="{F8}" alt="双世界 NCAG"><p class="fig-note">双世界图以核心 30 人着色；上方清单为宽口径 66 人口径（现行层）。</p></div>''')
+<div class="fig1"><img src="{F8}" alt="双世界 NCAG"><p class="fig-note">双世界图以核心 30 人着色；上方清单为宽口径 66 人口径（现行层）。<br><a href="site.html#dual" target="_blank">站内演示：双视角对照视图</a></p></div>''')
 
-slide(S06, 20, "稳健性：时间粒度、脂批分层、种子与拆边敏感性", "主结论在五类扰动下全部存活（评委缺漏补齐 #67 并入）", f'''
+slide(S06, 20, "稳健性：时间粒度、脂批分层、种子与拆边敏感性", "主结论在五类扰动下全部存活", f'''
 <div class="cols">
   <div class="card"><h3>时间粒度（E3）与脂批分层</h3>
     <ul>
@@ -454,13 +458,14 @@ slide(S06, 20, "稳健性：时间粒度、脂批分层、种子与拆边敏感�
   </div>
   <div class="card"><h3>种子稳定性与拆边敏感性（gap_fill.json）</h3>
     <ul>
-      <li>30-seed Louvain：pairwise ARI 均值 <b>0.5461</b>、各运行 vs 共识 ARI <b>0.6563</b>（38 号独立复现 18 号主口径共识框架，逐位一致），模块度 0.2678±0.008——"轴结构稳、群边界漂"；</li>
+      <li>30-seed Louvain：pairwise ARI 均值 <b>0.5461</b>、各运行 vs 共识 ARI <b>0.6563</b>（独立复现与主口径共识框架逐位一致），模块度 0.2678±0.008——"轴结构稳、群边界漂"；</li>
       <li>拆边（并列受话只留首条）：−130/4,953 记录、−11/401 对；权重 ρ <b>0.9916–0.9941</b>、度秩 0.9989、社群 ARI 0.9614——拆边设计无害；</li>
-      <li>另加语义通道复核：N–C 一致性 ρ 0.767 vs 0.651，方向一致且更强。</li>
+      <li>另加语义通道复核：正文—批语一致性 ρ 0.767 vs 0.651，方向一致且更强。</li>
     </ul>
   </div>
 </div>
-<div class="figs three"><img src="{F5}" alt="时间粒度"><img src="{F6}" alt="NCAG 置信区间"></div>''')
+<div class="figs three"><img src="{F5}" alt="时间粒度"><img src="{F6}" alt="NCAG 置信区间"></div>
+<p class="go"><a href="site.html#lit" target="_blank">站内演示：脂批分层视图（版本层 / 批型层切换）→</a></p>''')
 
 slide(S06, 21, "关系强度与社群：从共现到多分量测量", "主结果用类型加权；综合分是表示质量的负结果", f'''
 <div class="cols">
@@ -482,7 +487,8 @@ slide(S06, 21, "关系强度与社群：从共现到多分量测量", "主结果
     </ul>
   </div>
 </div>
-<div class="fig1"><img src="{F7}" alt="世界模型社交图"></div>''')
+<div class="fig1"><img src="{F7}" alt="世界模型社交图"></div>
+<p class="go"><a href="site.html#rel" target="_blank">站内演示：关系强度视图（点击边看证据、排序切换）→</a></p>''')
 
 slide(S06, 22, "带符号网络：敌友双属性与 Heider 结构平衡", "92.12% 的三角平衡显著高于随机——敌意不闭合、矛盾在最亲密处", f'''
 <div class="cols">
@@ -502,9 +508,16 @@ slide(S06, 22, "带符号网络：敌友双属性与 Heider 结构平衡", "92.1
     </ul>
   </div>
 </div>
-<p class="note">边界：规则符号是事件类型的结构化近似（低估打闹/管教中的亲情），LLM 判定是同模型族参照且只覆盖 112/401 对——两层只作结构探索，不作"真实情感关系"宣称。交互可视化见 figures/signed_network.html。</p>''')
+<p class="note">边界：规则符号是事件类型的结构化近似（低估打闹/管教中的亲情），LLM 判定是同模型族参照且只覆盖 112/401 对——两层只作结构探索，不作"真实情感关系"宣称。</p>
+<p class="go"><a href="site.html#signed" target="_blank">站内演示：带符号网络视图（正负边 / Heider 平衡面板 / 分歧边）→</a></p>''')
 
-slide(S06, 23, "动力学（MGKS）：状态空间、严格回测、回溯与反事实", "371 维状态 + rank-16 DMD；不主张预测优势，但可解释、可干预", f'''
+slide(S06, 23, "动力学：把 80 回串成一条时间线", "回答第三个问题——这个关系网络如何随时间演化：能检验、能解释、能干预", f'''
+<div class="card wide"><h3>为什么做动力学：前两问在回答"两个视角对谁一致"，这里回答的是网络自己的变化规律</h3>
+  <ul class="two">
+    <li><b>检验</b>：把 80 回逐回状态串成时间线，用严格回测问"线性动力学到底有没有信息量"——答：优于 naive 基线、不优于均值基线（负结果，如实报告）；</li>
+    <li><b>解释</b>：谱分解把波动的节奏拆成可命名的模态——主导周期约 97.84 回（全书级的"起—合"节奏）与 31.70 回（中段"起落"节奏）；</li>
+    <li><b>干预</b>：反事实实验（假设某人不出现/某事件不发生，网络会怎样）检验结构敏感性——这是"模型是否真的学到了结构"的可失败检验，不是因果宣称。</li>
+  </ul></div>
 <div class="cols">
   <div class="card"><h3>严格回测（抗泄漏设计）</h3>
     <table class="mini">
@@ -523,11 +536,12 @@ slide(S06, 23, "动力学（MGKS）：状态空间、严格回测、回溯与反
     </ul>
   </div>
 </div>
-<p class="note">超图谱旁支：超图原生谱 vs 团扩展 ρ=0.9853（价值在场景超边表示）、vs 二元扩散 0.5013；与批语通道的 Mantel 对齐四尺度不显著（p=0.08–0.286）——如实记为负结果。</p>''')
+<p class="note">超图谱旁支：超图原生谱 vs 团扩展 ρ=0.9853（价值在场景超边表示）、vs 二元扩散 0.5013；与批语通道的 Mantel 对齐四尺度不显著（p=0.08–0.286）——如实记为负结果。</p>
+<p class="go"><a href="mgks_explorer.html" target="_blank">站内演示：MGKS 动力学浏览器（模态回放 / 回溯 / 反事实）→</a></p>''')
 
 slide(S06, 24, "后四十回对照：同一管线的敏感性基准", "管线在新文本上产生有意义的结构差异——证明的是测量系统的区分力", f'''
 <div class="cols">
-  <div class="card"><h3>三范围统一口径（v3.2c）</h3>
+  <div class="card"><h3>三范围统一口径</h3>
     <ul>
       <li>庚辰 1–80 = 程本 1–80 = 4,953 / 401（Spearman 1.0、ARI 1.0、Top10 重合 10/10）；</li>
       <li>81–120：3,300 条源事件 43 批全量复核（clear 3,253 / invalid 43）→ <b>2,389 事件 / 244 边 / 62 人</b>。</li>
@@ -544,7 +558,8 @@ slide(S06, 24, "后四十回对照：同一管线的敏感性基准", "管线在
     </table>
   </div>
 </div>
-<p class="note">定性读法：后四十回是"家族轴上升、大观园圈解体、冲突减少、帮助增多"的结构。边界：差异同时含续作者文风与程甲本编辑层，版本控制只排除"换底本"——<b>只做结构描述，不做作者判定</b>；该层是独立对照层，绝不与主层合并。</p>''')
+<p class="note">定性读法：后四十回是"家族轴上升、大观园圈解体、冲突减少、帮助增多"的结构。边界：差异同时含续作者文风与程甲本编辑层，版本控制只排除"换底本"——<b>只做结构描述，不做作者判定</b>；该层是独立对照层，绝不与主层合并。</p>
+<p class="go"><a href="site.html#cont" target="_blank">站内演示：后四十回对照视图 →</a></p>''')
 
 # ================================================================ 07 成果与意义
 
@@ -554,15 +569,16 @@ slide(S07, 25, "成果：完成度矩阵与交付物清单", "不是一张图，
   <tr><td>语料审计与单元切分</td><td>1,828 段 / 4,054 批语 / 1,540 提及边</td><td class="ok">完成</td></tr>
   <tr><td>规则事件抽取与人物归一</td><td>5,749 事件（核心实验集）/ 80 人别名表</td><td class="ok">完成</td></tr>
   <tr><td>协议化 LLM 标注通道</td><td>6,694 条 55 批复核 + 9 补判 + 200 评估 + 200 盲审 + 守门</td><td class="ok">完成（needs_llm=0）</td></tr>
-  <tr><td>多层网络构建</td><td>N1/N2/C0–C3 六表示 + 401 边事件网络</td><td class="ok">完成</td></tr>
+  <tr><td>多层网络构建</td><td>六种表示对照（正文：段落共现/事件网络；批语：二部参与/直接/Jaccard/余弦投影）+ 401 边事件网络</td><td class="ok">完成</td></tr>
   <tr><td>E1/E2/E3</td><td>表示选型、ρ 0.7506→0.6509（校正后仍显著）、逐回动态</td><td class="ok">完成</td></tr>
   <tr><td>关系强度与敌友双属性</td><td>多分量模型、共识 7 群、弱连接、带符号网络 + LLM 极性</td><td class="ok">完成</td></tr>
   <tr><td>嵌入语义对齐</td><td>语义通道 ρ 0.7667 vs 统计 0.6509、锚点 p=3e-60</td><td class="ok">完成</td></tr>
-  <tr><td>后四十回独立层 / 脂批分层 / 外部研究</td><td>三范围统一口径 v3.2c（81–120 = 2,389/244）、三层重算、4 组文献对照</td><td class="ok">完成</td></tr>
-  <tr><td>MGKS 动力学</td><td>371 维状态、DMD、超图谱、回溯、反事实</td><td class="ok">完成</td></tr>
+  <tr><td>后四十回独立层 / 脂批分层 / 外部研究</td><td>三范围统一口径（81–120 = 2,389/244）、三层重算、4 组文献对照</td><td class="ok">完成</td></tr>
+  <tr><td>状态空间动力学</td><td>371 维状态、DMD、超图谱、回溯、反事实</td><td class="ok">完成</td></tr>
   <tr><td>统一站点与工程清理</td><td>12 视图站点 + 带符号交互图、冻结守卫、回归测试</td><td class="ok">完成</td></tr>
 </table>
-<p class="note">交付物：25 份报告、7 个单文件离线 HTML、8 PNG + 2 SVG、40 个编号脚本 + 4 共享库 + 1 回归测试、data/ 全部固化批次、results/ 全部指标 JSON/CSV（含冻结基线）。</p>''')
+<p class="note">交付物：25 份报告、7 个单文件离线 HTML、8 PNG + 2 SVG、40 个编号脚本 + 4 共享库 + 1 回归测试、data/ 全部固化批次、results/ 全部指标 JSON/CSV（含冻结基线）。</p>
+<p class="go"><a href="site.html" target="_blank">总展示站（12 视图）：本页的每一项都可以点开站点直接看 →</a></p>''')
 
 slide(S07, 26, "意义：五个层面的价值 + 负结果清单", "正结果与负结果同等对待，这是研究规范的体现", f'''
 <div class="cols">
@@ -598,7 +614,7 @@ slide(S08, 27, "不足与局限：十条边界（必须与结果一起读）", "
   <tr><td>2</td><td>现行层验证全部以 LLM 为参照，非人工金标</td><td>不宣称人工金标准确率</td></tr>
   <tr><td>3</td><td>说话人问题靠剔除收口，非对话事件样本少</td><td>invalid 49 剔除；衝突 154 等仅参考</td></tr>
   <tr><td>4</td><td>带符号是结构化近似，LLM 极性只覆盖 112/401 对</td><td>2-way 一致 80.3%</td></tr>
-  <tr><td>5</td><td>语义通道增量集中在 N–C 一致性；锚点回指仍难</td><td>top1 11.32%</td></tr>
+  <tr><td>5</td><td>语义通道增量集中在正文—批语一致性；锚点回指仍难</td><td>top1 11.32%</td></tr>
   <tr><td>6</td><td>后四十回只作独立层，差异含文风×编辑层双因素</td><td>不合并、不做作者判定</td></tr>
   <tr><td>7</td><td>脂批版本层是抄本来源不是年代；24.4% 锚点无法定位</td><td>批语仅 78 回</td></tr>
   <tr><td>8</td><td>极端 NCAG 不作离群；场景超边是软超边；DMD 是线性近似</td><td>p_max=0.983</td></tr>
@@ -611,7 +627,7 @@ slide(S08, 28, "展望：后续计划（按优先级）", "都是已知开放项
   <tr><th>优先级</th><th>事项</th><th>目的</th></tr>
   <tr><td>P0</td><td><b>独立金标（开放项）</b>：若人力条件允许，从现行 person 事件随机抽 ≥200 条做独立（最好双标注者）标注</td><td>把 LLM 参照换成真人 gold 的唯一路径</td></tr>
   <tr><td>P1</td><td>LLM 极性扩展到全部 401 对，或对涉负/混合边做双裁判</td><td>解决 112/401 覆盖率限制</td></tr>
-  <tr><td>P1</td><td>站点融合带符号视图与语义对齐图表</td><td>把全部发现并入统一站点</td></tr>
+  <tr><td>P1</td><td>站点融合语义对齐图表（带符号视图已融合，语义对齐待并入）</td><td>把全部发现并入统一站点</td></tr>
   <tr><td>P1</td><td>修补残余薄弱面：叙述型事件（幫助合作 strict 47.1%）与 missing_actor</td><td>补齐边界 3</td></tr>
   <tr><td>P2</td><td>多标注者一致性；跨作品复现（其他世情小说）；场景超边独立审核</td><td>检验方法可迁移性与外部效度</td></tr>
   <tr><td>P2</td><td>为 Fan &amp; Li 的小世界/聚类系数、亲缘层增加对照指标</td><td>把外部研究从方向参照推进到可对照统计量</td></tr>
@@ -641,10 +657,10 @@ slide(S09, 29, "参考文献、代码仓库与在线部署", "全部可查、全
 <p class="note">三条中文论文（石家庄铁道 2018、现代信息科技 2021、中文信息学报 2022）的作者信息未从开放网络获取，按核验纪律不写作者名；需要精确引文格式时按文献综述报告 §4 的路径补充。</p>
 <div class="cols">
   <div class="card"><h3>代码仓库（MIT 开源）</h3>
-    <p><b>github.com/xjblsy/Red-Chamber-Dream-textmining-project</b><br>
+    <p><a href="https://github.com/xjblsy/Red-Chamber-Dream-textmining-project" target="_blank"><b>github.com/xjblsy/Red-Chamber-Dream-textmining-project</b></a><br>
     40 个编号脚本 + 4 共享库 + 回归测试；全部数据、结果与冻结基线；README 含复现链与口径说明。</p></div>
   <div class="card"><h3>在线部署</h3>
-    <p>GitHub Pages：根目录 index.html（统一站点 12 视图）+ presentation.html（本汇报）等 7 个离线单文件页；链接已重写为仓库 blob URL。</p></div>
+    <p>GitHub Pages：<a href="site.html" target="_blank"><b>统一站点 12 视图</b></a> + 本汇报等 7 个离线单文件页；站点内点击边可回查原文证据。</p></div>
 </div>''')
 
 slide(S09, 30, "复现链条：从原始语料到全部结论", "固定种子、冻结批次、离线重放——三句话讲清怎么复现", f'''
@@ -652,9 +668,9 @@ slide(S09, 30, "复现链条：从原始语料到全部结论", "固定种子、
   <p class="code">31 merge → 10 → 25 → 30 merge → 27 → 18 → 19 → 20 → 11 → 12 → 21 → 22<br>
   （带符号旁支：33 → 34 merge → 36；语义旁支：35；缺口补齐：38 → 39；部署：37）</p>
   <ul>
-    <li><b>merge 模式离线重放</b>：55+9 批说话人/事件成立性（v3.2）、57 批受话（v3.1 全量复核沿入）、43 批续书、2 批极性、5 批盲审的 LLM 输出全部固化——离线即可复现全部判定与统计；build 模式才调用 LLM；</li>
+    <li><b>merge 模式离线重放</b>：55+9 批说话人/事件成立性、57 批受话全量复核（沿入现行层）、43 批续书、2 批极性、5 批盲审的 LLM 输出全部固化——离线即可复现全部判定与统计；build 模式才调用 LLM；</li>
     <li><b>固定种子</b>：20261212（抽样/置换/bootstrap/Louvain/布局/置乱/重标号）、盲审 20261215；</li>
-    <li><b>冻结守卫</b>：人工样本存在即不重抽样；v2/v3.0/v3.1 基线目录只读，仅作守门对照。</li>
+    <li><b>冻结守卫</b>：人工样本存在即不重抽样；早期版本基线目录只读，仅作守门对照。</li>
   </ul></div>
 <div class="cols">
   <div class="card"><h3>证据链索引（举例）</h3>
@@ -680,74 +696,89 @@ slides.append(f'''
 # ---------------------------------------------------------------- 模板
 
 CSS = '''
-:root{--bg:#17131a;--ink:#ece5d8;--muted:#9a9084;--red:#b5433a;--gold:#c9a35c;--card:#221c26;--line:#3a3140;--ok:#7fb069;--fail:#d1615a}
+:root{--bg:#FBF7F0;--ink:#22262E;--muted:#7A7163;--red:#B5342A;--gold:#B8863B;--teal:#2E5A63;--card:#FFFDF8;--line:#D8CDB8;--ok:#2E5A63;--fail:#B5342A}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{height:100%}
-body{background:var(--bg);color:var(--ink);font-family:"Noto Sans SC","Source Han Sans SC","PingFang SC","Microsoft YaHei",sans-serif;overflow:hidden}
+body{background:var(--bg);color:var(--ink);font-family:"KaiTi","STKaiti","Kaiti SC","Noto Serif SC","SimSun","Microsoft YaHei",serif;overflow:hidden;background-image:radial-gradient(circle at 12% 18%,rgba(181,52,42,.05),transparent 34%),radial-gradient(circle at 88% 82%,rgba(184,134,59,.06),transparent 36%),radial-gradient(circle at 70% 12%,rgba(46,90,99,.04),transparent 30%)}
 .deck{height:100vh;position:relative}
 .slide{position:absolute;inset:0;padding:5vh 6vw 4.5vh;display:none;flex-direction:column;overflow:auto}
-.slide.active{display:flex;animation:fade .3s ease}
+.slide.active{display:flex;animation:fade .35s ease}
 @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-h1{font-size:clamp(2.2rem,5.2vw,4.2rem);font-family:"STSong","SimSun",serif;color:var(--gold);letter-spacing:.04em;margin:.4em 0 .3em}
-h2{font-size:clamp(1.35rem,2.9vw,2.3rem);font-family:"STSong","SimSun",serif;color:var(--gold);border-left:5px solid var(--red);padding-left:.6em;margin-bottom:.3em}
-h3{font-size:1.02rem;color:var(--gold);margin-bottom:.45em}
-.sub{color:var(--muted);margin-bottom:1.8vh;font-size:.98rem}
-.kicker{color:var(--red);letter-spacing:.22em;font-size:.78rem;margin-bottom:.5em}
-.big-q{font-size:clamp(1.05rem,2.2vw,1.5rem);font-family:"STSong","SimSun",serif;line-height:1.9;margin:.5em 0}
+h1{font-size:clamp(2rem,4.8vw,3.9rem);font-family:"STKaiti","KaiTi","SimSun",serif;color:var(--ink);letter-spacing:.06em;margin:.35em 0 .3em}
+h2{font-size:clamp(1.3rem,2.8vw,2.2rem);font-family:"STKaiti","KaiTi","SimSun",serif;color:var(--ink);margin-bottom:.3em}
+h2::before{content:"";display:inline-block;width:.52em;height:.52em;background:var(--red);margin-right:.45em;transform:rotate(45deg);box-shadow:0 0 0 3px rgba(181,52,42,.15)}
+h3{font-size:1rem;color:var(--red);margin-bottom:.45em;letter-spacing:.03em}
+.sub{color:var(--muted);margin-bottom:1.8vh;font-size:.95rem}
+.kicker{color:var(--red);letter-spacing:.32em;font-size:.78rem;margin-bottom:.5em}
+.big-q{font-size:clamp(1.05rem,2.2vw,1.5rem);font-family:"STKaiti","KaiTi","SimSun",serif;line-height:1.9;margin:.5em 0}
 .title-slide{justify-content:center;text-align:center;align-items:center}
-.title-sub{font-size:clamp(1.05rem,2.4vw,1.6rem);color:var(--ink);margin-bottom:1em}
-.title-q{font-size:clamp(.92rem,1.9vw,1.25rem);color:var(--muted);max-width:46em;margin:0 auto 2em;line-height:1.9}
-.title-meta{color:var(--muted);font-size:.8rem;line-height:1.9}
+.title-sub{font-size:clamp(1.05rem,2.4vw,1.55rem);color:var(--ink);margin-bottom:1em;font-family:"STKaiti","KaiTi","SimSun",serif}
+.title-q{font-size:clamp(.92rem,1.9vw,1.2rem);color:var(--muted);max-width:46em;margin:0 auto 1.6em;line-height:1.9}
+.epigraph{color:var(--gold);font-family:"STKaiti","KaiTi",serif;font-size:.9rem;letter-spacing:.3em;margin-bottom:1.4em}
+.title-meta{color:var(--muted);font-size:.78rem;line-height:2}
+.title-meta a{color:var(--teal)}
+.seal{position:absolute;top:7vh;right:7vw;width:4.4em;height:4.4em;border:2px solid var(--red);color:var(--red);font-family:"STKaiti","KaiTi","SimSun",serif;font-size:1.15rem;line-height:1.28;display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(8deg);letter-spacing:.1em;opacity:.92}
+.seal::after{content:"";position:absolute;inset:3px;border:1px solid rgba(181,52,42,.5)}
+.wm{position:absolute;right:2.2vw;bottom:1.4vh;font-family:"STKaiti","KaiTi","SimSun",serif;font-size:5.5vh;color:rgba(181,52,42,.10);z-index:0;user-select:none;pointer-events:none}
 .cols{display:flex;gap:1.4vw;margin-bottom:1.6vh}
 .cols>*{flex:1;min-width:0}
-.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1.1em 1.3em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:0;padding:1.1em 1.3em;box-shadow:0 2px 10px rgba(34,38,46,.05);border-top:3px double var(--line)}
 .card.wide{margin-top:1.4vh}
-ul,ol{padding-left:1.25em;line-height:1.75;font-size:.92rem}
+ul,ol{padding-left:1.25em;line-height:1.78;font-size:.9rem}
 ul.two{columns:2;column-gap:2.5em}
-ul.refs{font-size:.82rem;line-height:1.65}
+ul.refs{font-size:.8rem;line-height:1.6}
 li{margin-bottom:.3em}
-b{color:var(--gold)}
-table{width:100%;border-collapse:collapse;font-size:.82rem;margin:1vh 0}
+b{color:var(--red)}
+a{color:var(--teal);text-decoration:none;border-bottom:1px dotted var(--teal)}
+a:hover{color:var(--red);border-bottom-color:var(--red)}
+table{width:100%;border-collapse:collapse;font-size:.8rem;margin:1vh 0}
 th,td{border:1px solid var(--line);padding:.42em .6em;text-align:left;line-height:1.55}
-th{background:#2a2333;color:var(--gold);font-weight:600}
-td.me,th.me{background:#2d2330}
+th{background:#F1E7D2;color:var(--ink);font-weight:600;letter-spacing:.05em}
+tr:nth-child(even) td{background:#FCF8EF}
+td.me,th.me{background:#FAF0E2}
 .ok{color:var(--ok);font-weight:600}
 .fail{color:var(--fail);font-weight:600}
-table.mini{width:100%;font-size:.8rem}
-.note{margin-top:1.4vh;color:var(--muted);font-size:.82rem;line-height:1.75;border-top:1px dashed var(--line);padding-top:.7em}
+table.mini{width:100%;font-size:.78rem}
+.note{margin-top:1.4vh;color:var(--muted);font-size:.8rem;line-height:1.78;border-top:1px dashed var(--line);padding-top:.7em}
+.go{margin-top:1.2vh}
+.go a{display:inline-block;color:var(--teal);border:1px dashed var(--teal);padding:.35em .9em;font-size:.8rem;background:rgba(46,90,99,.05)}
+.go a:hover{color:var(--red);border-color:var(--red);background:rgba(181,52,42,.05)}
 .mt{margin-top:1.8vh}
-.code{font-family:Consolas,monospace;font-size:.9rem;color:var(--gold);background:#1c1720;border:1px solid var(--line);border-radius:8px;padding:.9em 1.1em;margin:.6em 0}
+.code{font-family:Consolas,"Courier New",monospace;font-size:.88rem;color:#5C4A2F;background:#F6F0E2;border:1px solid var(--line);border-radius:0;padding:.9em 1.1em;margin:.6em 0}
 .figs{flex:1.1;display:flex;flex-direction:column;gap:1vh;justify-content:center}
-.figs img{width:100%;border-radius:8px;border:1px solid var(--line);background:#000}
+.figs img{width:100%;border-radius:0;border:1px solid var(--line);background:#fff;box-shadow:0 2px 12px rgba(34,38,46,.08);padding:3px}
 .figs.three{flex-direction:row;flex:none;margin:1.2vh 0 0}
 .figs.three img{flex:1;min-width:0;max-height:26vh;object-fit:contain}
 .fig1{margin-top:1.2vh;text-align:center}
-.fig1 img{max-width:min(840px,100%);max-height:34vh;border-radius:8px;border:1px solid var(--line);background:#000}
-.fig-note{margin-top:.5em;color:var(--muted);font-size:.74rem}
+.fig1 img{max-width:min(840px,100%);max-height:32vh;border-radius:0;border:1px solid var(--line);background:#fff;padding:3px;box-shadow:0 2px 12px rgba(34,38,46,.08)}
+.fig-note{margin-top:.5em;color:var(--muted);font-size:.74rem;line-height:1.7}
 .final-slide{justify-content:center;text-align:center}
-.final{font-size:clamp(.98rem,2vw,1.4rem);line-height:2;max-width:54em;margin:1em auto 1.4em;font-family:"STSong","SimSun",serif}
+.final{font-size:clamp(.98rem,2vw,1.35rem);line-height:2;max-width:54em;margin:1em auto 1.4em;font-family:"STKaiti","KaiTi","SimSun",serif}
 .final b{color:var(--red)}
 /* chrome */
 #bar{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,var(--red),var(--gold));z-index:60;transition:width .25s}
-#crumb{position:fixed;top:10px;left:16px;color:var(--muted);font-size:.78rem;letter-spacing:.08em;z-index:60}
-#pg{position:fixed;bottom:14px;right:18px;color:var(--muted);font-size:.8rem;z-index:60}
+#crumb{position:fixed;top:10px;left:16px;color:var(--gold);font-size:.76rem;letter-spacing:.22em;z-index:60}
+#pg{position:fixed;bottom:14px;right:18px;color:var(--muted);font-size:.78rem;z-index:60;font-family:Georgia,serif}
 #nav{position:fixed;bottom:10px;left:50%;transform:translateX(-50%);display:flex;gap:8px;z-index:60}
-#nav button{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:6px 14px;cursor:pointer;font-size:.85rem}
+#nav button{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:0;padding:6px 14px;cursor:pointer;font-size:.84rem;font-family:"KaiTi","STKaiti","Microsoft YaHei",serif}
 #nav button:hover{border-color:var(--gold);color:var(--gold)}
-#toc{position:fixed;inset:0;background:rgba(10,8,12,.94);z-index:70;display:none;padding:5vh 7vw;overflow:auto}
+#toc{position:fixed;inset:0;background:rgba(251,247,240,.97);z-index:70;display:none;padding:5vh 7vw;overflow:auto}
 #toc.open{display:block}
 #toc h2{font-size:1.3rem;margin-bottom:.6em}
-#toc .grp{color:var(--red);font-size:.78rem;letter-spacing:.18em;margin-top:1.2em;margin-bottom:.2em}
+#toc .grp{color:var(--red);font-size:.78rem;letter-spacing:.24em;margin-top:1.2em;margin-bottom:.2em}
 #toc a{display:block;color:var(--ink);text-decoration:none;padding:.4em 0 .4em 1em;border-bottom:1px solid var(--line);font-size:.92rem}
-#toc a:hover{color:var(--gold)}
-#toc a span{color:var(--muted);margin-right:1em;font-size:.78rem}
-#toc button{position:absolute;top:4vh;right:5vw;background:none;border:1px solid var(--line);color:var(--muted);border-radius:6px;padding:6px 14px;cursor:pointer}
-@media (max-width:900px){.cols{flex-direction:column}.figs.three{flex-direction:column}.figs.three img{max-height:none}ul.two{columns:1}.slide{padding:4vh 5vw}}
+#toc a:hover{color:var(--red)}
+#toc a span{color:var(--gold);margin-right:1em;font-size:.78rem}
+#toc button{position:absolute;top:4vh;right:5vw;background:none;border:1px solid var(--line);color:var(--muted);border-radius:0;padding:6px 14px;cursor:pointer}
+@media (max-width:900px){.cols{flex-direction:column}.figs.three{flex-direction:column}.figs.three img{max-height:none}ul.two{columns:1}.slide{padding:4vh 5vw}.seal{display:none}}
 '''
 
 JS = '''
 var slides=[...document.querySelectorAll('.slide')],i=0,titles=[];
 slides.forEach((s,k)=>{titles.push((s.querySelector('h2')||s.querySelector('h1')||{}).textContent||('幻灯片 '+k));});
+var CN=['零','壹','貳','叁','肆','伍','陸','柒','捌','玖'];
+function cn(n){if(n<10)return CN[n];if(n<20)return '拾'+(n%10?CN[n%10]:'');return CN[Math.floor(n/10)]+'拾'+(n%10?CN[n%10]:'');}
+slides.forEach((s,k)=>{var w=document.createElement('div');w.className='wm';w.textContent=cn(k+1);s.appendChild(w);});
 function show(k){k=(k+slides.length)%slides.length;i=k;slides.forEach((s,j)=>s.classList.toggle('active',j===k));
 document.getElementById('pg').textContent=(k+1)+' / '+slides.length;
 document.getElementById('bar').style.width=((k+1)/slides.length*100)+'%';

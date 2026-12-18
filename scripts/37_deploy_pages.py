@@ -19,8 +19,7 @@ REPO_BLOB = "https://github.com/xjblsy/Red-Chamber-Dream-textmining-project/blob
 
 REWRITE = {"site.html": "index.html", "analysis_v2.html": "analysis_v2.html"}
 COPY_AS_IS = ["mgks_explorer.html", "signed_network.html",
-              "annotation_events.html", "recipient_review.html",
-              "presentation.html"]
+              "annotation_events.html", "recipient_review.html"]
 
 
 def rewrite_links(text: str) -> str:
@@ -43,6 +42,13 @@ def main():
         src = FIGURES / name
         (ROOT / name).write_bytes(src.read_bytes())
         print(f"{name} 原样复制")
+    # presentation.html：站内链接指向 site.html，部署副本改指 index.html（本地副本仍用 site.html）
+    src = FIGURES / "presentation.html"
+    text = src.read_text(encoding="utf-8")
+    n = text.count('href="site.html')
+    text = text.replace('href="site.html', 'href="index.html')
+    (ROOT / "presentation.html").write_text(text, encoding="utf-8")
+    print(f"presentation.html 复制（重写 {n} 处站内链接为 index.html）")
     (ROOT / ".nojekyll").write_text("", encoding="utf-8")
     print("已写入 .nojekyll（禁用 Jekyll，静态文件原样提供）")
 
