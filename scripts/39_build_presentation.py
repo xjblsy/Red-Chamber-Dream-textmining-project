@@ -75,7 +75,7 @@ slides.append(f'''
   ←/→ 翻页 · T 目录 · F 全屏 · <a href="site.html" target="_blank">总展示站（12 视图，点击边可回查原文）</a> · 讲稿：报告/汇报讲稿.md</p>
 </section>''')
 
-slide(S01, 2, "研究背景：脂批是早期读者注意力的现场记录", "为什么值得把正文与脂批放进同一张网络里对照", f'''
+slide(S01, 2, "脂批是早期读者注意力的现场记录", "为什么值得把正文与脂批放进同一张网络里对照", f'''
 <div class="cols">
   <div class="card"><h3>两条独立的观测通道</h3>
     <ul>
@@ -144,7 +144,7 @@ slide(S01, 4, "方法学定位：站在哪条文献线上", "从属网络 × 远
 
 # ================================================================ 02 研究问题
 
-slide(S02, 5, "研究问题：一个主问题 + 四个子问题", "测量问题先行，研究问题才有答案", f'''
+slide(S02, 5, "一个主问题 + 四个子问题", "测量问题先行，研究问题才有答案", f'''
 <div class="card wide"><h3>主问题（一句话）</h3>
   <p class="big-q">同一部书的两条观测通道——正文里的互动与评点里的关注——<b>在多大程度上一致，差异又集中在谁身上？</b></p></div>
 <div class="cols">
@@ -158,8 +158,7 @@ slide(S02, 5, "研究问题：一个主问题 + 四个子问题", "测量问题�
     <p>人物关系能否从"共现次数"升级为带类型、方向、专属性、持续性、<b>甚至敌友极性</b>的多分量表示？能否推进到状态空间与动力学，做严格回溯与反事实检验？</p></div>
   <div class="card"><h3>Q4 时间与版本问题</h3>
     <p>逐回动态、脂批版本/批型分层、<b>后四十回独立层</b>分别揭示什么？哪些差异是文本本身的，哪些是底本或分层混杂造成的？</p></div>
-</div>
-<p class="note">问题—章节映射：Q1 → S9–S12（协议通道与误差界）与 S17（表示选型）；Q2 → S18–S19（主结果与注意力偏移）+ S20（稳健性）+ S16（语义复核）；Q3 → S21–S23（关系强度、带符号、动力学）；Q4 → S20（时间粒度与脂批分层）+ S8（版本控制）+ S24（后四十回）。</p>''')
+</div>''')
 
 slide(S02, 6, "三条主张的证据等级与「不做清单」", "先立边界，再讲发现", f'''
 <table class="dt">
@@ -176,12 +175,11 @@ slide(S02, 6, "三条主张的证据等级与「不做清单」", "先立边界�
   <li>不对极端 NCAG 作离群显著性宣称（p_max=0.983）；</li>
   <li>不把脂批版本当写作年代；不把 LLM 判定当人工金标；</li>
   <li>后四十回绝与前八十回合并（独立对照层）。</li>
-</ul>
-<p class="note">这些"不做"不是示弱：每一条都对应一个曾被检验、最终被数据拒绝的期待（负结果清单 §6.6）。</p>''')
+</ul>''')
 
 # ================================================================ 03 数据来源
 
-slide(S03, 7, "数据来源：语料、人物表与现行事件层", "三份语料 + 一张 80 人表 + 一套现行层", f'''
+slide(S03, 7, "语料、人物表与现行事件层", "三份语料 + 一张 80 人表 + 一套现行层", f'''
 <table class="dt">
   <tr><th>层</th><th>来源</th><th>规模</th><th>关键说明</th></tr>
   <tr><td>正文</td><td>维基文库《紅樓夢》前八十回（庚辰本底本，繁体）</td><td>80 回 / 1,828 段 / 586,870 字</td><td>第 59、67 回为维基文库配入文本</td></tr>
@@ -218,7 +216,7 @@ slide(S03, 8, "版本与底本控制：把「换底本」的影响量化到可�
 
 # ================================================================ 04 数据处理方式
 
-slide(S04, 9, "数据处理：全流程管线", "从 58 万字原文到可检验的结构量，十一步全程留痕", f'''
+slide(S04, 9, "全流程管线", "从 58 万字原文到可检验的结构量，十一步全程留痕", f'''
 <div class="fig1"><img src="{F1}" alt="全流程管线"></div>
 <div class="cols">
   <div class="card"><h3>管线十一环节</h3>
@@ -231,7 +229,7 @@ slide(S04, 9, "数据处理：全流程管线", "从 58 万字原文到可检验
   </div>
 </div>''')
 
-slide(S04, 10, "数据处理核心：协议化 LLM 标注通道", "「谁对谁说话」是最大误差源——把它变成可复核的四步协议", f'''
+slide(S04, 10, "协议化 LLM 标注通道", "「谁对谁说话」是最大误差源——把它变成可复核的四步协议", f'''
 <div class="cols">
   <div class="card"><h3>第一步 · 规则层候选（22 类规则）</h3>
     <ul>
@@ -367,8 +365,7 @@ slide(S05, 15, "技术创新 2：NCAG 指标与「先选表示、再谈差异」
       <li><b>极端值基线</b>：p_max/p_min 防止把"最大差值"误读为离群——这是很多双视角研究忽略的一步。</li>
     </ul>
   </div>
-</div>
-<p class="note">四步合起来，把"两个视角的差异"从描述性词频对比升级为<b>可做零模型检验的度量协议</b>。</p>''')
+</div>''')
 
 slide(S05, 16, "技术创新 3：多分量关系强度、带符号网络与语义对齐", "三个升级回答同一个问题：还有哪些结构信息被共现计数漏掉了？", f'''
 <div class="cols">
@@ -405,8 +402,7 @@ slide(S06, 17, "实验 E1：网络表示对照", "主结论必须不依赖某一
       <tr><td>事件网络 vs 余弦投影</td><td>0.4510</td><td>余弦投影最弱</td></tr>
     </table>
   </div>
-</div>
-<p class="note">六种表示：正文侧两种（段落共现、事件网络），批语侧四种（二部参与不投影、直接投影、Jaccard 投影、余弦投影）。选型结论：核心人物各表示稳定居前；二线/边缘人物对投影归一化敏感——<b>主实验用事件网络 × 批语二部参与</b>，投影只作敏感性。这张表是后面所有结论的"表示前提"。</p>''')
+</div>''')
 
 slide(S06, 18, "实验 E2（主实验）：NCAG 双视角相关但不等同", "人物重要性排序显著相关，但边结构大不相同", f'''
 <div class="cols">
@@ -602,8 +598,7 @@ slide(S07, 26, "意义：五个层面的价值 + 负结果清单", "正结果与
       <li>独立误差假设在 selective/盲审口径被拒 → 只引用精度下界。</li>
     </ul>
   </div>
-</div>
-<p class="note">"不用'显著'掩盖样本小、不用'综合分'掩盖与基线的持平、不用'LLM 复核'冒充人工金标"——这套组合是文本挖掘任务完整性与可信度的核心。</p>''')
+</div>''')
 
 # ================================================================ 08 不足与展望
 
@@ -631,8 +626,7 @@ slide(S08, 28, "展望：后续计划（按优先级）", "都是已知开放项
   <tr><td>P1</td><td>修补残余薄弱面：叙述型事件（幫助合作 strict 47.1%）与 missing_actor</td><td>补齐边界 3</td></tr>
   <tr><td>P2</td><td>多标注者一致性；跨作品复现（其他世情小说）；场景超边独立审核</td><td>检验方法可迁移性与外部效度</td></tr>
   <tr><td>P2</td><td>为 Fan &amp; Li 的小世界/聚类系数、亲缘层增加对照指标</td><td>把外部研究从方向参照推进到可对照统计量</td></tr>
-</table>
-<p class="note">本汇报的全部结论在以上边界内成立；边界的诚实程度本身也是评分项。</p>''')
+</table>''')
 
 # ================================================================ 09 参考文献与复现
 
@@ -681,6 +675,7 @@ slide(S09, 30, "复现链条：从原始语料到全部结论", "固定种子、
 
 slides.append(f'''
 <section class="slide final-slide" id="s31" data-sec="结语">
+  <p class="kicker">结语</p>
   <h2>结论</h2>
   <p class="final">评点者对人物世界的关注与叙事互动<b>显著相关（ρ=0.6509，校正 p=0.001）但远不等同（共同边 Jaccard 0.2736）</b>；
   差异集中在賈雨村、甄士隱、秦可卿等叙事边缘而评点高密的结构人物——这构成<b>脂批作为一种批评行为的可量化指纹</b>。
@@ -757,7 +752,6 @@ table.mini{width:100%;font-size:.78rem}
 .final b{color:var(--red)}
 /* chrome */
 #bar{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,var(--red),var(--gold));z-index:60;transition:width .25s}
-#crumb{position:fixed;top:10px;left:16px;color:var(--gold);font-size:.76rem;letter-spacing:.22em;z-index:60}
 #pg{position:fixed;bottom:14px;right:18px;color:var(--muted);font-size:.78rem;z-index:60;font-family:Georgia,serif}
 #nav{position:fixed;bottom:10px;left:50%;transform:translateX(-50%);display:flex;gap:8px;z-index:60}
 #nav button{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:0;padding:6px 14px;cursor:pointer;font-size:.84rem;font-family:"KaiTi","STKaiti","Microsoft YaHei",serif}
@@ -782,7 +776,6 @@ slides.forEach((s,k)=>{var w=document.createElement('div');w.className='wm';w.te
 function show(k){k=(k+slides.length)%slides.length;i=k;slides.forEach((s,j)=>s.classList.toggle('active',j===k));
 document.getElementById('pg').textContent=(k+1)+' / '+slides.length;
 document.getElementById('bar').style.width=((k+1)/slides.length*100)+'%';
-document.getElementById('crumb').textContent=slides[k].dataset.sec||'';
 location.hash='#/'+(k+1);}
 function buildToc(){var t=document.getElementById('toc');t.innerHTML='<h2>目录（31 页 / 九段）</h2><button onclick="toggleToc()">关闭 Esc</button>';
 var last=null;
@@ -816,7 +809,6 @@ html = f'''<!DOCTYPE html>
 </head>
 <body>
 <div id="bar"></div>
-<div id="crumb"></div>
 <div class="deck">{''.join(slides)}</div>
 <div id="pg"></div>
 <div id="nav">

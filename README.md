@@ -342,7 +342,7 @@ v3.2 全量复核的在线批次已固化为 55 个 `out_*.json`（`data/wide/an
 | [figures/mgks_explorer.html](figures/mgks_explorer.html) | 单文件交互浏览器（548.8 KB）：图谱（含自我中心与边依据）/对照 Dual/动力学/谱系/反事实/验证六视图，离线可开（v3.2 重算） |
 | [figures/fig7_world_model_social_graph.svg](figures/fig7_world_model_social_graph.svg) | 正文人物社交关系图（矢量源图）：S80 状态 + S20→S80 累积回放 + 世界模型架构条 |
 | [figures/fig8_dual_world_ncag.svg](figures/fig8_dual_world_ncag.svg) | 双世界图（矢量源图）：S_N/S_C 同布局对照 + NCAG 哑铃 + 结论卡 |
-| [figures/presentation.html](figures/presentation.html) | **期末汇报幻灯片**（1,139.6 KB，单文件离线，31 页）：按九段结构组织（研究背景→研究问题→数据来源→数据处理方式→技术栈与技术创新→核心实验及结果→成果与意义→不足与展望→参考文献/仓库/复现链条 + 结语），内嵌 fig1–8（base64），九段面包屑 + 分组目录，←/→/空格翻页、T 目录、F 全屏、`#/n` 深链；配套逐页讲稿见 [报告/汇报讲稿.md](报告/汇报讲稿.md)；由 `scripts/39_build_presentation.py` 生成 |
+| [figures/presentation.html](figures/presentation.html) | **期末汇报幻灯片**（1,146.0 KB，单文件离线，31 页）：按九段结构组织（研究背景→研究问题→数据来源→数据处理方式→技术栈与技术创新→核心实验及结果→成果与意义→不足与展望→参考文献/仓库/复现链条 + 结语），内嵌 fig1–8（base64），页首章节标识 + 分组目录，←/→/空格翻页、T 目录、F 全屏、`#/n` 深链；配套逐页讲稿见 [报告/汇报讲稿.md](报告/汇报讲稿.md)；由 `scripts/39_build_presentation.py` 生成 |
 | 图 1–6 PNG | 200 dpi 重跑再生（2026-12-17，`scripts/07_figures.py`）；站内交互视图见 [site.html](figures/site.html) |
 
 计划中的"证据案例表"以 [`报告/案例核验.md`](报告/案例核验.md) 的表格与分节形式交付（每条结论可回查 `event_id` / `comment_id`）。
